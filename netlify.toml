@@ -1,6 +1,6 @@
 [build]
   # 저장소 맨 바깥에 올린 파일이 있으면 제자리로 옮겨 쓴다
-  command = "for f in index privacy; do [ -f $f.html ] && cp $f.html public/$f.html; done; for f in core data prompts; do [ -f $f.mjs ] && cp $f.mjs lib/$f.mjs; done; true"
+  command = "for f in index privacy; do [ -f $f.html ] && cp $f.html public/$f.html; done; for f in core data prompts; do [ -f $f.mjs ] && cp $f.mjs lib/$f.mjs; done; [ -f api.mjs ] && cp api.mjs netlify/functions/api.mjs; true"
   publish = "public"
   functions = "netlify/functions"
 [functions]
