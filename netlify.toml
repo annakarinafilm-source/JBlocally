@@ -1,4 +1,6 @@
 [build]
+  # 저장소 맨 바깥에 올린 index.html이 있으면 그것을 사이트에 쓴다
+  command = "if [ -f index.html ]; then cp index.html public/index.html; fi"
   publish = "public"
   functions = "netlify/functions"
 [functions]
