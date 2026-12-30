@@ -244,7 +244,7 @@ details.more>summary{cursor:pointer;min-height:44px;font-weight:700;display:flex
 </section>
 
 <section id="p-fest" hidden><style>.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}.fc{border:1px solid var(--line,#d6d8d2);border-radius:10px;padding:18px;display:grid;gap:8px;align-content:start}.fc h3{font-size:1.25rem}.fc.on{border:2px solid var(--k);background:#fff6d2;color:#15171c}.fc .row{margin-top:6px}.tn{display:grid;gap:6px}.tn button{display:flex;justify-content:space-between;gap:10px;text-align:left;padding:8px 12px}.mh .row{display:flex;gap:8px;flex-wrap:wrap}</style>
-<div class="w pg"><div class="mh"><style>.mh{display:flex;justify-content:space-between;align-items:center;gap:16px}.mh .ms{display:flex;flex:none}.mh .ms svg{width:118px}@media(max-width:760px){.mh .ms svg{width:74px}.mh .ms svg+svg{display:none}}</style><div><h1>관광지와 축제에서 동네가게로</h1><p style="margin-top:8px">여행 온 김에 가까운 시장과 가게까지 들러 보세요.</p><p class="row" style="margin-top:12px"><a class="btn" href="#fest" id="jt">관광지 보기</a><a class="btn" href="#fest" id="jf">축제 보기</a></p></div><div class="ms"><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#fm-kid"/></svg><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#fm-trip"/></svg></div></div><label style="max-width:320px"><span class="lab">시·군</span><select id="fcity"></select></label><h2 id="ht">14개 시·군 관광지</h2><div class="fg" id="tlist"></div><button type="button" id="tmore" style="justify-self:start">관광지 모두 보기</button><p class="note">관광지에서 가게까지는 대략적인 직선거리입니다. 운영시간은 지도에서 확인하세요.</p><h2 id="hf" style="margin-top:20px">14개 시·군 축제</h2><div class="fg" id="flist"></div>
+<div class="w pg"><div class="mh"><style>.mh{display:flex;justify-content:space-between;align-items:center;gap:16px}.mh .ms{display:flex;flex:none}.mh .ms svg{width:118px}@media(max-width:760px){.mh .ms svg{width:74px}.mh .ms svg+svg{display:none}}</style><div><h1>관광지와 축제에서 동네가게로</h1><p style="margin-top:8px">여행 온 김에 가까운 시장과 가게까지 들러 보세요. 직접 만들고 따 보는 체험마을도 있습니다.</p><p class="row" style="margin-top:12px"><a class="btn" href="#fest" id="jt">관광지 보기</a><a class="btn" href="#fest" id="jx">체험 보기</a><a class="btn" href="#fest" id="jf">축제 보기</a></p></div><div class="ms"><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#fm-kid"/></svg><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#fm-trip"/></svg></div></div><label style="max-width:320px"><span class="lab">시·군</span><select id="fcity"></select></label><h2 id="ht">14개 시·군 관광지</h2><div class="fg" id="tlist"></div><button type="button" id="tmore" style="justify-self:start">관광지 모두 보기</button><p class="note">관광지에서 가게까지는 대략적인 직선거리입니다. 운영시간은 지도에서 확인하세요.</p><h2 id="hx" style="margin-top:20px">14개 시·군 체험마을</h2><div class="fg" id="xlist"></div><button type="button" id="xmore" style="justify-self:start">체험마을 모두 보기</button><p class="note">자료: 공공데이터포털 농어촌체험휴양마을 표준데이터(2026년 9월). 체험은 예약이 필요할 수 있습니다. 가기 전에 확인하세요.</p><h2 id="hf" style="margin-top:20px">14개 시·군 축제</h2><div class="fg" id="flist"></div>
 <p class="note"><span>2027년 날짜가 발표되지 않은 축제는 2026년에 열린 날짜를 보여 드립니다. 날짜와 장소는 바뀔 수 있으니 떠나기 전에 확인하세요.</span> <a href="https://tour.jb.go.kr/index.do" target="_blank" rel="noopener">전북 문화관광 공식 누리집</a><br><span>자료: 전북특별자치도 가을 대표축제 발표(2026년 9월), 문화체육관광부, 각 시·군 발표. 2026년 12월 30일에 확인했습니다.</span></p></div></section>
 <section id="p-about" hidden>
 <style>
@@ -2610,7 +2610,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem('mt.'+k))??d}ca
 const ACC=[['entry','턱 없는 입구·경사로','턱 없는 입구',0],['door','넓은 출입문','넓은 문',0],['seat','의자 좌석·휠체어 자리','휠체어 자리',1],['toilet','장애인 화장실','장애인 화장실',1],['park','장애인 주차','장애인 주차',0],['order','직원 주문·호출벨','직원 주문',2],['hchair','아기 의자','아기 의자',1],['nurse','수유실','수유실',1],['stroll','유아차 대여·보관','유아차 대여·보관',0],['rest','앉아서 쉴 곳','앉아서 쉴 곳',1],['bigm','큰 글씨 메뉴','큰 글씨 메뉴',2],['mild','맵지 않은 메뉴','맵지 않은 메뉴',2]],AG=['들어가기 쉬워요','머물기 편해요','먹고 주문하기 쉬워요'],AO=['entry','stroll','door','park','rest','hchair','nurse','seat','toilet','mild','bigm','order'];
 const okAcc=a=>typeof a==='string'&&/^[01?]{6,12}$/.test(a),pad=a=>(a+'????????????').slice(0,12);
 const zopt=c=>Object.keys(CITY).filter(x=>!c||x===c).map(x=>`<optgroup label="${x}">${Object.keys(ZONES).filter(z=>ZONES[z][0]===x).map(z=>`<option value="${z}">${z}</option>`).join('')}</optgroup>`).join('');
-const CATS=['식당','카페','시장','장보기','공방','생활'],COL={식당:'#b3382c',카페:'#0b4fc4',장보기:'#a35a00',공방:'#7a3fa0',생활:'#3f4654',시장:'#1f7a3d',명소:'#50545e'};
+const CATS=['식당','카페','시장','장보기','공방','체험','생활'],COL={체험:'#0f6b75',식당:'#b3382c',카페:'#0b4fc4',장보기:'#a35a00',공방:'#7a3fa0',생활:'#3f4654',시장:'#1f7a3d',명소:'#50545e'};
 // 약도 좌표 x,y / 중심점 위도,경도(대략)
 // 시·군: 위도, 경도, 이름표 방향(약도용) / 출발지: 시·군, 위도, 경도(모두 대략)
 /* ---------- 언어: 화면은 한국어로 그리고, 글자 단위로 옮긴다. 이름과 주소는 그대로 둔다 ---------- */
@@ -2985,6 +2985,77 @@ AI가 한 번 더 읽는 중…|AI is reading it…|AIが読み取り中…|AI�
 문학마을|Literature village|文学の村|文学村|Làng văn học
 숲과 계곡|Forest and valley|森と渓谷|森林与溪谷|Rừng và thung lũng
 세계유산|World Heritage|世界遺産|世界遗产|Di sản thế giới
+체험|Activity|体験|体验|Trải nghiệm
+체험마을|Activity village|体験村|体验村|Làng trải nghiệm
+체험 보기|See activities|体験を見る|查看体验|Xem trải nghiệm
+체험마을 모두 보기|See all activity villages|体験村をすべて見る|查看全部体验村|Xem tất cả làng trải nghiệm
+14개 시·군 체험마을|Activity villages in 14 cities and counties|14市郡の体験村|14个市郡的体验村|Làng trải nghiệm ở 14 thành phố và huyện
+직접 체험할 수 있는 곳|Hands-on places|体験できる場所|可亲手体验的地方|Nơi có thể tự trải nghiệm
+체험은 예약이 필요할 수 있습니다. 가기 전에 확인하세요.|Activities may need a booking. Check before you go.|体験は予約が必要な場合があります。行く前にご確認ください。|体验可能需要预约，出发前请确认。|Trải nghiệm có thể cần đặt trước. Hãy kiểm tra trước khi đi.
+자료: 공공데이터포털 농어촌체험휴양마을 표준데이터(2026년 9월). 체험은 예약이 필요할 수 있습니다. 가기 전에 확인하세요.|Source: rural activity village open data, Sept 2026. Activities may need a booking. Check before you go.|資料：農漁村体験休養村の公共データ（2026年9月）。体験は予約が必要な場合があります。行く前にご確認ください。|资料：农渔村体验休养村公共数据（2026年9月）。体验可能需要预约，出发前请确认。|Nguồn: dữ liệu công về làng trải nghiệm nông ngư thôn, tháng 9/2026. Có thể cần đặt trước. Hãy kiểm tra trước khi đi.
+농어촌체험휴양마을 표준데이터(2026년 9월)|Rural activity village open data (Sept 2026)|農漁村体験休養村データ（2026年9月）|农渔村体验休养村数据（2026年9月）|Dữ liệu làng trải nghiệm nông ngư thôn (9/2026)
+여행 온 김에 가까운 시장과 가게까지 들러 보세요. 직접 만들고 따 보는 체험마을도 있습니다.|While you are here, visit nearby markets and shops. There are also villages where you can make and pick things yourself.|旅のついでに近くの市場やお店にも寄ってみてください。作ったり収穫したりできる体験村もあります。|旅行途中，也去附近的市场和小店看看吧。还有可以亲手制作和采摘的体验村。|Nhân chuyến đi, hãy ghé chợ và cửa hàng gần đó. Cũng có làng cho bạn tự làm và tự hái.
+벽화 그리기|Mural painting|壁画描き|画壁画|Vẽ tranh tường
+에코백 꾸미기|Eco bag decorating|エコバッグ作り|装饰环保袋|Trang trí túi vải
+쿠키 만들기|Cookie making|クッキー作り|做饼干|Làm bánh quy
+두부 만들기|Tofu making|豆腐作り|做豆腐|Làm đậu phụ
+송편 만들기|Songpyeon rice cake making|ソンピョン作り|做松糕|Làm bánh songpyeon
+고추장 만들기|Gochujang making|コチュジャン作り|做辣椒酱|Làm tương ớt gochujang
+갯벌 체험|Tidal flat activity|干潟体験|滩涂体验|Trải nghiệm bãi bùn
+갯바위 낚시|Rock fishing|磯釣り|矶钓|Câu cá ở ghềnh đá
+배 타고 금강 탐방|Geumgang River boat tour|船で錦江めぐり|乘船游锦江|Đi thuyền trên sông Geumgang
+합죽선 공예|Folding fan craft|合竹扇づくり|合竹扇工艺|Làm quạt xếp
+황포돛배 타기|Sailboat ride|帆掛け船に乗る|乘黄布帆船|Đi thuyền buồm
+블루베리 따기|Blueberry picking|ブルーベリー狩り|采蓝莓|Hái việt quất
+자전거 타기|Cycling|サイクリング|骑自行车|Đạp xe
+한지 공예|Hanji paper craft|韓紙工芸|韩纸工艺|Thủ công giấy hanji
+연날리기|Kite flying|凧揚げ|放风筝|Thả diều
+활쏘기|Traditional archery|弓体験|射箭（传统弓）|Bắn cung truyền thống
+천연 염색|Natural dyeing|天然染め|天然染色|Nhuộm tự nhiên
+한복 입기|Hanbok wearing|韓服体験|穿韩服|Mặc hanbok
+가죽 공예|Leather craft|レザークラフト|皮革工艺|Thủ công da
+딸기 따기|Strawberry picking|いちご狩り|采草莓|Hái dâu tây
+피자 만들기|Pizza making|ピザ作り|做披萨|Làm pizza
+목공|Woodworking|木工|木工|Làm mộc
+비누 만들기|Soap making|石けん作り|做肥皂|Làm xà phòng
+도자기 만들기|Pottery|陶芸|做陶器|Làm gốm
+다도|Tea ceremony|茶道|茶道|Trà đạo
+김부각 만들기|Seaweed crisp making|キムブガク作り|做炸紫菜片|Làm rong biển chiên giòn
+미꾸라지 잡기|Loach catching|どじょうつかみ|抓泥鳅|Bắt cá chạch
+짚풀 공예|Straw craft|わら工芸|稻草工艺|Thủ công rơm
+전통놀이|Traditional games|伝統遊び|传统游戏|Trò chơi dân gian
+승마|Horse riding|乗馬|骑马|Cưỡi ngựa
+양궁|Archery|アーチェリー|射箭|Bắn cung
+강정 만들기|Rice puff sweet making|カンジョン作り|做米花糖|Làm kẹo gạo
+새끼 꼬기|Straw rope making|縄ない|搓草绳|Bện dây rơm
+한증막|Korean sauna|韓国式サウナ|韩式汗蒸|Xông hơi kiểu Hàn
+떡메치기|Rice cake pounding|餅つき|打年糕|Giã bánh gạo
+한옥 체험|Hanok experience|韓屋体験|韩屋体验|Trải nghiệm hanok
+연잎밥 만들기|Lotus leaf rice making|蓮の葉ご飯作り|做荷叶饭|Làm cơm lá sen
+카누 타기|Canoeing|カヌー|划独木舟|Chèo ca nô
+머그컵 만들기|Mug making|マグカップ作り|做马克杯|Làm cốc
+곶감 만들기|Dried persimmon making|干し柿作り|做柿饼|Làm hồng khô
+다슬기 잡기|River snail catching|カワニナとり|捡河螺|Bắt ốc suối
+얼음썰매|Ice sledding|氷そり|冰橇|Xe trượt băng
+복숭아 따기|Peach picking|桃狩り|采桃子|Hái đào
+향초 만들기|Scented candle making|アロマキャンドル作り|做香薰蜡烛|Làm nến thơm
+삼베 짜기|Hemp weaving|麻布織り|织麻布|Dệt vải gai
+사과 따기|Apple picking|りんご狩り|采苹果|Hái táo
+미니골프|Mini golf|ミニゴルフ|迷你高尔夫|Golf mini
+별 보기|Stargazing|星空観察|观星|Ngắm sao
+치즈 만들기|Cheese making|チーズ作り|做奶酪|Làm phô mai
+경운기 타기|Cultivator ride|耕運機に乗る|坐耕耘机|Đi máy cày
+떡볶이 만들기|Tteokbokki making|トッポッキ作り|做炒年糕|Làm tteokbokki
+빵 만들기|Bread making|パン作り|做面包|Làm bánh mì
+책 만들기|Book making|本作り|做书|Làm sách
+한지 활자 체험|Hanji letterpress|韓紙の活字体験|韩纸活字体验|In chữ rời trên giấy hanji
+소금 만들기|Salt making|塩作り|制盐|Làm muối
+조개 공예|Shell craft|貝殻工芸|贝壳工艺|Thủ công vỏ sò
+조개 캐기|Clam digging|潮干狩り|挖贝壳|Đào nghêu
+복분자 따기|Black raspberry picking|覆盆子摘み|采覆盆子|Hái mâm xôi đen
+누에고치 공예|Silk cocoon craft|まゆ工芸|蚕茧工艺|Thủ công kén tằm
+오디 따기|Mulberry picking|桑の実摘み|采桑葚|Hái dâu tằm
+클라이밍|Climbing|クライミング|攀岩|Leo núi trong nhà
 한국관광공사|Korea Tourism Organization|韓国観光公社|韩国观光公社|Tổng cục Du lịch Hàn Quốc
 비짓전주|Visit Jeonju|ビジット全州|Visit Jeonju|Visit Jeonju
 시연용 가상 가게|Fictional demo shop|デモ用の架空の店|演示用虚拟店铺|Quán giả lập để demo
@@ -3263,7 +3334,7 @@ const kinds=t=>KIND.filter(k=>k[1].test(t)).map(k=>k[0]).slice(0,2);
 const TAG=['trad old','trad quiet','make trad gift','sweet gift trad','old solo','old solo','new sweet','old quiet','old','old solo','sweet trad gift','quiet trad solo','trad quiet','new solo','quiet gift solo','make gift quiet','old solo','new quiet','make new gift','old','new solo','sweet new','new','new gift','old','quiet trad','old gift','old solo','make gift quiet','sweet gift new','old trad quiet','old solo','make gift','old solo','make trad gift','trad','new solo','sweet old','quiet','new sweet quiet','old trad','make trad gift','gift trad','old solo','new quiet','old','sweet gift','make quiet','sweet new','old solo','gift sweet','make gift','old solo','new sweet','trad gift old','old','make trad','old','sweet quiet','old gift','old gift','solo old','new quiet'].map(t=>t.split(' '));
 /* 취향은 사장님이 고르지 않는다. 사실에서 정해지거나 다녀간 손님이 확인한다 */
 const FACT=[['solo','1인분 주문 가능'],['gift','선물 포장 가능'],['sweet','디저트 판매'],['make','체험 프로그램 있음']],VOTE=['quiet','trad'];
-const YEAR=new Date().getFullYear(),tagsBy=s=>[...kinds((s.name||'')+' '+(s.menu||'')),...(s.cat==='카페'?['sweet']:s.cat==='시장'?['market']:s.cat==='공방'?['craft']:[]),...(s.year&&s.year>=YEAR-1?['new']:[]),...(s.year&&s.year<=YEAR-20?['old']:[]),...FACT.map(f=>f[0]).filter(k=>(s.facts||[]).includes(k))];
+const YEAR=new Date().getFullYear(),tagsBy=s=>[...kinds((s.name||'')+' '+(s.menu||'')),...(s.cat==='카페'?['sweet']:s.cat==='시장'?['market']:s.cat==='공방'?['craft']:s.cat==='체험'?['make']:[]),...(s.year&&s.year>=YEAR-1?['new']:[]),...(s.year&&s.year<=YEAR-20?['old']:[]),...FACT.map(f=>f[0]).filter(k=>(s.facts||[]).includes(k))];
 const AD=/최고|최상|최강|제일|가장|유일|원조|맛집|명품|명물|유명|인기|추천|강추|대박|1등|일등|1위|넘버원|전국|할인|이벤트|세일|특가|무료|공짜|방송|TV|SNS|인스타|best|no\.?\s*1|[!★☆♥❤👍🔥~]/iu;
 const mkShop=(r,i)=>({id:'s'+i,name:r[0],zone:r[1],cat:r[2],price:r[3],menu:r[4],open:r[5],close:r[6],pay:r[7],acc:r[8]+[r[2]==='식당'||r[2]==='카페'?(i%2?'1':'?'):'?',i%7?'0':'1',i%3?'?':'1',i%5?'1':'?',i%4===1?'1':'?',r[2]==='식당'?(i%3===2?'0':'1'):'?'].join(''),en:HASEN.includes(i),tags:[...new Set([...kinds(r[0]+' '+r[4]),...(r[2]==='카페'?['sweet']:[]),...(r[2]==='공방'?['craft']:[]),...TAG[i]])],menuEn:MEN[i],pop:(i*17+3)%RAW.length,src:i%3?'사장님 등록':'공공자료'});
 const MK=[
@@ -3782,11 +3853,14 @@ const SP=[
 const NOW=new Date(),dayOf=d=>d.getDate()%10,isDay=(days,d)=>days==='상설'||(d.getDate()<31&&days.split(',').some(x=>+x%10===dayOf(d)));
 const near1=(c,la,lo)=>{let b='',m=1e9;for(const z in ZONES){const q=ZONES[z];if(q[0]!==c)continue;const d=Math.hypot((q[1]-la)*111,(q[2]-lo)*90);if(d<m){m=d;b=z}}return b};
 const SUB=['','','농산물','수산물','축산물','식품·반찬',''];
+/* 농어촌체험휴양마을 표준데이터(공공데이터포털, 2026년 9월)에서 고른 체험마을 */
+const XP=[["원색명화마을","전주시","완산구 바람쐬는길 330","063-284-3232",35.8004,127.1892,"벽화 그리기,에코백 꾸미기,쿠키 만들기"],["깐치멀마을","군산시","성산면 산곡리 262","",35.9782,126.8232,"두부 만들기,송편 만들기,고추장 만들기"],["무녀도어촌마을","군산시","옥도면 무녀도4길 7-8","",35.8054,126.4244,"갯벌 체험,갯바위 낚시"],["성당포구마을","익산시","성당면 성당로 762","063-862-3918",36.1307,126.9214,"배 타고 금강 탐방,합죽선 공예,두부 만들기"],["산들강웅포마을","익산시","웅포면 강변로 284","063-861-6627",36.0879,126.8843,"황포돛배 타기,블루베리 따기,자전거 타기"],["용머리고을","익산시","용안면 강변로 1087-12","063-861-9908",36.1286,126.9315,"한지 공예,연날리기,자전거 타기"],["태산선비마을","정읍시","칠보면 칠보산로 1507","063-536-7742",35.6029,126.9886,"활쏘기,천연 염색,한복 입기"],["꽃두레행복마을","정읍시","소성면 입고로 524","063-535-0304",35.5538,126.7772,"가죽 공예,송편 만들기,딸기 따기"],["황토현 녹두랑 시루랑 마을","정읍시","덕천면 동학로 794-173","",35.6278,126.8342,"피자 만들기,목공,비누 만들기"],["노봉혼불문학마을","남원시","사매면 서도길 31","063-636-9690",35.4909,127.3299,"도자기 만들기,천연 염색,다도"],["달오름마을","남원시","인월면 인월서길 42","063-635-2231",35.4569,127.5926,"김부각 만들기,천연 염색,비누 만들기"],["추어마을","남원시","보절면 용동길 28","063-634-4640",35.5317,127.4233,"미꾸라지 잡기,천연 염색,짚풀 공예"],["벽골제마을","김제시","부량면 벽골제로 379","",35.749,126.8491,"피자 만들기,연날리기,전통놀이"],["조수골마을","김제시","백산면 조종로 92-16","063-548-8885",35.8627,126.8889,"승마,양궁,강정 만들기"],["남포마을","김제시","성덕면 지평선로 124","063-545-8858",35.8111,126.7884,"피자 만들기,두부 만들기,새끼 꼬기"],["안덕마을","완주군","구이면 장파길 72","063-227-1000",35.6951,127.0998,"한증막,천연 염색,두부 만들기"],["오성한옥마을","완주군","소양면 오도길 73","",35.9073,127.2365,"다도,떡메치기,한옥 체험"],["창포마을","완주군","고산면 대아저수로 385","063-261-7373",35.9874,127.259,"비누 만들기,떡메치기,천연 염색"],["원연장마을","진안군","진안읍 원연장1길 21-1","063-433-2022",35.7797,127.3927,"연잎밥 만들기,피자 만들기,짚풀 공예"],["하가막마을","진안군","진안읍 오가로 571","",35.8016,127.5154,"카누 타기,두부 만들기,머그컵 만들기"],["씨없는곶감(학동)마을","진안군","정천면 봉학로 419-12","063-432-3337",35.8888,127.3963,"곶감 만들기,다슬기 잡기,얼음썰매"],["앞섬마을","무주군","무주읍 내도로 174-26","",36.0189,127.6485,"자전거 타기,복숭아 따기,향초 만들기"],["호롱불마을","무주군","설천면 무설로 700","063-322-8001",36.0162,127.7163,"카누 타기,떡메치기"],["치목삼베마을","무주군","적상면 치목길 83","063-324-1000",35.931,127.7096,"삼베 짜기,두부 만들기,블루베리 따기"],["용바우마을","장수군","천천면 진장로 1433","",35.7452,127.5375,"피자 만들기,사과 따기,미니골프"],["유정담","장수군","번암면 남양길 12","063-353-9961",35.4933,127.5353,"별 보기,사과 따기,피자 만들기"],["논개생가(주촌)마을","장수군","장계면 논개생가길 21-5","",35.6783,127.6204,"별 보기,비누 만들기,두부 만들기"],["임실치즈마을","임실군","임실읍 치즈마을1길 4","063-643-3700",35.6363,127.2948,"치즈 만들기,피자 만들기,경운기 타기"],["다락골신전마을","임실군","관촌면 상월로 478","",35.7199,127.2686,"도자기 만들기,고추장 만들기"],["학정마을","임실군","삼계면 학정3길 43","063-644-8821",35.4922,127.2237,"강정 만들기,전통놀이"],["순창 고추장익는마을","순창군","구림면 산내길 38","063-653-7117",35.4838,127.1167,"고추장 만들기,떡볶이 만들기,블루베리 따기"],["적성슬로공동체","순창군","적성면 적성로 338-1","",35.4101,127.2159,"카누 타기,빵 만들기,목공"],["버들나루터마을","순창군","유등면 유등로 621","063-652-8157",35.3742,127.198,"딸기 따기,카누 타기,떡메치기"],["책마을해리","고창군","해리면 월봉성산길 88","",35.47,126.4833,"책 만들기,한지 활자 체험"],["사등마을","고창군","심원면 사등길 28","",35.5342,126.556,"갯벌 체험,소금 만들기,조개 공예"],["강선달마을","고창군","상하면 진암구시포로 495","063-563-6337",35.4429,126.4402,"조개 캐기,복분자 따기,송편 만들기"],["우동우리밀마을","부안군","보안면 반계로 14","063-581-9445",35.6117,126.6329,"도자기 만들기,두부 만들기"],["유유홍잠마을","부안군","변산면 유유누에길 3","",35.63,126.5108,"누에고치 공예,오디 따기"],["청호수마을","부안군","하서면 영성로 258","063-581-5077",35.7289,126.6551,"도자기 만들기,클라이밍,천연 염색"]];
 const REAL=[...MK.map((m,i)=>({id:'k'+i,real:true,name:m[1],zone:near1(m[0],m[6],m[7]),ll:[m[6],m[7]],cat:'시장',menu:'',addr:m[0]+' '+m[2],stores:m[3],days:m[4],tel:m[5],price:null,pay:null,en:null,open:null,close:null,acc:pad(''),bf:/b/.test(m[8]),low:/l/.test(m[8]),tags:['market',...(m[4]!=='상설'?['five',...(isDay(m[4],NOW)?['today']:[])]:[]),...(/c/.test(m[8])?['c100']:[])],src:'전북경제포털',mf:MF[m[0]+m[1]]||'',dq:!!DQ[m[0]+m[1]]})).map(s=>s.dq?{...s,tags:s.tags.filter(t=>t!=='today')}:s),
 ...FD.map(f=>{const k=f[5],shop=k==='SHOP',cafe=/^(05|0301)/.test(k),g=shop?['craft']:cafe?['sweet']:/^02/.test(k)?['world']:kinds(f[1]+' '+(f[11]||'')),h=f[8]?f[8].match(/\d\d(?=:)/g).map(Number):null;return{id:'r'+f[0],real:true,name:f[1],nameEn:f[6],zone:near1('전주시',f[3],f[4]),ll:[f[3],f[4]],cat:shop?'공방':cafe?'카페':'식당',menu:f[11]||'',addr:'전주시 '+f[2],tel:f[10]||'',hrs:f[8]||'',note:f[12]||'',price:null,pay:null,en:null,open:h?h[0]:null,close:h?h[h.length-1]:null,acc:pad(f[9]||''),bf:!!f[7],tags:g,src:'한국관광공사'}}),
 /* 전통시장 상점 조사(2020년): 오래된 자료라 old로 표시하고, 순서와 코스에서 최근 자료를 앞세운다 */
 ...SH.flatMap(([c,m,d,L])=>L.map(x=>{const t=x[4],g=t===0?kinds(x[0]):t===1?['sweet']:t===3?['fish']:t===6?['craft']:[],h=x[5]?x[5].match(/\d\d(?=:)/g).map(Number):null;return{id:'m'+hash(c+m+x[0]).toString(36),real:true,old:true,mkt:m,dq:!!DQ[c+m],name:x[0],zone:near1(c,x[2],x[3]),ll:[x[2],x[3]],cat:t===0?'식당':t===1?'카페':t===6?'공방':'장보기',sub:SUB[t],menu:'',addr:c+' '+x[1],tel:'',days:d||undefined,hrs:x[5],note:'',price:null,pay:null,en:null,open:h?h[0]:null,close:h?h[1]:null,acc:pad(''),bf:false,tags:g,src:'전통시장 상점 조사(2020년)'}})),
-...NG.map(x=>({id:'n'+x[0],real:true,ng:true,name:x[1],zone:near1('전주시',x[3],x[4]),ll:[x[3],x[4]],cat:'장보기',sub:'동네 슈퍼',menu:'',addr:'전주시 '+x[2],tel:x[5],hrs:'',note:'',price:null,pay:null,en:null,open:null,close:null,acc:pad(''),bf:false,tags:[],src:'전주시 나들가게 현황(2026년 7월)'}))];
+...NG.map(x=>({id:'n'+x[0],real:true,ng:true,name:x[1],zone:near1('전주시',x[3],x[4]),ll:[x[3],x[4]],cat:'장보기',sub:'동네 슈퍼',menu:'',addr:'전주시 '+x[2],tel:x[5],hrs:'',note:'',price:null,pay:null,en:null,open:null,close:null,acc:pad(''),bf:false,tags:[],src:'전주시 나들가게 현황(2026년 7월)'})),
+...XP.map(x=>({id:'x'+hash(x[1]+x[0]).toString(36),real:true,exp:true,name:x[0],zone:near1(x[1],x[4],x[5]),ll:[x[4],x[5]],cat:'체험',sub:'체험마을',prog:x[6].split(','),menu:'',addr:x[1]+' '+x[2],tel:x[3],hrs:'',note:'',min:90,price:null,pay:null,en:null,open:null,close:null,acc:pad(''),bf:false,tags:['make'],src:'농어촌체험휴양마을 표준데이터(2026년 9월)'}))];
 const FS=[['바래봉 눈썰매장','남원시','지리산허브밸리','','',['2027-01-01','2027-02-08','09:00','16:00'],35.44,127.525],['춘향제','남원시','광한루원과 요천','2026-04-30','2026-05-06',['2027-04-30','2027-05-06'],35.403,127.379],
 ['고창청보리밭축제','고창군','공음면 학원농장','2026-04-18','2026-05-10'],['부안마실축제','부안군','부안해뜰마루 지방정원','2026-05-02','2026-05-05'],['무주반딧불축제','무주군','무주 등나무운동장','2026-09-04','2026-09-12'],['장수한우랑사과랑축제','장수군','의암공원과 누리파크','2026-09-10','2026-09-13'],['진안홍삼축제','진안군','마이산 북부','2026-09-18','2026-09-20'],['김제지평선축제','김제시','벽골제','2026-10-01','2026-10-05'],['군산시간여행축제','군산시','구시청광장과 시간여행마을','2026-10-02','2026-10-05'],['전주비빔밥축제','전주시','덕진공원','2026-10-02','2026-10-04'],['완주와일드&로컬푸드축제','완주군','고산자연휴양림','2026-10-02','2026-10-04'],['정읍구절초꽃축제','정읍시','구절초 지방정원','2026-10-08','2026-10-18'],['임실N치즈축제','임실군','임실치즈테마파크와 임실읍','2026-10-08','2026-10-11'],['남원흥부제','남원시','광한루원과 요천둔치','2026-10-09','2026-10-11'],['순창장류축제','순창군','순창전통고추장민속마을','2026-10-15','2026-10-18'],['고창모양성제','고창군','고창읍성','2026-10-15','2026-10-19'],['부안붉은노을축제','부안군','변산해수욕장','2026-10-16','2026-10-18'],['익산천만송이국화축제','익산시','중앙체육공원','2026-10-23','2026-11-01']].map((f,i)=>({i,name:f[0],city:f[1],at:f[2],a:f[3],b:f[4],nx:f[5]||null,ll:f[6]?[f[6],f[7]]:null}));
 /* 날짜가 확정된 축제만 그 날짜의 코스에 들어간다 */
@@ -3827,7 +3901,7 @@ function parse(t){if(!/[가-힣]/.test(t)){t=t.toLowerCase();for(const [v,k] of 
  if(/어르신|부모님|할머니|할아버지|무릎|노약자/.test(r))add('entry','rest');if(/입식|(^|[^기]\s*)의자/.test(r))add('seat');
  if(/화장실/.test(r))add('toilet');if(/주차/.test(r))add('park');
  if(/키오스크|호출벨|직원|저시력|시각장애/.test(r))add('order');
- if(/공방|체험|만들기/.test(r))o.cat='공방';else if(/카페|커피|디저트|빵|찻집|차\s*한/.test(r))o.cat='카페';else if(/반찬|장보기|떡|채소/.test(r))o.cat='장보기';else if(/미용|수선|문구|세탁/.test(r))o.cat='생활';else if(/밥|식당|혼밥|점심|저녁\s*먹|식사|맛집/.test(r)&&!o.taste.some(k=>TASTE.findIndex(x=>x[0]===k)<FOOD))o.cat='식당';
+ if(/공방/.test(r))o.cat='공방';else if(/카페|커피|디저트|빵|찻집|차\s*한/.test(r))o.cat='카페';else if(/반찬|장보기|떡|채소/.test(r))o.cat='장보기';else if(/미용|수선|문구|세탁/.test(r))o.cat='생활';else if(/밥|식당|혼밥|점심|저녁\s*먹|식사|맛집/.test(r)&&!o.taste.some(k=>TASTE.findIndex(x=>x[0]===k)<FOOD))o.cat='식당';
  const m=r.match(/(\d+(?:\.\d+)?)?\s*(만|천)\s*(?:(\d)\s*천)?\s*원/),n=r.match(/(\d[\d,]{3,})\s*원/);
  if(m)o.price=Math.round((m[1]?+m[1]:1)*(m[2]==='만'?10000:1000)+(m[3]?m[3]*1000:0));else if(n)o.price=+n[1].replace(/,/g,'');
  o.pay=/지역\s*화폐|상품권|돼지카드/.test(r);o.night=/밤|저녁|야간|늦게/.test(r);o.en=/외국인|외국어|영어|영문|english|foreign/i.test(r);
@@ -3853,9 +3927,9 @@ const kindP=s=>{const k=(s.tags||[]).find(t=>TASTE.findIndex(x=>x[0]===t)<FOOD);
 const priceP=p=>p==null?'<span class="note">가격 미확인</span>':`<b>${Number(p).toLocaleString()}원</b>`;
 function card(s,btn=true){const known=ACC.map((a,i)=>[a[2],s.acc[i],i,S.need.includes(a[0])]).filter(a=>a[1]!=='?'||a[3]).sort((a,b)=>b[3]-a[3]),nd=S.need.length,yes=S.need.filter(k=>accOf(s,k)==='1').length;
  return `<article class="shop ${sel===s.id?'on':''}" id="c-${esc(s.id)}" style="--c:${COL[s.cat]}"><div class="aw"></div><div class="in"><div><h3>${nameH(s)}</h3><span class="note">${cityOf(s)} · ${esc(s.cat)}${s.mkt?` · <span translate="no">${esc(s.mkt)}</span>`:''}${btn&&S.zone?` · 약 ${far(s,S.zone).toFixed(1)}km`:''}</span></div>${(s.tags||[]).length?`<p class="tags">${s.tags.map(k=>`<span${btn&&S.taste.includes(k)?' class="y"':''}>${TASTE.find(t=>t[0]===k)?.[1]||''}${(s.ok||[]).includes(k)?' (손님 확인)':''}</span>`).join('')}</p>`:''}
-${s.real&&!s.stores&&(s.tags||[]).length?'':`<p>${s.real?kindP(s):menuP(s)}</p>`}${s.addr?`<p class="note" translate="no">${esc(s.addr)}${s.tel?`<br>${esc(s.tel)}`:''}</p>`:''}<p class="note">${hoursP(s)}${s.pay?' · 지역화폐':''}${s.en?' · 외국어 메뉴':''}</p>
+${s.real&&!s.stores&&(s.tags||[]).length?'':`<p>${s.real?kindP(s):menuP(s)}</p>`}${s.prog?`<p><b>${s.prog.map(p=>`<span>${p}</span>`).join(' · ')}</b></p>`:''}${s.addr?`<p class="note" translate="no">${esc(s.addr)}${s.tel?`<br>${esc(s.tel)}`:''}</p>`:''}<p class="note">${hoursP(s)}${s.pay?' · 지역화폐':''}${s.en?' · 외국어 메뉴':''}</p>
 ${btn&&nd?`<p class="fit">필요한 편의 ${nd}개 중 ${yes}개 확인</p>`:''}<ul class="acc">${known.map(([l,v,i])=>`<li class="s${v==='?'?2:v}"><b aria-hidden="true">${v==='1'?'✓':v==='0'?'✕':'?'}</b><span>${i===0?(v==='0'?'입구에 턱 있음':v==='1'?'입구 턱 없음':'입구 턱 미확인'):l+(v==='?'?' 미확인':v==='0'?' 없음':'')}</span></li>`).join('')}</ul>${s.real&&!known.some(a=>a[1]!=='?')?`<p class="note">${s.bf?'관광공사 무장애 목록에 있는 곳':'편의정보 미확인'}</p>`:''}
-${s.mf?`<p class="note">${[s.mf[0]==='1'?'<span>공중화장실 있음</span>':'',s.mf[1]==='1'?'<span>주차장 있음</span>':'',s.mf[2]==='1'?'<span>온누리상품권</span>':''].filter(Boolean).join(' · ')} <span>(2020년 조사)</span></p>`:''}${s.old?'<p class="note"><b>조사한 지 오래됐습니다. 문을 여는지 확인하고 가세요.</b></p>':''}<p class="note">${flags[s.id]?'제보 접수, 다시 확인 중':s.real?'공공자료 · '+s.src:s.ref!=null?(s.vf?'사장님 등록, 확인됨':'사장님 등록, 확인 전'):'시연용 가상 가게'}</p>${btn?`<div class="row" style="margin-top:auto">${s.real?`<button class="go" data-go="${esc(s.id)}">갈게요</button><a class="btn" href="${mapUrl(s)}" target="_blank" rel="noopener">지도에서 보기</a>`:`<button class="go" data-go="${esc(s.id)}">${s.acc.includes('?')&&S.need.some(k=>accOf(s,k)==='?')?'물어보고 갈게요':'갈게요'}</button>`}<button data-c="${esc(s.id)}" aria-pressed="${CMP.includes(s.id)}">비교</button>${s.real?(s.cat==='시장'?'':`<button data-own="${esc(s.id)}">우리 가게예요</button>`+(s.old?`<button data-flag="${esc(s.id)}">${flags[s.id]?'제보 취소':'문 닫았어요'}</button>`:'')):`<button data-flag="${esc(s.id)}">${flags[s.id]?'제보 취소':'정보가 달라요'}</button>`}</div>`:''}</div></article>`}
+${s.mf?`<p class="note">${[s.mf[0]==='1'?'<span>공중화장실 있음</span>':'',s.mf[1]==='1'?'<span>주차장 있음</span>':'',s.mf[2]==='1'?'<span>온누리상품권</span>':''].filter(Boolean).join(' · ')} <span>(2020년 조사)</span></p>`:''}${s.old?'<p class="note"><b>조사한 지 오래됐습니다. 문을 여는지 확인하고 가세요.</b></p>':''}${s.exp?'<p class="note">체험은 예약이 필요할 수 있습니다. 가기 전에 확인하세요.</p>':''}<p class="note">${flags[s.id]?'제보 접수, 다시 확인 중':s.real?'공공자료 · '+s.src:s.ref!=null?(s.vf?'사장님 등록, 확인됨':'사장님 등록, 확인 전'):'시연용 가상 가게'}</p>${btn?`<div class="row" style="margin-top:auto">${s.real?`<button class="go" data-go="${esc(s.id)}">갈게요</button><a class="btn" href="${mapUrl(s)}" target="_blank" rel="noopener">지도에서 보기</a>`:`<button class="go" data-go="${esc(s.id)}">${s.acc.includes('?')&&S.need.some(k=>accOf(s,k)==='?')?'물어보고 갈게요':'갈게요'}</button>`}<button data-c="${esc(s.id)}" aria-pressed="${CMP.includes(s.id)}">비교</button>${s.real?(s.cat==='시장'?'':`<button data-own="${esc(s.id)}">우리 가게예요</button>`+(s.old?`<button data-flag="${esc(s.id)}">${flags[s.id]?'제보 취소':'문 닫았어요'}</button>`:'')):`<button data-flag="${esc(s.id)}">${flags[s.id]?'제보 취소':'정보가 달라요'}</button>`}</div>`:''}</div></article>`}
 const menuP=s=>[{m:s.menu,p:s.price},...(s.more||[])].map(x=>`${x.m?`<span translate="no">${esc(x.m)}</span>${LANG!=='ko'?` <span class="mt" data-m="${esc(x.m)}" translate="no">${esc(MT[LANG+x.m]||'')}</span>`:''}`:'메뉴 미등록'} ${priceP(x.p)}`).join('<br>')
 
 function toggles(el){el.innerHTML=AG.map((g,i)=>`<div class="g"><span class="lab">${g}</span><div>${AO.map(k=>ACC.find(a=>a[0]===k)).filter(a=>a[3]===i).map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${S.need.includes(k)}">${l}</button>`).join('')}</div></div>`).join('')}
@@ -3883,7 +3957,7 @@ let lim=12;function draw(count){if(count)lim=12;
  
 }
 const go=()=>draw(true);
-$('ex').innerHTML=['오늘 장날인 시장','한옥마을에서 걸어갈 비빔밥집','군산 전통시장','한옥마을 근처 카페','14개 시·군 축제'].map(t=>`<button type="button" data-q0="${t}">${t}</button>`).join('');
+$('ex').innerHTML=['오늘 장날인 시장','한옥마을에서 걸어갈 비빔밥집','군산 전통시장','한옥마을 근처 카페','직접 체험할 수 있는 곳','14개 시·군 축제'].map(t=>`<button type="button" data-q0="${t}">${t}</button>`).join('');
 $('ex').onclick=e=>{const b=e.target.closest('button');if(b){$('q').value=b.dataset.q0;ask()}};
 let sample=null,busy=0;
 /* 서버와 말하기 */
@@ -4008,7 +4082,7 @@ const fits=(s,t,m,d)=>{const h=openOn(s,d);return h&&(!h.length||(s.hrs?segs(s).
 const hm=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
 let AV=[],LAST=null;const every=()=>[...all(),...SPOT,...FSPOT],accOk=s=>S.need.every(k=>accOf(s,k)!=='0')&&!(AV.length&&avoid(s,AV))&&!/^s\d+$/.test(s.id),unsure=s=>S.need.filter(k=>accOf(s,k)!=='1'),risk=s=>unsure(s).length*2+(s.old?1.2:0)-(s.fest?30:0);
 function dayPlan(from,k,D0,R,five){const last=D0.length-1,d=D0[k],eve=$('stay').getAttribute('aria-pressed')==='true'||k<last;let cur=from,n=0;const add=[];
- for(const [t,m,cats] of [[630,60,['시장']],[720,60,['식당','시장']],[810,60,['명소','공방','시장']],[900,60,['카페','시장','공방']],...(eve?[[1080,70,['식당','시장']]]:[])]){
+ for(const [t,m,cats] of [[630,60,['시장']],[720,60,['식당','시장']],[810,60,S.taste.includes('make')||MUST?.exp?['체험','공방','명소','시장']:['명소','체험','공방','시장']],[900,60,['카페','시장','공방']],...(eve?[[1080,70,['식당','시장']]]:[])]){
   let best=null;for(const cat of cats){for(const s of every()){if(CS.length>1&&!CS.includes(cityOf(s)))continue;if(s.cat!==cat&&!(s.fest&&t<720&&m===60&&cat==='시장'&&FGO)||flags[s.id]||[...C,...add].some(c=>c.s.id===s.id)||!accOk(s)||apart(from,s)>R||!fits(s,t,m,d))continue;const v=apart(cur,s)+risk(s)+(s.low?-1:0)-(five&&s.days&&s.days!=='상설'?40:0)+hash(s.id+turn)%100/40-(MUST&&k===0&&s.id===MUST.id?1e4:0);if(!best||v<best.v)best={v,s}}if(best)break}
   if(best){add.push({d:k,t,m:best.s.min||m,s:best.s,why:''});cur=best.s;n++}}
  return n<2&&R<40?dayPlan(from,k,D0,R+15,five):add}
@@ -4047,17 +4121,17 @@ async function aiGo(q0){const q=$('aq').value.trim();if(!q)return $('aq').focus(
  const prev=LAST&&LAST.q!==q?LAST:null;if(prev&&!p.zone&&!p.city){p.av=[...new Set([...prev.av,...p.av])];p.need=[...new Set([...prev.need,...p.need])];if(prev.zone&&!p.av.includes('z:'+prev.zone))p.zone=prev.zone;p.city=prev.city}
  AV=p.av;const off=AV.filter(a=>a[0]==='z').map(a=>a.slice(2));if(off.includes(p.zone))p.zone='';if(!p.zone&&!p.city&&off.length)p.city=ZONES[off[0]][0];if(AV.includes('y:'+p.city)){p.city='';p.zone=''}
  if(MUST&&!q.includes(MUST.name)&&!(MUST.nameEn&&q.includes(MUST.nameEn)))MUST=null;if(MUST){p.zone=MUST.zone;p.city=''}const mp=MUST;
- LAST={q,zone:p.zone,city:p.city,av:AV,need:p.need};S.need=p.need;draw(false);
+ LAST={q,zone:p.zone,city:p.city,av:AV,need:p.need};S.need=p.need;S.taste=p.taste.includes('make')?[...new Set([...S.taste,'make'])]:S.taste.filter(k=>k!=='make');draw(false);
  {const a=[...(CS.length>1?CS:[p.zone?p.zone+' 주변':p.city]),...p.taste.map(k=>TASTE.find(t=>t[0]===k)[1]),...p.need.map(nm),...avT(AV).map(a=>avN(a)+' 제외')].filter(Boolean);$('ar').textContent=a.length?'알아들은 조건: '+a.join(', '):''}
  const zc=p.city?zs.filter(z=>ZONES[z][0]===p.city&&off.every(o=>km(z,o)>1.3)):[],z0=p.zone||(zc.length?zc[hash(q+aiBusy)%zc.length]:p.city?zs.find(z=>ZONES[z][0]===p.city):''),five=p.taste.includes('today')||p.taste.includes('five');
  let from=mp?{ll:mp.ll,zone:mp.zone}:z0?{ll:[ZONES[z0][1],ZONES[z0][2]]}:null;if(!from&&five){const m=all().filter(s=>s.days&&s.days!=='상설'&&isDay(s.days,d));if(m.length)from=m[hash(q+aiBusy)%m.length]}
  const known=!!from;if(!from){const a=zs.filter(z=>!off.includes(z)&&!AV.includes('y:'+ZONES[z][0])),z=a[hash(q+aiBusy)%a.length];from={ll:[ZONES[z][1],ZONES[z][2]],zone:z}}
  const AN=anchors(from,Math.max(nD,CS.length)),near=s=>Math.min(...AN.map(a=>apart(a,s))),rank=s=>risk(s)+hit(s,p).length*-6+near(s)*.5+(s.low?-1:0)+(s.days&&s.days!=='상설'?-2:0)+hash(s.id+aiBusy)%100/50;
  const opens=s=>D0.map((x,i)=>openOn(s,x)?i+1:0).filter(Boolean),ok=every().filter(s=>!flags[s.id]&&opens(s).length&&accOk(s)),byCat=(c,n)=>{const a=ok.filter(s=>s.cat===c).sort((a,b)=>rank(a)-rank(b)),k={};return(nD>1||CS.length>1?a.filter(s=>(k[cityOf(s)]=(k[cityOf(s)]||0)+1)<=(c==='시장'?5:c==='식당'?6:3)):a).slice(0,n)};
- const L0=[...new Set([...byCat('시장',nD>1?22:14),...byCat('식당',nD>1?16:14),...byCat('카페',7),...byCat('공방',nD>1?3:5),...byCat('명소',12),...byCat('장보기',nD>1?0:4)])].filter(s=>near(s)<=(nD>1||CS.length>1?25:known?35:45)),N0=L0.filter(s=>apart(from,s)<=12),L=nD===1&&CS.length<2&&known&&N0.length>=5?N0:L0;if(mp&&!L.includes(mp))L.unshift(mp);
+ const L0=[...new Set([...byCat('시장',nD>1?22:14),...byCat('식당',nD>1?16:14),...byCat('카페',7),...byCat('공방',nD>1?3:5),...byCat('체험',p.taste.includes('make')?8:4),...byCat('명소',12),...byCat('장보기',nD>1?0:4)])].filter(s=>near(s)<=(nD>1||CS.length>1?25:known?35:45)),N0=L0.filter(s=>apart(from,s)<=12),L=nD===1&&CS.length<2&&known&&N0.length>=5?N0:L0;if(mp&&!L.includes(mp))L.unshift(mp);
  $('as').textContent='AI가 실제 자료에서 코스를 고르는 중입니다…';$('ag').disabled=true;
  try{if(!sample)throw{code:'none'};if(L.length<3)throw{code:'few'};
-  let o;for(let k=0;k<2;k++)try{o=await ai('course',{q,lang:LANG,date:D0.map((x,i)=>`${i+1}일차 ${mmdd(x)} ${DW[x.getDay()]}요일`).join(', '),days:nD,cur:ctitle?C.map(c=>[c.d+1,c.s.id,hm(c.t)]):[],prev:prev?.q||'',avoid:avT(AV).map(avN),L:L.map(s=>({id:s.id,name:s.name,type:s.cat,kind:s.spot?s.menu:s.tags.map(k=>TASTE.find(t=>t[0]===k)?.[1]).join(','),city:cityOf(s),ll:s.ll||[ZONES[s.zone][1],ZONES[s.zone][2]],open:(h=>h.length?hm(h[0])+'-'+hm(h[1]):'미확인')(openOn(s,D0[opens(s)[0]-1])),openDays:opens(s).length<nD?opens(s):undefined,market:s.days||undefined,needCheck:unsure(s).map(nm)}))});break}catch(x){if(k||x?.code!=='ai_failed'&&x?.code!=='server')throw x}
+  let o;for(let k=0;k<2;k++)try{o=await ai('course',{q,lang:LANG,date:D0.map((x,i)=>`${i+1}일차 ${mmdd(x)} ${DW[x.getDay()]}요일`).join(', '),days:nD,cur:ctitle?C.map(c=>[c.d+1,c.s.id,hm(c.t)]):[],prev:prev?.q||'',avoid:avT(AV).map(avN),L:L.map(s=>({id:s.id,name:s.name,type:s.cat,kind:s.prog?s.prog.join(','):s.spot?s.menu:s.tags.map(k=>TASTE.find(t=>t[0]===k)?.[1]).join(','),city:cityOf(s),ll:s.ll||[ZONES[s.zone][1],ZONES[s.zone][2]],open:(h=>h.length?hm(h[0])+'-'+hm(h[1]):'미확인')(openOn(s,D0[opens(s)[0]-1])),openDays:opens(s).length<nD?opens(s):undefined,market:s.days||undefined,needCheck:unsure(s).map(nm)}))});break}catch(x){if(k||x?.code!=='ai_failed'&&x?.code!=='server')throw x}
   if(id!==aiBusy)return;const used=new Set(),N=[];
   for(const x of Array.isArray(o?.stops)?o.stops:[]){const s=L.find(k=>k.id===x?.id),m=/^(\d{1,2}):(\d\d)$/.exec(x?.time||'');if(!s||!m||used.has(s.id))continue;const k=nD>1?Math.round(Number(x.day))-1:0;if(!(k>=0&&k<nD))continue;const t=+m[1]*60+ +m[2],mi=Math.min(180,Math.max(20,Math.round(Number(x.min)||60)));if(t>1380||!fits(s,t,Math.min(mi,30),D0[k])||N.filter(n=>n.d===k).length>=7)continue;used.add(s.id);N.push({d:k,t,m:mi,s,why:String(x.why||'').slice(0,200)})}
   if(N.length<2)throw{code:'bad'};C=N;{const A=AN;D0.forEach((x,k)=>{if(!C.some(c=>c.d===k)){turn++;C.push(...dayPlan(A[k],k,D0,25,five))}})}if(mp&&!C.some(c=>c.s.id===mp.id)){const i=C.findIndex(c=>c.d===0&&c.s.cat==='명소'),j=i>=0?i:C.findIndex(c=>c.d===0&&c.s.cat!=='식당');if(j>=0&&C.filter(c=>c.d===0).length>3||i>=0)C[j]={...C[j],s:mp,why:''};else C.push({d:0,t:Math.max(...C.filter(c=>c.d===0).map(c=>c.t+c.m),780)+40,m:mp.min,s:mp,why:''})}C.sort((a,b)=>a.d-b.d||a.t-b.t);
@@ -4203,9 +4277,14 @@ const PG=['find','fest','course','owner','about','shop'];let first=true;
 let FGO=0;const FD2=x=>x.replace(/-0?/g,'.'),span=(a,b)=>FD2(a)+'~'+FD2(b).replace(/^\d+\./,''),today=()=>ymd(new Date()),fkey=f=>{const n=today();if(f.nx&&f.nx[1]>=n)return'0'+f.nx[0];const m=f.a.slice(5);return(m>=n.slice(5)?'1':'2')+m};
 const fcnt=c=>REAL.filter(s=>cityOf(s)===c).length,fcard=f=>{const n=today(),x=f.nx&&f.nx[1]>=n?f.nx:null,on=x&&x[0]<=n;return `<article class="fc ${x?'on':''}"><h3>${f.name}</h3><p>${f.city} · <span>${f.at}</span></p>${x?`<p><b>${on?'지금 열립니다':'다가오는 일정'}</b> <b translate="no">${span(x[0],x[1])}</b>${x[2]?` <span translate="no">${x[2]}~${x[3]}</span>`:''}</p>`:`<p><b>2027년 날짜 발표 전</b><br><span>2026년에 열린 날짜</span> <span translate="no">${span(f.a,f.b)}</span></p>`}<div class="row"><button class="go" data-fs="${f.i}">시장과 가게 ${fcnt(f.city)}곳 보기</button><button data-fc="${f.i}">${x?'축제 날짜로 코스 짜기':'이 동네 코스 짜기'}</button></div></article>`};
 const TP=[...new Set(SPOT.map(cityOf))],TREP=Object.keys(CITY).map(c=>c!=='전주시'&&SPOT.find(s=>cityOf(s)===c&&/^JB/.test(s.id))||SPOT.find(s=>cityOf(s)===c)).filter(Boolean);let tAll=false;
-const near3=p=>REAL.map(s=>[s,apart(p,s)]).sort((a,b)=>a[1]-b[1]).filter((x,i,a)=>x[1]<30).slice(0,3);
+const near3=p=>REAL.filter(s=>s.id!==p.id&&s.cat!=='체험').map(s=>[s,apart(p,s)]).sort((a,b)=>a[1]-b[1]).filter((x,i,a)=>x[1]<30).slice(0,3);
 const tcard=p=>{const L=near3(p);return `<article class="fc"><h3 translate="no">${esc(LANG!=='ko'&&p.nameEn||p.name)}</h3>${LANG!=='ko'&&p.nameEn?`<p class="note" translate="no">${esc(p.name)}</p>`:''}<p>${cityOf(p)} · <span>${p.menu}</span></p>${L.length?`<p><b>가까운 가게</b></p><div class="tn">${L.map(([s,d])=>`<button type="button" data-tg="${esc(s.id)}"><span translate="no">${esc(s.name)}</span> <span translate="no">${d<1?'1km 안':Math.round(d)+'km'}</span></button>`).join('')}</div>`:''}<div class="row"><button class="go" data-tc="${esc(p.id)}">이곳 넣어 코스 짜기</button><a class="btn" href="https://map.naver.com/p/search/${encodeURIComponent(cityOf(p)+' '+p.name)}" target="_blank" rel="noopener">지도에서 보기</a></div><p class="note">${esc(p.src)}</p></article>`};
-function tour(){const c=$('fcity').value,L=c?SPOT.filter(p=>cityOf(p)===c):tAll?SPOT:TREP,n=c==='전주시'&&!tAll?8:99;$('tlist').innerHTML=L.slice(0,n).map(tcard).join('');$('tmore').hidden=tAll||(c?L.length<=n:false)}
+let xAll=false;const XPS=REAL.filter(s=>s.exp),XREP=Object.keys(CITY).map(c=>XPS.find(s=>cityOf(s)===c)).filter(Boolean);
+const xcard=s=>{const L=near3(s).slice(0,2);return `<article class="fc"><h3>${nameH(s)}</h3><p>${cityOf(s)} · <span>체험마을</span></p><p><b>${s.prog.map(p=>`<span>${p}</span>`).join(' · ')}</b></p>${L.length?`<p><b>가까운 가게</b></p><div class="tn">${L.map(([q,d])=>`<button type="button" data-xg="${esc(q.id)}"><span translate="no">${esc(q.name)}</span> <span translate="no">${d<1?'1km 안':Math.round(d)+'km'}</span></button>`).join('')}</div>`:''}<div class="row"><button class="go" data-xg="${esc(s.id)}">갈게요</button><button type="button" data-xc="${esc(s.id)}">이곳 넣어 코스 짜기</button><a class="btn" href="${mapUrl(s)}" target="_blank" rel="noopener">지도에서 보기</a></div></article>`};
+function xps(){const c=$('fcity').value,L=c?XPS.filter(s=>cityOf(s)===c):xAll?XPS:XREP;$('xlist').innerHTML=L.map(xcard).join('');$('xmore').hidden=!!c||xAll}
+$('xmore').onclick=()=>{xAll=true;xps()};$('jx').onclick=e=>{e.preventDefault();$('hx').scrollIntoView({behavior:'smooth'})};
+$('xlist').onclick=e=>{const g=e.target.closest('[data-xg]'),c=e.target.closest('[data-xc]');if(g)return openPl(shopOf(g.dataset.xg));if(c){const s=shopOf(c.dataset.xc),y=cityOf(s).slice(0,2);setN(0);MUST=s;$('aq').value=LANG==='ko'?`${s.name.startsWith(y)?'':y+' '}${s.name}에서 체험하고 시장과 식당 들르는 하루`:`${tr1(cityOf(s))}, ${s.name}: ${tr1('체험')}, ${tr1('시장')}, ${tr1('식당')}`;LAST=null;location.hash='course';aiGo(`${y} ${s.name} 체험 시장과 식당`)}};
+function tour(){xps();const c=$('fcity').value,L=c?SPOT.filter(p=>cityOf(p)===c):tAll?SPOT:TREP,n=c==='전주시'&&!tAll?8:99;$('tlist').innerHTML=L.slice(0,n).map(tcard).join('');$('tmore').hidden=tAll||(c?L.length<=n:false)}
 $('tmore').onclick=()=>{tAll=true;tour()};$('lang').addEventListener('change',()=>setTimeout(tour));$('jt').onclick=e=>{e.preventDefault();$('ht').scrollIntoView({behavior:'smooth'})};$('jf').onclick=e=>{e.preventDefault();$('hf').scrollIntoView({behavior:'smooth'})};
 $('tlist').onclick=e=>{const g=e.target.closest('[data-tg]'),c=e.target.closest('[data-tc]');if(g)return openPl(shopOf(g.dataset.tg));if(c){const p=SPOT.find(x=>x.id===c.dataset.tc),y=cityOf(p).slice(0,2);setN(0);MUST=p;$('aq').value=LANG==='ko'?`${y} ${p.name} 보고 시장과 식당 들르는 하루`:`${tr1(cityOf(p))}, ${p.nameEn||p.name}: ${tr1('시장')}, ${tr1('식당')}`;LAST=null;location.hash='course';aiGo(`${y} ${p.name} 시장과 식당`)}};
 function fest(){tour();const c=$('fcity').value,L=FS.filter(f=>!c||f.city===c).sort((a,b)=>fkey(a)<fkey(b)?-1:1);$('flist').innerHTML=L.map(fcard).join('')}
@@ -4254,7 +4333,7 @@ $('vgo').onclick=()=>{if(LANG!=='ko'){$('lang').value='ko';$('lang').dispatchEve
 $('vmic').onclick=()=>{vTurn++;if(VR){try{VR.stop()}catch{}return}vHear()};$('vend').onclick=vClose;$('vd').addEventListener('close',()=>{if(vOn)vClose()});$('vbtn').onclick=e=>{const b=e.target.closest('[data-v]');if(b){vTurn++;if(VR){try{VR.abort()}catch{}VR=null}vDo(b.dataset.v)}};
 micBtn(b=>$('ex').before(b),()=>$('q'),()=>ask());micBtn(b=>$('aq').after(b),()=>$('aq'));
 new MutationObserver(()=>{const i=$('dl').querySelector('textarea');if(i&&!i.nextElementSibling)micBtn(b=>i.after(b),()=>i.isConnected?i:null)}).observe($('dl'),{childList:true,subtree:true});
-const DOTS=(()=>{const R=REAL.map((x,i)=>[x,(i*1597)%REAL.length]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]),T={p:s=>s.price?2:0,a:s=>/1/.test(s.acc||'')?2:0,h:s=>s.open==null?0:s.old?1:2};let k='a',sel=null,G={};const has={p:'가격',a:'입구 턱·화장실',h:'영업시간'};
+const DOTS=(()=>{const RL=REAL.filter(x=>!x.exp),R=RL.map((x,i)=>[x,(i*1597)%RL.length]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]),T={p:s=>s.price?2:0,a:s=>/1/.test(s.acc||'')?2:0,h:s=>s.open==null?0:s.old?1:2};let k='a',sel=null,G={};const has={p:'가격',a:'입구 턱·화장실',h:'영업시간'};
 const paint=()=>{const c=$('dots'),W=c.clientWidth;if(!W)return;const g=W<600?8:14,n=Math.floor(W/g),H=Math.ceil(R.length/n)*g+g,d=devicePixelRatio||1,x=c.getContext('2d'),on=[];c.width=W*d;c.height=H*d;c.style.height=H+'px';x.scale(d,d);G={g,n};
 const dot=(i,r,f)=>{x.fillStyle=f;x.beginPath();x.arc((i%n+.5)*g,(Math.floor(i/n)+1)*g,r,0,7);x.fill()};R.forEach((s,i)=>{const v=T[k](s);if(v===2)on.push(i);else dot(i,g*.27,v?'#a9b0bd':'#464b56')});on.forEach(i=>{dot(i,g*.95,'#15171c');dot(i,g*.72,'#ffc91f')});if(sel){const i=R.indexOf(sel);dot(i,g*1.15,'#fff');dot(i,g*.8,T[k](sel)===2?'#ffc91f':'#0b4fc4')}$('dlist').innerHTML='<button type="button" class="any" data-d="?">아무 가게나 보기</button>'+on.map(i=>`<button type="button" data-d="${i}">${esc(R[i].name)}</button>`).join('');
 const o=R.filter(s=>T[k](s)===1).length,N=v=>v.toLocaleString('ko-KR');$('dlg2').innerHTML=`<span style="--c:#ffc91f">확인됨 ${on.length}곳</span>${o?`<span style="--c:#a9b0bd">2020년 자료뿐 ${N(o)}곳</span>`:''}<span style="--c:#464b56">모름 ${N(R.length-on.length-o)}곳</span>`;c.setAttribute('aria-label',$('dlg2').textContent)};
