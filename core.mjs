@@ -102,6 +102,7 @@ export function createApi({ store, env = {}, webpush, fetchAI = fetch }) {
         const r = await store.get(key); if (!r || !fresh(r.data)) throw new Bad(404, 'no_visit');
         const c = r.data.v, guest = okKey(b.k) && same(r.data.g, hash(b.k)), owner = isDemo(c.shop) || await owns(c.shop, b.ok);
         if (b.act === 'reply' && owner && c.st === 'wait' && ['ok', 'move', 'no'].includes(b.to) && (b.to !== 'move' || c.hour < 23)) c.st = b.to;
+        else if (b.act === 'msg' && owner && ['wait', 'move', 'ok'].includes(c.st) && str(b.to?.ko, 200)) c.say = { ko: str(b.to.ko, 200), tr: str(b.to.tr, 400) };
         else if (b.act === 'yes' && guest && c.st === 'move') { c.hour++; c.st = 'ok'; }
         else if (b.act === 'done' && guest && c.st === 'ok') c.st = 'done';
         else if (b.act === 'cancel' && guest && ['wait', 'move', 'ok'].includes(c.st)) c.st = 'cancel';
@@ -151,7 +152,7 @@ export function createApi({ store, env = {}, webpush, fetchAI = fetch }) {
       if (used >= (Number(env.AI_DAILY_LIMIT) || 300)) throw new Bad(429, 'rate_limited');
       await store.set(day, used + 1);
       // 생각하는 분량도 max_tokens에 들어가므로 넉넉히 준다. 짧은 일은 생각을 끈다
-      const base = { model: env.ANTHROPIC_MODEL || 'claude-haiku-5-5', max_tokens: p.max, system: p.system, messages: [{ role: 'user', content: p.user }] };
+      const base = { model: env.ANTHROPIC_MODEL || 'claude-haiku-5-5', max_tokens: p.max, system: p.system, messages: [{ role: 'user', content: p.img ? [{ type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data: p.img } }, { type: 'text', text: p.user }] : p.user }] };
       const call = body => fetchAI((env.ANTHROPIC_BASE_URL || 'https://api.anthropic.com').replace(/\/+$/, '') + '/v1/messages', {
         method: 'POST', signal: AbortSignal.timeout(40000),
         headers: { 'content-type': 'application/json', 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01' }, body: JSON.stringify(body)
@@ -195,7 +196,8 @@ export function createApi({ store, env = {}, webpush, fetchAI = fetch }) {
       let b = {};
       if (req.method === 'POST') {
         const o = req.headers.get('origin'); if (o && new URL(o).host !== u.host) throw new Bad(403, 'origin');
-        const t = await req.text(); if (t.length > 40000) throw new Bad(413, 'too_big');
+        if (Number(req.headers.get('content-length')) > 16e5) throw new Bad(413, 'too_big');
+        const t = await req.text(); if (t.length > (name === 'ai' && t.startsWith('{"task":"photo"') ? 16e5 : 40000)) throw new Bad(413, 'too_big');
         try { b = JSON.parse(t); } catch { throw new Bad(400, 'bad_json'); }
         if (!b || typeof b !== 'object') throw new Bad(400, 'bad_json');
       }
