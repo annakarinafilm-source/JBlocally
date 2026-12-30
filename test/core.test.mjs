@@ -32,7 +32,7 @@ export async function flow(call) {
   assert.equal((await call('visit', { act: 'done', v, k: K('g') })).v.st, 'done');
   assert.deepEqual((await call('visit', { act: 'tv', v, k: K('g'), to: ['quiet', 'best'] })).v.tv, ['quiet']);
   r = await call('sync', { visits: [{ ...v, k: K('g') }], full: true });
-  assert.equal(r.visits[0].st, 'done'); assert.equal(r.fix.mabc, '1??1??'); assert.deepEqual(r.votes, { mabc: ['quiet'] });
+  assert.equal(r.visits[0].st, 'done'); assert.equal(r.fix.mabc, '1??1????????'); assert.deepEqual(r.votes, { mabc: ['quiet'] });
   assert.ok(!JSON.stringify(r).includes(K('g')));
   assert.equal((await call('shop', { del: true, id: 'mabc', k: K('x') })).s, 403);
   assert.equal((await call('shop', { del: true, id: 'mabc', k: K('a') })).s, 200);
@@ -67,10 +67,11 @@ test('가게 주인 확인 전에는 기존 가게를 대신하지 못한다', a
   assert.equal((await make()('admin', { key: '', act: 'list' })).s, 503);
 });
 test('AI는 정해진 일만 하고 하루 한도를 지킨다', async () => {
-  let sent, text = '```json\n{"taste":["market"]}\n```';
-  const call = make(fileStore(), { ANTHROPIC_API_KEY: 'k', AI_DAILY_LIMIT: '2' }, { fetchAI: async (u, o) => { sent = JSON.parse(o.body); return Response.json({ content: [{ type: 'text', text }] }); } });
-  assert.deepEqual((await call('ai', { task: 'parse', t: 'markets in Gunsan' })).json, { taste: ['market'] }); assert.match(sent.messages[0].content, /markets in Gunsan/);
+  let sent, url, text = '```json\n{"taste":["market"]}\n```';
+  const call = make(fileStore(), { ANTHROPIC_API_KEY: 'k', ANTHROPIC_BASE_URL: 'https://gw.test/', AI_DAILY_LIMIT: '2' }, { fetchAI: async (u, o) => { url = u; sent = JSON.parse(o.body); return Response.json({ content: [{ type: 'text', text }] }); } });
+  assert.deepEqual((await call('ai', { task: 'parse', t: 'markets in Gunsan' })).json, { taste: ['market'] }); assert.equal(url, 'https://gw.test/v1/messages'); assert.match(sent.messages[0].content, /markets in Gunsan/);
   assert.equal((await call('ai', { task: 'free', prompt: 'x' })).s, 400);
+  assert.equal(sent.thinking.type, 'disabled');
   text = 'no'; assert.equal((await call('ai', { task: 'parse', t: 'a' })).s, 502);
   assert.equal((await call('ai', { task: 'parse', t: 'a' })).s, 429);
   assert.equal((await make()('ai', { task: 'parse', t: 'a' })).s, 503);
@@ -91,4 +92,10 @@ test('앱을 닫아도 알림이 간다', async () => {
   await call('visit', { act: 'new', v: visit(), k: K('g') });
   assert.equal(sent.length, 1); assert.equal(sent[0][1].title, '새 가게에 손님이 옵니다'); assert.equal((await call('config')).push.length > 80, true);
   await call('push', { shop: 'mabc', k: K('a'), sub: sub('fcm.googleapis.com'), off: true }); await call('visit', { act: 'new', v: visit({ id: 'v2' }), k: K('g') }); assert.equal(sent.length, 1);
+});
+test('AI 코스는 뺄 곳을 전하고, 설정을 거절당하면 한 번 더 부른다', async () => {
+  const bodies = [], call = make(fileStore(), { ANTHROPIC_API_KEY: 'k' }, { fetchAI: async (u, o) => { bodies.push(JSON.parse(o.body)); return bodies.length === 1 ? new Response('no', { status: 400 }) : Response.json({ content: [{ type: 'thinking', thinking: '' }, { type: 'text', text: '{"title":"t","tip":"","stops":[]}' }] }); } });
+  const L = [1, 2, 3].map(i => ({ id: 'k' + i })), r = await call('ai', { task: 'course', q: '한옥마을 말고', prev: '전주 하루', avoid: ['한옥마을'], lang: 'ko', date: '12-30', L });
+  assert.equal(r.json.title, 't'); assert.equal(bodies.length, 2); assert.equal(bodies[0].output_config.format.type, 'json_schema'); assert.ok(!bodies[1].output_config);
+  assert.match(bodies[0].messages[0].content, /빼 달라고 한 것: \["한옥마을"\]/); assert.match(bodies[0].messages[0].content, /앞서 한 요청: "전주 하루"/);
 });

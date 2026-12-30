@@ -8,17 +8,17 @@
 <link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#15171c);--ink:light-dark(#15171c,#f3f3ef);--sub:light-dark(#50545e,#b6bac4);--line:light-dark(#cfd2d8,#3c404a);--soft:light-dark(#f3f3f0,#20232a);--y:#ffc91f;--k:#15171c;--b:light-dark(#0b4fc4,#8db8ff);--bt:light-dark(#fff,#10131a);--r:light-dark(#b3261e,#ff9d94)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171c);--ink:light-dark(#15171c,#f3f3ef);--sub:light-dark(#42464f,#c6cad3);--line:light-dark(#cfd2d8,#3c404a);--soft:light-dark(#f3f3f0,#20232a);--y:#ffc91f;--k:#15171c;--b:light-dark(#0b4fc4,#8db8ff);--bt:light-dark(#fff,#10131a);--r:light-dark(#b3261e,#ff9d94)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{font-size:16px}html.big{font-size:20px}
+*{box-sizing:border-box;min-width:0}html{font-size:17px}html.big{font-size:21px}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
-h1,h2{font-family:"Do Hyeon","IBM Plex Sans KR",sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}h2{font-size:2rem}h3{font-size:1.15rem;margin:0;line-height:1.35}p{margin:0}a{color:var(--b)}
+h1,h2{font-family:"Do Hyeon","IBM Plex Sans KR",sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}h2{font:700 1.55rem/1.3 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.01em}h3{font-size:1.2rem;margin:0;line-height:1.35}p{margin:0}a{color:var(--b)}
 .w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
 button,input,select{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border-radius:8px;border:1.5px solid var(--ink);background:var(--bg);padding:6px 14px}
 button.go{background:var(--b);border-color:var(--b);color:var(--bt);font-weight:700}
 input,select{min-height:44px;border:1.5px solid var(--ink);border-radius:8px;background:var(--bg);padding:6px 12px;width:100%;font-size:max(16px,1rem)}
 :focus-visible{outline:3px solid var(--b);outline-offset:2px}
-.note{color:var(--sub);font-size:.9rem}[hidden]{display:none!important}
+.note{color:var(--sub);font-size:.95rem}[hidden]{display:none!important}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
@@ -86,7 +86,7 @@ nav{display:flex;flex-wrap:wrap}nav a{color:var(--k);text-decoration:none;paddin
 </style>
 <div class="hero"><div class="w"><div class="t">
 <h1>전북 14개 시·군, 내&nbsp;취향의 동네가게</h1>
-<p>유명한 집만 앞세우지 않습니다. 거리와 취향을 고르면 전통시장과 골목의 작은 가게를 고르게 추천합니다.</p>
+<p>거리와 취향, 함께 가는 사람에 맞춰 전통시장과 작은 가게를 찾아 드립니다.</p>
 <form id="qf" role="search"><input id="q" aria-label="찾는 가게를 말하듯 적기" autocomplete="off" placeholder="한옥마을에서 걸어갈 비빔밥집"><button class="go">찾기</button></form>
 <div class="ex" id="ex" aria-label="검색 예시"></div>
 </div>
@@ -123,24 +123,42 @@ nav{display:flex;flex-wrap:wrap}nav a{color:var(--k);text-decoration:none;paddin
 #who button{display:grid;justify-items:center;align-content:start;gap:2px;padding:10px 6px 12px;border-color:var(--line);line-height:1.35}#who svg{width:100%;max-width:120px;aspect-ratio:4/5}#who b{font-size:1.05rem}#who span{font-size:.88rem;font-weight:400}
 @media(max-width:900px){#who{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#who svg{max-width:88px}#who [data-w=own]{grid-column:1/-1;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:16px}#who [data-w=own] svg{width:64px;grid-row:1/4}#who [data-w=own]>*:not(svg){justify-self:start}}
 </style>
-<div class="w fam"><div class="aib"><svg width="70" height="88" aria-hidden="true"><use href="#lo-memo"/></svg><div><b>코스까지 한 번에 짜 드릴까요?</b><p>하고 싶은 여행을 적으면 실제 시장과 가게로 하루 코스를 만듭니다.</p></div><a class="btn" href="#course">AI 코스 짜기</a></div><h2>어디서 출발하고, 무엇을 좋아하세요?</h2><div class="pick"><div style="display:grid;gap:8px"><label><span class="lab">시·군</span><select id="city"></select></label><div class="two"><label><span class="lab">출발지</span><select id="zone"></select></label><label><span class="lab">거리</span><select id="dist"><option value="0">이 주변만</option><option value="1.5">걸어서(1.5km)</option><option value="5">5km 안</option><option value="15">15km 안</option><option value="40">40km 안</option></select></label></div></div><div><span class="lab">먹고 싶은 것</span><div id="taste"></div><span class="lab" style="margin-top:12px">가고 싶은 곳</span><div id="taste2"></div></div></div>
-<style>.jb{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px 40px;align-items:center;margin-top:20px}#map .c{cursor:pointer}@media(max-width:600px){#map text{font-size:20px!important}}@media(max-width:760px){.jb{grid-template-columns:minmax(0,1fr)}}#near{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#sprout b{font:2.4rem/1 "Do Hyeon",sans-serif}</style><div class="jb"><figure style="margin:0"><svg id="map" viewBox="0 0 520 330" role="group" aria-label="전북 14개 시·군 약도. 숫자는 조건에 맞는 가게 수"></svg><figcaption class="note">숫자는 지금 조건에 맞는 가게 수입니다. 시·군을 누르면 그곳만 봅니다.</figcaption></figure><div><div id="sprout"></div><h3 id="nearh" style="margin-top:18px"></h3><div id="near"></div></div></div></div>
-<div class="w fam"><h2>누구와 함께 가세요?</h2><p class="note">여럿을 골라도 됩니다. 모두에게 필요한 편의를 한 번에 켜 드리고, 아래에서 고칠 수 있습니다.</p><div id="who"></div></div>
+<style>
+.howto{background:var(--soft)}.howto .w{padding-block:22px 24px;display:grid;gap:14px}.howto ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.howto li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 14px;align-items:center;background:var(--bg);border-radius:12px;padding:14px 16px}.howto li svg{width:72px;height:90px;grid-row:1/3}.howto li b{font-size:1.2rem;align-self:end}.howto li p{align-self:start;line-height:1.5}
+@media(max-width:860px){.howto ol{grid-template-columns:minmax(0,1fr);gap:8px}.howto li{grid-template-columns:52px minmax(0,1fr);padding:10px 14px}.howto li svg{width:52px;height:65px}}
+.st{border-top:2px solid var(--ink);padding-block:22px 26px;display:grid;gap:16px}.st>h2{display:flex;gap:12px;align-items:center}.st>h2 i{font:400 1.35rem/1 "Do Hyeon",sans-serif;background:var(--y);color:var(--k);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;flex:none}.st:first-child{border-top:0}
+.where{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px 40px;align-items:start}.where>div{display:grid;gap:14px}#map .c{cursor:pointer}@media(max-width:600px){#map text{font-size:20px!important}}#near{display:flex;flex-wrap:wrap;gap:8px}#sprout b{font:2.2rem/1 "Do Hyeon",sans-serif}
+.tastes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px}#taste,#taste2,#situ{display:flex;flex-wrap:wrap;gap:8px}#taste button,#taste2 button,#situ button{border-radius:24px}@media(max-width:860px){.where,.tastes{grid-template-columns:minmax(0,1fr)}}
+.accg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 28px}.accg .lab{font-size:1rem}.accg .g{display:grid;gap:8px;align-content:start}.accg button{text-align:left;line-height:1.35}@media(max-width:760px){.accg{grid-template-columns:minmax(0,1fr)}.accg .g>div{display:flex;flex-wrap:wrap;gap:8px}}.accg .g>div{display:flex;flex-wrap:wrap;gap:8px}
+details.more>summary{cursor:pointer;min-height:44px;font-weight:700;display:flex;align-items:center;gap:8px}details.more>summary::before{content:"+";font-size:1.5rem;line-height:1;width:1em}details.more[open]>summary::before{content:"-"}.narrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end;padding-top:10px}
+#jumpw{position:sticky;bottom:0;z-index:1;padding-block:10px;background:linear-gradient(transparent,var(--bg) 26%)}#jump{display:flex;width:min(100%,440px);margin:auto;min-height:56px;font-size:1.15rem;justify-content:center}
+.fit{font-weight:700;background:var(--soft);border-radius:8px;padding:4px 10px;justify-self:start}
+#who{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}#who button{display:grid;justify-items:center;align-content:start;gap:2px;padding:10px 6px 12px;border-color:var(--line);line-height:1.4}#who svg{width:100%;max-width:104px;aspect-ratio:4/5}#who b{font-size:1.08rem}#who span{font-size:.92rem;font-weight:400}
+@media(max-width:900px){#who{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#who svg{max-width:80px}#who [data-w=own]{grid-column:1/-1;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:16px}#who [data-w=own] svg{width:64px;grid-row:1/4}#who [data-w=own]>*:not(svg){justify-self:start}}
+@media(max-width:680px){.hero svg[viewBox="0 0 710 380"]{display:none}.hero .t{padding-bottom:26px!important}}
+</style>
+<div class="howto"><div class="w"><h2 id="howh">이렇게 쓰세요</h2><ol aria-labelledby="howh"><li><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#fm-trip"/></svg><b>1. 고르기</b><p>위에 말하듯 적거나, 아래에서 지역과 취향, 함께 가는 사람을 고르세요.</p></li><li><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#lo-memo"/></svg><b>2. 비교하기</b><p>추천 가게의 거리, 영업시간, 편의를 보고 3곳까지 나란히 비교하세요.</p></li><li><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#fm-eld"/></svg><b>3. 찾아가기</b><p>지도를 열어 찾아가세요. 등록된 가게에는 ‘갈게요’로 미리 알릴 수 있습니다.</p></li></ol><div class="row"><a class="btn" href="#course">AI에게 하루 코스 맡기기</a><a href="#owner" style="padding:8px">사장님이신가요? 내 가게 등록하기</a></div></div></div>
+<div class="w fam" id="steps">
+<section class="st"><h2><i>1</i><span>어디로 갈까요?</span></h2><div class="where"><div><label><span class="lab">시·군</span><select id="city"></select></label><div class="two"><label><span class="lab">출발지</span><select id="zone"></select></label><label><span class="lab">거리</span><select id="dist"><option value="0">이 주변만</option><option value="1.5">걸어서(1.5km)</option><option value="5">5km 안</option><option value="15">15km 안</option><option value="40">40km 안</option></select></label></div><div><h3 id="nearh" style="margin-bottom:8px"></h3><div id="near"></div></div><div id="sprout"></div></div><figure style="margin:0"><svg id="map" viewBox="0 0 520 330" role="group" aria-label="전북 14개 시·군 약도. 숫자는 조건에 맞는 가게 수"></svg><figcaption class="note">숫자는 지금 조건에 맞는 가게 수입니다. 시·군을 누르면 그곳만 봅니다.</figcaption></figure></div></section>
+<section class="st"><h2><i>2</i><span>무엇을 좋아하세요?</span></h2><div class="tastes"><div><span class="lab">먹고 싶은 것</span><div id="taste"></div></div><div><span class="lab">가고 싶은 곳</span><div id="taste2"></div></div></div></section>
+<section class="st"><h2><i>3</i><span>누구와 함께 가세요?</span></h2><p>여럿을 골라도 됩니다. 필요한 편의를 한 번에 켜 드립니다.</p><div id="who"></div><div><span class="lab">이런 분도 함께 가시나요?</span><div id="situ"></div></div><details class="more" id="accd"><summary>필요한 편의를 직접 고르기</summary><div class="accg" id="acc" style="padding-top:10px"></div></details><details class="more"><summary>업종과 예산으로 더 좁히기</summary><div class="narrow"><label><span class="lab">업종</span><select id="cat"></select></label><label><span class="lab">1인 예산</span><select id="price"><option value="0">상관없음</option><option value="8000">8천 원 이하</option><option value="10000">1만 원 이하</option><option value="15000">1만 5천 원 이하</option><option value="20000">2만 원 이하</option></select></label><button id="pay">지역화폐</button><button id="night">저녁 7시 이후</button><button id="en">외국어 메뉴</button></div></details></section>
+<div id="jumpw"><a class="btn go" id="jump" href="#find"></a></div></div>
 
 <style>
-.find{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:28px 40px;padding-block:28px 48px}
+.find{padding-block:28px 48px;scroll-margin-top:8px}
 .side{display:grid;gap:18px;align-content:start}fieldset{border:0;margin:0;padding:0}legend,.lab{font-weight:700;padding:0;margin-bottom:6px;display:block}
 .tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tg button{text-align:left;line-height:1.3}
 [aria-pressed=true]{background:var(--y)!important;color:var(--k)!important;border-color:var(--k)!important;font-weight:700}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .chips button{border-radius:22px;font-size:.92rem;background:var(--soft);border-color:var(--line)}
-#list,#unk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px;margin-top:14px}
+#list,#unk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin-top:14px}
 .shop{border:1.5px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}.shop.on{border-color:var(--b);outline:2px solid var(--b)}
 .aw{height:18px;background:repeating-linear-gradient(90deg,var(--c) 0 22px,#fff 22px 44px);border-bottom:3px solid var(--c)}
 .shop .in{padding:12px 14px 14px;display:grid;gap:8px;flex:1;align-content:start}
-.acc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 10px;font-size:.9rem}
+.acc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;font-size:.96rem}
 .acc .s0{color:var(--r)}.acc .s2{color:var(--sub)}.acc .s1{font-weight:500}.acc b{display:inline-block;width:1.2em}
-.tags{display:flex;flex-wrap:wrap;gap:4px 6px}.tags span{border:1.5px solid var(--line);border-radius:14px;padding:0 9px;font-size:.86rem}.tags .y{background:var(--y);color:var(--k);border-color:var(--y);font-weight:700}a.btn{display:inline-flex;align-items:center;min-height:44px;border:1.5px solid var(--b);border-radius:8px;padding:6px 14px;background:var(--b);color:var(--bt);font-weight:700;text-decoration:none}.rom{display:block;font-size:.88rem;font-weight:400;color:var(--sub)}.mt{color:var(--sub)}.shop button.go{border-color:var(--b)!important;font-size:1rem}.shop button{font-size:.88rem;border-color:var(--line);justify-self:start;margin-top:auto}
+.tags{display:flex;flex-wrap:wrap;gap:4px 6px}.tags span{border:1.5px solid var(--line);border-radius:14px;padding:1px 11px;font-size:.93rem}.tags .y{background:var(--y);color:var(--k);border-color:var(--y);font-weight:700}a.btn{display:inline-flex;align-items:center;min-height:44px;border:1.5px solid var(--b);border-radius:8px;padding:6px 14px;background:var(--b);color:var(--bt);font-weight:700;text-decoration:none}.rom{display:block;font-size:.95rem;font-weight:400;color:var(--sub)}.mt{color:var(--sub)}.shop button.go{border-color:var(--b)!important;font-size:1rem}.shop button{font-size:.95rem;border-color:var(--line);justify-self:start;margin-top:auto}
 .head{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:end;justify-content:space-between}.head select{width:auto}
 #map{width:100%;height:auto;background:var(--soft);border-radius:10px;display:block}#map text{font-size:14px;fill:var(--ink);font-weight:500}
 .ex2{border-top:3px solid var(--ink);margin-top:32px;padding-top:18px;display:grid;gap:12px}
@@ -148,23 +166,15 @@ nav{display:flex;flex-wrap:wrap}nav a{color:var(--k);text-decoration:none;paddin
 @media(max-width:860px){.find{grid-template-columns:minmax(0,1fr)}.tg{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}}
 @media(max-width:560px){.cmp{grid-template-columns:minmax(0,1fr)}}
 </style>
-<div class="w find">
-<div class="side">
-<fieldset><legend>꼭 필요한 편의</legend><div class="tg" id="acc"></div></fieldset>
-<div class="two"><label><span class="lab">업종</span><select id="cat"></select></label><label><span class="lab">1인 예산</span><select id="price"><option value="0">상관없음</option><option value="8000">8천 원 이하</option><option value="10000">1만 원 이하</option><option value="15000">1만 5천 원 이하</option><option value="20000">2만 원 이하</option></select></label></div>
-<button id="pay">지역화폐</button>
-<button id="demo">시연용 가상 가게도 보기</button>
-<div class="two"><button id="night">저녁 7시 이후</button><button id="en">외국어 메뉴</button></div>
-
-</div>
+<div class="w find" id="res">
 <div>
 <div class="head"><div class="say"><svg width="66" height="82" aria-hidden="true"><use id="lof" href="#lo-memo"/></svg><div><h2 id="cnt" aria-live="polite"></h2><p class="note" id="how"></p></div></div>
-<div class="row"><select id="sort" aria-label="정렬"><option value="fair">고르게 보기</option><option value="taste">취향 많이 맞는 순</option><option value="near">가까운 순</option><option value="price">가격 낮은 순</option><option value="acc">확인된 편의 많은 순</option></select><button id="mix">다음 가게 보기</button></div></div>
+<div class="row"><select id="sort" aria-label="정렬"><option value="fair">고르게 보기</option><option value="taste">취향 많이 맞는 순</option><option value="near">가까운 순</option><option value="price">가격 낮은 순</option><option value="acc">확인된 편의 많은 순</option></select><button id="mix">다음 가게 보기</button><button id="demo">시연용 가상 가게도 보기</button></div></div>
 <div class="row chips" id="chips" style="margin-top:10px"></div>
 <div id="my" aria-live="polite"></div>
 <div id="list"></div>
-<div id="unkw" style="margin-top:28px"><h3 id="unkh"></h3><p class="note">취향과 거리는 맞지만 고른 편의의 정보가 비어 있습니다. ‘물어보고 갈게요’로 확인하세요.</p><div id="unk"></div></div>
-<div class="ex2"><h2>유명한 곳으로만 쏠리지 않게</h2><p id="exs"></p><div class="cmp"><div><h3>순서가 고정되면</h3><div id="b1"></div></div><div><h3>고르게 보기</h3><div id="b2"></div></div></div><p class="note">지금 조건으로 100번 검색할 때 첫 화면 3자리에 나온 횟수입니다. 고정 순서는 가나다순으로 가정했습니다. 방문이 줄어든 상권(2024년 전북 분석 보고서)은 같은 조건에서 먼저 나옵니다.</p></div>
+<div id="unkw" style="margin-top:28px"><h2 id="unkh"></h2><p>고른 조건 가운데 아직 확인되지 않은 것이 있습니다. 가기 전에 가게에 물어보세요.</p><div id="unk"></div></div>
+
 <p class="note" style="margin-top:24px"><span>방문 전 영업시간과 편의시설을 전화로 확인하세요. 시장 위치는 읍·면 중심 기준의 대략적인 거리입니다.</span><br><span>자료: 전북경제포털 전통시장·상점가 현황과 특성화시장(2026년 11월), 한국관광공사, 비짓전주. 비상업 시연용입니다.</span></p>
 </div></div>
 </section>
@@ -179,9 +189,9 @@ nav{display:flex;flex-wrap:wrap}nav a{color:var(--k);text-decoration:none;paddin
 </style>
 <style>.aif{background:var(--y);color:var(--k);border-radius:14px;padding:20px;display:grid;gap:12px}.aif textarea{font:inherit;font-size:max(16px,1rem);width:100%;min-height:92px;border:2px solid #15171c;border-radius:8px;padding:12px;background:#fff;color:#15171c;resize:vertical}.aif button.go{background:#15171c;color:#fff;border-color:#15171c;min-height:52px}.aif .ex button{background:transparent;border:0;border-bottom:1.5px solid #15171c;border-radius:0;padding:4px 0;margin-right:12px;color:#15171c;text-align:left}.aif #dt0{background:#fff;color:#15171c;width:auto}#ctitle{font-size:1.8rem}#stops .why{background:var(--soft);border-radius:8px;padding:8px 12px;margin-top:8px}#stops .tm small{display:block;font:400 .9rem "IBM Plex Sans KR",sans-serif;color:var(--sub)}</style>
 <div class="w pg"><h1>AI로 코스 짜기</h1>
-<form class="aif" id="af"><label><span class="lab">어떤 여행을 하고 싶으세요?</span><textarea id="aq" maxlength="300" placeholder="친구 둘과 군산 당일 여행. 시장 구경하고 많이 걷고 싶지 않아요."></textarea></label><div class="ex" id="ax"></div><div class="row"><label class="row"><span>가는 날</span> <input type="date" id="dt0"></label><button class="go" id="ag" style="flex:1 1 200px">AI 코스 만들기</button></div><p id="as" role="status"></p></form>
+<form class="aif" id="af"><label><span class="lab">어떤 여행을 하고 싶으세요?</span><textarea id="aq" maxlength="300" placeholder="친구 둘과 군산 당일 여행. 시장 구경하고 많이 걷고 싶지 않아요."></textarea></label><div class="ex" id="ax"></div><div class="row"><label class="row"><span>가는 날</span> <input type="date" id="dt0"></label><button class="go" id="ag" style="flex:1 1 200px">AI 코스 만들기</button></div><p id="as" role="status"></p><p id="ar" style="font-weight:700"></p></form>
 <details id="rule"><summary style="cursor:pointer;min-height:44px;font-weight:700;padding-top:8px">직접 조건을 골라 짜기</summary><div style="display:grid;gap:18px;padding-top:12px"><div class="ctl"><label><span class="lab">출발지</span><select id="cz"></select></label><button id="stay" aria-pressed="false">저녁까지 머물기</button><button id="mk" class="go">이 조건으로 짜기</button></div>
-<div><span class="lab">꼭 필요한 편의</span><div class="tg" id="acc2" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr))"></div></div></div></details>
+<div><span class="lab">꼭 필요한 편의</span><div class="accg" id="acc2"></div></div></div></details>
 <div><div class="head"><h2 id="ctitle"></h2><button id="cp">코스 복사</button></div><p id="csum" aria-live="polite" style="font-weight:700;margin-top:6px"></p><p id="ctip" class="note"></p></div><ol id="stops"></ol>
 <p class="note"><span>모든 장소는 저장된 공공자료에서만 고릅니다. 시간은 제안이며, 거리는 직선거리입니다.</span> <span>출발 전 영업 여부를 확인하세요.</span></p></div>
 </section>
@@ -232,8 +242,20 @@ nav{display:flex;flex-wrap:wrap}nav a{color:var(--k);text-decoration:none;paddin
 .fact{background:var(--y);color:var(--k)}.fact .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-block:28px}.fact b{font:2.5rem/1.1 "Do Hyeon",sans-serif;display:block}.fact a{color:var(--k)}
 @media(max-width:680px){.ab,.fact .w{grid-template-columns:minmax(0,1fr)}}
 </style>
-<div class="w pg"><h1>유명한 집 옆에도 좋은 가게가 있습니다</h1><p style="max-width:44em">지금은 검색하면 유명하거나 리뷰가 많은 집을 먼저 만납니다. 새로 열었거나 홍보가 약한 가게는 좋아도 발견되기 어렵습니다. ‘브로컬리: 문턱너머 동네가게’는 거리와 취향으로 전통시장과 골목의 가게를 추천하고 한곳에서 비교하게 해, 여행자와 주민의 발걸음을 실제 방문과 소비로 잇습니다.</p></div>
-<div class="fact"><div class="w"><div><b>7,654개</b>도내 전통시장·상점가 80곳의 점포 수. <a href="https://www.jeonbuk.go.kr/ecopotal/index.jeonbuk?menuCd=DOM_000000505003000000">전북경제포털, 2026년 11월</a></div><div><b>50㎡</b>2022년 5월부터 새로 짓거나 고쳐 짓는 식당·카페 등의 편의시설 의무 기준. 기존 건물은 빠져 정보 공백이 큽니다. <a href="https://www.seoul.co.kr/news/newsView.php?id=20220427009018">서울신문</a></div><div><b>2026.1.28</b>기존 키오스크까지 접근성 의무가 넓어진 날. 소규모 매장은 호출벨 등으로 대신할 수 있습니다. <a href="https://www.imaeil.com/page/view/2026101310051138714">매일신문</a></div></div></div>
+<style>
+.bg{display:grid;gap:44px}.bg section{display:grid;gap:14px}.bg .txt{max-width:44em;display:grid;gap:12px;font-size:1.06rem;line-height:1.75}.bg .big{font-size:1.25rem;font-weight:700;line-height:1.6}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 32px}.nums div{border-top:4px solid var(--y);padding-top:12px}.nums b{font:2.05rem/1.2 "Do Hyeon",sans-serif;display:block}.src{font-size:.92rem;color:var(--sub)}
+.bg table{border-collapse:collapse;width:100%}.bg th,.bg td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--line)}.bg thead th{border-bottom:2px solid var(--ink)}.bg tbody th{width:30%}
+@media(max-width:680px){.nums{grid-template-columns:minmax(0,1fr)}.bg table,.bg tbody,.bg tr,.bg th,.bg td{display:block;width:auto!important}.bg thead{display:none}.bg tr{padding:12px 0;border-bottom:1px solid var(--line)}.bg th,.bg td{border:0;padding:2px 0}}
+</style>
+<div class="w pg bg"><section><h1>전북을 찾은 발길을 동네가게까지 잇습니다</h1><div class="txt"><p class="big">손님을 더 부르는 것만큼, 이미 온 손님이 한 곳 더 들르게 하는 일이 필요합니다.</p></div></section>
+<section><h2>배경: 발길은 늘었는데 소비는 줄었습니다</h2><div class="nums"><div><b>615만 → 720만</b>다른 지역 손님이 전북에서 카드를 쓴 건수. 2022년에서 2024년 사이에 늘었습니다.</div><div><b>2,484억 → 2,433억</b>같은 손님들이 쓴 금액(원). 2023년보다 2024년에 줄었습니다.</div><div><b>51.3%</b>가장 큰 어려움으로 매출 감소를 꼽은 도내 소상공인 비율입니다.</div></div>
+<div class="txt"><p>점포는 몇몇 상권에 몰려 있습니다. 상위 10개 상권에 전체 점포의 45.7%가 있고, 방문도 큰 상권 중심으로 이어집니다. 장사가 지난해보다 나빠졌다고 답한 소상공인은 71.3%입니다.</p><p>많이 알려진 곳에 사람이 모이는 것은 자연스러운 일입니다. 문제는 그 옆의 가게를 만날 길이 없다는 점입니다.</p></div><p class="src">자료: 전북 소상공인 데이터 분석 요약보고서. 카드 자료는 하나카드 기준입니다.</p></section>
+<section><h2>필요성: 가고 싶어도 고를 정보가 없습니다</h2><div class="txt"><p>저희는 공공자료로 전북의 시장과 전주의 가게 190곳을 직접 모아 보았습니다. 이름과 주소는 있었지만, 손님이 가게를 고를 때 묻는 것은 거의 비어 있었습니다.</p></div>
+<div class="nums"><div><b>0곳</b>가격이 확인된 곳. 190곳 가운데 한 곳도 없었습니다.</div><div><b>8곳</b>영업시간이 확인된 전주 가게. 120곳 가운데 8곳입니다.</div><div><b>7곳</b>입구 턱이나 화장실 같은 편의가 확인된 곳. 190곳 가운데 7곳이고, 시장은 한 곳도 없었습니다.</div></div>
+<div class="txt"><p>정보가 없으면 손님은 아는 집으로 갑니다. 특히 확인하지 않고는 나서기 어려운 분들이 먼저 포기하기 쉽습니다.</p><ul style="margin:0;padding-left:1.2em;display:grid;gap:8px"><li><b>어르신과 아이:</b> 전북은 네 명 중 한 명 이상이 노인입니다(26.61%, 2025년). 앉아 쉴 곳과 입구 턱을 모르면 발길을 돌리게 됩니다.</li><li><b>장애인:</b> 2022년 5월 전에 지어 고치지 않은 작은 가게는 편의시설 의무에서 빠져 있어, 가 보기 전에는 알 수 없는 곳이 많습니다.</li><li><b>외국인:</b> 2024년 전북에서 458억 원을 썼습니다. 읽을 수 있는 가게 정보가 있어야 큰 식당 밖으로도 갑니다.</li></ul></div><p class="src">자료: 전북경제포털과 한국관광공사, 비짓전주 자료를 저희가 모은 결과(2026년 12월), <a href="https://www.jjan.kr/article/20260308500422">전북일보</a>, <a href="https://www.seoul.co.kr/news/newsView.php?id=20220427009018">서울신문</a>, 전북 소상공인 데이터 분석 요약보고서</p></section>
+<section><h2>그래서 브로컬리가 하는 일</h2><table><thead><tr><th>지금의 문제</th><th>브로컬리의 방법</th></tr></thead><tbody><tr><th>유명한 곳이 계속 먼저 나온다</th><td>리뷰 수와 광고를 순서에 넣지 않습니다. 조건이 같으면 덜 보인 가게와 방문이 줄어든 상권을 먼저 보여 줍니다.</td></tr><tr><th>가격과 편의를 알 수 없다</th><td>사장님이 메뉴와 가격, 편의 12가지를 사실만 올립니다. 비어 있는 것은 ‘미확인’이라고 그대로 알립니다.</td></tr><tr><th>어르신, 아이, 장애인, 외국인이 망설인다</th><td>함께 가는 사람을 고르면 필요한 편의를 한 번에 찾고, 5개 언어로 볼 수 있습니다.</td></tr><tr><th>보고 나서 끝난다</th><td>‘갈게요’로 사장님께 미리 알리고, 여러 곳을 하루 코스로 이어 실제 방문까지 갑니다.</td></tr></tbody></table></section>
+<section><h2>정말 고르게 보일까요?</h2><div class="nums"><div><b>3곳</b>순서를 고정했을 때 첫 화면에 나온 가게 수</div><div><b>159곳</b>브로컬리 방식으로 첫 화면에 나온 가게 수</div><div><b>190곳</b>추천할 수 있는 전체 시장과 가게 수</div></div><p class="src">첫 화면을 앞 3자리로 보고 조건 없이 100번 찾았다고 가정해 계산한 결과입니다. 특정 가게가 순위처럼 보이지 않도록 이름은 공개하지 않습니다.</p></section></div>
 <style>.port{background:var(--y);color:var(--k)}.port .w{padding-block:32px 20px;display:grid;gap:12px}.port svg{width:100%;max-width:980px;margin:auto;display:block}.who2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 40px;padding-block:28px 0}.who2 p{margin-top:2px}@media(max-width:680px){.who2{grid-template-columns:minmax(0,1fr);gap:14px}}</style>
 <div class="port"><div class="w"><h2>생김새는 달라도 한 가족</h2><p style="max-width:44em">브로콜리, 콜리플라워, 로마네스코는 모양과 색이 달라도 같은 종의 채소입니다. 브로컬리 가족도 서로 다르지만 같은 동네, 같은 가게를 함께 씁니다.</p><svg viewBox="0 0 1110 300" role="img" aria-label="왼쪽부터 헬로리, 나들리, 이웃리, 새싹리, 로컬리, 누비리, 포근리가 나란히 선 가족 그림"><use href="#fm-all"/></svg></div></div>
 <div class="w who2"><div style="grid-column:1/-1"><h3>로컬리 · 소상공인</h3><p>파란 앞치마를 두른 브로콜리 사장님. 손님을 맞고 가게 정보를 챙깁니다.</p></div><div><h3>나들리 · 국내 여행자</h3><p>카메라와 캐리어를 든 로마네스코. 한옥마을 너머의 가게가 궁금합니다.</p></div><div><h3>헬로리 · 외국인 관광객</h3><p>노랑머리에 선글라스를 얹고 번역 앱을 든 노란 콜리플라워. 외국어 메뉴와 주문 도움을 찾습니다.</p></div><div><h3>이웃리 · 동네 주민</h3><p>장바구니를 든 보라 브로콜리. 지역화폐로 동네에서 장을 봅니다.</p></div><div><h3>새싹리 · 어린아이</h3><p>바람개비를 든 꼬마 브로콜리. 유아차가 들어갈 넓은 문이 필요합니다.</p></div><div><h3>포근리 · 어르신</h3><p>안경을 쓴 하얀 콜리플라워. 턱 없는 입구와 의자 있는 자리를 찾습니다.</p></div><div><h3>누비리 · 휠체어 이용자</h3><p>빨간 옷을 입은 청록 브로콜리. 길만 이어지면 어디든 누빕니다.</p></div></div>
@@ -2563,7 +2585,9 @@ var qrcode = function() {
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('mt.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('mt.'+k,JSON.stringify(v))}catch{}}};
-const ACC=[['entry','턱 없는 입구·경사로'],['door','넓은 출입문'],['seat','의자 좌석·휠체어 자리'],['toilet','장애인 화장실'],['park','장애인 주차'],['order','직원 주문·호출벨']];
+/* [열쇠, 이름, 카드에 쓰는 짧은 이름, 묶음]. 순서가 곧 저장 자리라 새 항목은 뒤에만 붙인다 */
+const ACC=[['entry','턱 없는 입구·경사로','턱 없는 입구',0],['door','넓은 출입문','넓은 문',0],['seat','의자 좌석·휠체어 자리','휠체어 자리',1],['toilet','장애인 화장실','장애인 화장실',1],['park','장애인 주차','장애인 주차',0],['order','직원 주문·호출벨','직원 주문',2],['hchair','아기 의자','아기 의자',1],['nurse','수유실','수유실',1],['stroll','유아차 대여·보관','유아차 대여·보관',0],['rest','앉아서 쉴 곳','앉아서 쉴 곳',1],['bigm','큰 글씨 메뉴','큰 글씨 메뉴',2],['mild','맵지 않은 메뉴','맵지 않은 메뉴',2]],AG=['들어가기 쉬워요','머물기 편해요','먹고 주문하기 쉬워요'],AO=['entry','stroll','door','park','rest','hchair','nurse','seat','toilet','mild','bigm','order'];
+const okAcc=a=>typeof a==='string'&&/^[01?]{6,12}$/.test(a),pad=a=>(a+'????????????').slice(0,12);
 const zopt=c=>Object.keys(CITY).filter(x=>!c||x===c).map(x=>`<optgroup label="${x}">${Object.keys(ZONES).filter(z=>ZONES[z][0]===x).map(z=>`<option value="${z}">${z}</option>`).join('')}</optgroup>`).join('');
 const CATS=['식당','카페','시장','장보기','공방','생활'],COL={식당:'#b3382c',카페:'#0b4fc4',장보기:'#a35a00',공방:'#7a3fa0',생활:'#3f4654',시장:'#1f7a3d',명소:'#50545e'};
 // 약도 좌표 x,y / 중심점 위도,경도(대략)
@@ -2596,6 +2620,47 @@ const TR={};`
 AI 코스|AI trip|AIコース|AI行程|Lịch trình AI
 사장님 등록|For owners|店主登録|店主登记|Dành cho chủ quán
 기획 배경|About|企画の背景|项目介绍|Giới thiệu
+이렇게 쓰세요|How it works|使い方|使用方法|Cách dùng
+1. 고르기|1. Choose|1. 選ぶ|1. 选择|1. Chọn
+위에 말하듯 적거나, 아래에서 지역과 취향, 함께 가는 사람을 고르세요.|Type what you want above, or pick an area, tastes and who is coming below.|上に話すように書くか、下で地域や好み、一緒に行く人を選びます。|在上方用自己的话描述，或在下方选择地区、喜好和同行的人。|Mô tả ở ô phía trên, hoặc chọn khu vực, sở thích và người đi cùng bên dưới.
+2. 비교하기|2. Compare|2. 比べる|2. 比较|2. So sánh
+추천 가게의 거리, 영업시간, 편의를 보고 3곳까지 나란히 비교하세요.|Check distance, hours and facilities, and compare up to three places side by side.|距離、営業時間、設備を見て、3か所まで並べて比べられます。|查看距离、营业时间和设施，最多可并排比较3家。|Xem khoảng cách, giờ mở cửa, tiện ích và so sánh tối đa 3 nơi.
+3. 찾아가기|3. Go|3. 訪ねる|3. 前往|3. Đến nơi
+지도를 열어 찾아가세요. 등록된 가게에는 ‘갈게요’로 미리 알릴 수 있습니다.|Open the map to get there. You can let registered shops know with “I’m coming”.|地図を開いて訪ねましょう。登録店には「行きます」で事前に知らせられます。|打开地图前往。对已登记的店铺，可用“我要去”提前告知。|Mở bản đồ để đến. Với quán đã đăng ký, bạn có thể báo trước bằng “Tôi sẽ đến”.
+AI에게 하루 코스 맡기기|Let AI plan my day|AIに一日コースを任せる|让AI安排一天行程|Để AI lên lịch một ngày
+사장님이신가요? 내 가게 등록하기|Own a shop? Register it|お店の方ですか？お店を登録|您是店主吗？登记我的店|Bạn là chủ quán? Đăng ký quán
+거리와 취향, 함께 가는 사람에 맞춰 전통시장과 작은 가게를 찾아 드립니다.|We find traditional markets and small shops that suit your distance, tastes and the people you are with.|距離と好み、一緒に行く人に合わせて、伝統市場や小さなお店を探します。|根据距离、喜好和同行的人，为你找到传统市场和小店。|Tìm chợ truyền thống và quán nhỏ hợp với khoảng cách, sở thích và người đi cùng bạn.
+어디로 갈까요?|Where to?|どこへ行きますか？|想去哪里？|Đi đâu?
+무엇을 좋아하세요?|What do you like?|何がお好きですか？|喜欢什么？|Bạn thích gì?
+여럿을 골라도 됩니다. 필요한 편의를 한 번에 켜 드립니다.|Choose as many as you like. We switch on what they need.|複数選べます。必要な設備をまとめて選びます。|可多选，我们会一次选好所需设施。|Có thể chọn nhiều. Chúng tôi bật sẵn tiện ích cần thiết.
+이런 분도 함께 가시나요?|Is anyone like this coming too?|こんな方も一緒ですか？|还有这样的同行者吗？|Có ai như thế này đi cùng không?
+유아차를 미는 분|With a stroller|ベビーカー利用|推婴儿车|Đẩy xe nôi
+임산부|Pregnant|妊娠中の方|孕妇|Phụ nữ mang thai
+눈이 어두운 분|Low vision|目が見えにくい方|视力不佳|Mắt kém
+잘 안 들리는 분|Hard of hearing|耳が聞こえにくい方|听力不佳|Nghe kém
+매운 음식이 힘든 분|Can’t eat spicy food|辛いものが苦手な方|不能吃辣|Không ăn được cay
+필요한 편의를 직접 고르기|Choose facilities yourself|必要な設備を自分で選ぶ|自行选择设施|Tự chọn tiện ích
+업종과 예산으로 더 좁히기|Filter by type and budget|業種と予算で絞り込む|按类型和预算筛选|Lọc theo loại hình và ngân sách
+들어가기 쉬워요|Easy to get in|入りやすい|方便进入|Dễ vào
+머물기 편해요|Comfortable to stay|過ごしやすい|舒适停留|Thoải mái ở lại
+먹고 주문하기 쉬워요|Easy to order and eat|注文・食事がしやすい|方便点餐用餐|Dễ gọi món và ăn
+아기 의자|High chair|子ども用いす|儿童椅|Ghế em bé
+수유실|Nursing room|授乳室|哺乳室|Phòng cho con bú
+유아차 대여·보관|Stroller rental or storage|ベビーカー貸出・置き場|婴儿车租借·存放|Thuê hoặc gửi xe nôi
+앉아서 쉴 곳|Place to sit and rest|座って休める場所|可坐下休息|Chỗ ngồi nghỉ
+큰 글씨 메뉴|Large-print menu|大きな文字のメニュー|大字菜单|Thực đơn chữ lớn
+맵지 않은 메뉴|Non-spicy dishes|辛くないメニュー|不辣的菜|Món không cay
+쉴 곳|a place to rest|休める場所|休息处|chỗ nghỉ
+취향과 거리에 맞게|By taste and distance|好みと距離で|按喜好和距离|Theo sở thích và khoảng cách
+내 언어로 보기|In my language|自分の言語で|用我的语言|Bằng ngôn ngữ của tôi
+고른 조건 가운데 아직 확인되지 않은 것이 있습니다. 가기 전에 가게에 물어보세요.|Some of your choices are not confirmed yet. Please ask the shop before you go.|選んだ条件の一部が未確認です。行く前にお店に確認してください。|所选条件中有尚未确认的内容，出发前请询问店家。|Một số điều kiện chưa được xác nhận. Hãy hỏi quán trước khi đi.
+조건에 맞는 가게가 없어요|No matching places|条件に合うお店がありません|没有符合条件的店铺|Không có nơi phù hợp
+유명한 곳으로만 쏠리지 않게 하는 방법|How we share visitors fairly|有名店に偏らせない仕組み|如何避免客流只涌向名店|Cách chia đều lượng khách
+AI가 코스를 완성하지 못해 기본 규칙으로 짰습니다. 다시 누르면 한 번 더 해 봅니다.|AI could not finish the plan, so we used the basic rules. Press again to retry.|AIがコースを完成できず、基本ルールで作りました。もう一度押すと再試行します。|AI未能完成行程，已用基本规则生成。再按一次可重试。|AI chưa hoàn thành lịch trình nên dùng quy tắc cơ bản. Bấm lại để thử lần nữa.
+아기 의자를 준비해 주세요|Please prepare a high chair|子ども用いすをお願いします|请准备儿童椅|Xin chuẩn bị ghế em bé
+맵지 않게 해 주세요|Not spicy, please|辛くしないでください|请不要做辣|Xin đừng làm cay
+메뉴를 읽어 주세요|Please read the menu to me|メニューを読んでください|请为我读菜单|Xin đọc thực đơn giúp tôi
+글로 적어 안내해 주세요|Please write things down for me|文字で案内してください|请用文字告诉我|Xin viết ra giấy cho tôi
 큰 글씨|Large text|大きい文字|大字|Chữ lớn
 전북 14개 시·군,|Local shops you’ll love,|全北14市郡、|全北14个市郡，|Quán địa phương hợp ý bạn,
 전북 14개 시·군, 내 취향의 동네가게|Your kind of local shops, across Jeonbuk’s 14 cities and counties|全北14市郡、あなた好みの街のお店|走遍全北14个市郡，找到合你口味的小店|Quán địa phương hợp ý bạn ở 14 thành phố, huyện của Jeonbuk
@@ -2862,7 +2927,13 @@ AI 사용이 많아 기본 규칙으로 짰습니다. 잠시 뒤 다시 해 보�
 const X=(re,...f)=>[re,f],tt=k=>TR[k]?.[LI[LANG]]??tr1(k);
 const RULES=[
 X(/^· (.+)$/,'· @1','· @1','· @1','· @1'),
-X(/^딱 맞는 동네가게 (\d+)곳$/,'$1 matching places','ぴったりのお店 $1か所','$1家合适的店铺','$1 nơi phù hợp'),
+X(/^추천 가게 (\d+)곳 보기$/,'See $1 places','おすすめ$1か所を見る','查看$1家推荐店铺','Xem $1 nơi'),
+X(/^조건에 가까운 가게 (\d+)곳$/,'$1 places close to your needs','条件に近いお店 $1か所','$1家接近条件的店铺','$1 nơi gần với nhu cầu'),
+X(/^필요한 편의 (\d+)개 중 (\d+)개 확인$/,'$2 of $1 needs confirmed','必要な設備 $1件中$2件を確認済み','所需设施$1项中已确认$2项','Đã xác nhận $2/$1 tiện ích'),
+X(/^알아들은 조건: (.+)$/,'We understood: @1','読み取った条件：@1','已理解的条件：@1','Đã hiểu: @1'),
+X(/^(.+) 제외$/,'not @1','@1を除く','不含@1','trừ @1'),
+X(/^함께 가는 사람: (.+)$/,'Coming with you: @1','一緒に行く人：@1','同行的人：@1','Người đi cùng: @1'),
+X(/^추천 가게 (\d+)곳$/,'$1 matching places','ぴったりのお店 $1か所','$1家合适的店铺','$1 nơi phù hợp'),
 X(/^확인이 필요한 가게 (\d+)곳$/,'$1 places to confirm','確認が必要なお店 $1か所','$1家需要确认的店铺','$1 nơi cần xác nhận'),
 X(/^(\S+[시군]) (\d+)곳$/,'@1: $2','@1 $2か所','@1 $2家','@1: $2'),
 X(/^(\S+[시군]) 옆 시·군에도 있어요$/,'Also near @1','@1の近くにもあります','@1附近的市郡也有','Gần @1 cũng có'),
@@ -2890,7 +2961,7 @@ X(/^✓ (.+)$/,'✓ @1','✓ @1','✓ @1','✓ @1'),
 X(/^(.+) \(손님 확인\)$/,'@1 (visitor confirmed)','@1（来客確認）','@1（顾客确认）','@1 (khách xác nhận)'),
 X(/^(.+) 미확인$/,'@1: not confirmed','@1：未確認','@1：未确认','@1: chưa rõ'),
 X(/^(.+), (있어요|없어요)$/,(a,b)=>tt(a)+': '+(b==='있어요'?'yes':'no'),(a,b)=>tt(a)+'：'+(b==='있어요'?'あります':'ありません'),(a,b)=>tt(a)+'：'+(b==='있어요'?'有':'没有'),(a,b)=>tt(a)+': '+(b==='있어요'?'có':'không')),
-X(/^(장애인 화장실|장애인 주차|휠체어 자리|넓은 문|직원 주문) 없음$/,'No @1','@1なし','无@1','Không có @1'),
+X(/^(장애인 화장실|장애인 주차|휠체어 자리|넓은 문|직원 주문|아기 의자|수유실|유아차 대여·보관|앉아서 쉴 곳|큰 글씨 메뉴|맵지 않은 메뉴) 없음$/,'No @1','@1なし','无@1','Không có @1'),
 X(/^(오늘|내일) (\d+)시, (\d+)명$/,'@1 $2:00, $3 people','@1 $2時、$3人','@1 $2点，$3人','@1 $2:00, $3 người'),
 X(/^(\d+)시는 어떠세요\?$/,'Could you come at $1:00?','$1時はいかがですか？','$1点可以吗？','$1:00 có được không?'),
 X(/^나머지 (\d+)곳 더 보기$/,'Show $1 more','残り$1か所を見る','查看其余$1家','Xem thêm $1 nơi'),
@@ -2981,7 +3052,7 @@ const TAG=['trad old','trad quiet','make trad gift','sweet gift trad','old solo'
 const FACT=[['solo','1인분 주문 가능'],['gift','선물 포장 가능'],['sweet','디저트 판매'],['make','체험 프로그램 있음']],VOTE=['quiet','trad'];
 const YEAR=new Date().getFullYear(),tagsBy=s=>[...kinds((s.name||'')+' '+(s.menu||'')),...(s.cat==='카페'?['sweet']:s.cat==='시장'?['market']:s.cat==='공방'?['craft']:[]),...(s.year&&s.year>=YEAR-1?['new']:[]),...(s.year&&s.year<=YEAR-20?['old']:[]),...FACT.map(f=>f[0]).filter(k=>(s.facts||[]).includes(k))];
 const AD=/최고|최상|최강|제일|가장|유일|원조|맛집|명품|명물|유명|인기|추천|강추|대박|1등|일등|1위|넘버원|전국|할인|이벤트|세일|특가|무료|공짜|방송|TV|SNS|인스타|best|no\.?\s*1|[!★☆♥❤👍🔥~]/iu;
-const mkShop=(r,i)=>({id:'s'+i,name:r[0],zone:r[1],cat:r[2],price:r[3],menu:r[4],open:r[5],close:r[6],pay:r[7],acc:r[8],en:HASEN.includes(i),tags:[...new Set([...kinds(r[0]+' '+r[4]),...(r[2]==='카페'?['sweet']:[]),...(r[2]==='공방'?['craft']:[]),...TAG[i]])],menuEn:MEN[i],pop:(i*17+3)%RAW.length,src:i%3?'사장님 등록':'공공자료'});
+const mkShop=(r,i)=>({id:'s'+i,name:r[0],zone:r[1],cat:r[2],price:r[3],menu:r[4],open:r[5],close:r[6],pay:r[7],acc:r[8]+[r[2]==='식당'||r[2]==='카페'?(i%2?'1':'?'):'?',i%7?'0':'1',i%3?'?':'1',i%5?'1':'?',i%4===1?'1':'?',r[2]==='식당'?(i%3===2?'0':'1'):'?'].join(''),en:HASEN.includes(i),tags:[...new Set([...kinds(r[0]+' '+r[4]),...(r[2]==='카페'?['sweet']:[]),...(r[2]==='공방'?['craft']:[]),...TAG[i]])],menuEn:MEN[i],pop:(i*17+3)%RAW.length,src:i%3?'사장님 등록':'공공자료'});
 const MK=[
 ["전주시","남부시장","완산구 풍남문1길 19-3",231,"상설","063-284-1344",35.8128,127.1475,"c g b"],
 ["전주시","중앙상가시장","완산구 태평3길 70",365,"상설","063-253-6535",35.8215,127.142,"g"],
@@ -3057,7 +3128,7 @@ const FD=[
 ["579046","가족회관","완산구 전라감영5길 17",35.817,127.1459,"0101","",0],
 ["1855052","강촌떡갈비","완산구 전주천동로 56",35.8113,127.1546,"0101","",0],
 ["1595623","고창심원풍천장어","완산구 신촌2길 26",35.8144,127.1158,"0101","",0],
-["1855062","교동떡갈비","완산구 은행로 52",35.8153,127.1523,"0101","",1,"11:00~21:00","1?????","063-288-2232","떡갈비",""],
+["1855062","교동떡갈비","완산구 은행로 52",35.8153,127.1523,"0101","",1,"11:00~21:00","1???????????","063-288-2232","떡갈비",""],
 ["1855141","교동석갈비","완산구 태조로 26",35.8147,127.1519,"0101","",0],
 ["843389","금양정","완산구 어은로 30",35.8168,127.1264,"0101","",1],
 ["2898996","깐쇼새우","완산구 화산천변1길 18-1",35.8195,127.1141,"0201","",0],
@@ -3106,13 +3177,13 @@ const FD=[
 ["133601","전라회관","완산구 안행4길 5",35.8005,127.132,"0101","",0],
 ["3066402","전북특별자치도 관광기념품 100선 판매관","완산구 은행로 96-1 (교동)",35.8114,127.1529,"SHOP","",0],
 ["3065483","전주 도깨비시장","완산구 동완산동 70",35.8115,127.1462,"SHOP","",0],
-["1597873","전주 왱이콩나물국밥전문점","완산구 동문길 88",35.8182,127.1492,"0101","Jeonju Waengi Kongmulgukbap Specialty Restaurant",1,"07:00~21:00","1???1?","063-287-6980","콩나물국밥","마지막 주문 20:30"],
+["1597873","전주 왱이콩나물국밥전문점","완산구 동문길 88",35.8182,127.1492,"0101","Jeonju Waengi Kongmulgukbap Specialty Restaurant",1,"07:00~21:00","1???1???????","063-287-6980","콩나물국밥","마지막 주문 20:30"],
 ["3056593","전주 한옥 마을 문화장터","완산구 태조로 51 (전동)",35.8132,127.1496,"SHOP","",0],
 ["3591576","전주는전주","완산구 태조로 31 (교동)",35.8143,127.1513,"0101","",0],
 ["4119426","전주한옥마을전망대카페","완산구 어진길 15 (남노송동)",35.8178,127.1539,"0501","",0],
 ["2759619","조점례남문피순대","완산구 풍남문2길 39 (전동3가)",35.8126,127.1472,"0101","",0],
 ["3444028","진미반점","완산구 전라감영3길 12-3 (중앙동2가)",35.8165,127.1434,"0201","",1],
-["2778471","진미집 본점","완산구 노송여울2길 106",35.8269,127.1424,"0101","",0,"17:00~24:00","??????","063-254-0460","연탄불고기","마지막 주문 23:30. 매월 첫째·셋째 일요일 휴무"],
+["2778471","진미집 본점","완산구 노송여울2길 106",35.8269,127.1424,"0101","",0,"17:00~24:00","????????????","063-254-0460","연탄불고기","마지막 주문 23:30. 매월 첫째·셋째 일요일 휴무"],
 ["3343586","차경","완산구 경기전길 61 (풍남동3가)",35.8167,127.1506,"0501","",1],
 ["2891371","참예우명품프라자 도청점","완산구 효자로 170 (효자동2가)",35.8187,127.1038,"0101","",1],
 ["2743342","천년갈비","완산구 중인1길 88",35.7692,127.098,"0101","",0],
@@ -3121,18 +3192,18 @@ const FD=[
 ["1597952","풀꽃세상","완산구 우림로 1036-13",35.7792,127.1064,"0205","",1],
 ["1597886","하숙영가마솥비빔밥","완산구 전라감영5길 19-3",35.8174,127.1458,"0101","",1],
 ["3526562","하와이안레시피","완산구 향교길 44 (교동)",35.8116,127.1519,"0204","",0],
-["133228","한국집","완산구 어진길 119",35.8165,127.1482,"0101","Hankookjib",1,"09:50~20:50","1???1?","063-284-2224","비빔밥","마지막 주문 20:10"],
+["133228","한국집","완산구 어진길 119",35.8165,127.1482,"0101","Hankookjib",1,"09:50~20:50","1???1???????","063-284-2224","비빔밥","마지막 주문 20:10"],
 ["2840189","한울밥상","완산구 기린대로 104 (남노송동)",35.8187,127.155,"0101","",0],
 ["1598081","해초냉면","완산구 평화18길 16",35.795,127.1349,"0101","",0],
 ["4009578","향수공방 모노센트","완산구 전동성당길 100 (전동)",35.8145,127.1489,"SHOP","Monoscent",0],
-["2778475","현대옥 본점","완산구 화산천변2길 7-4 (중화산동2가)",35.8197,127.1171,"0101","",1,"00:00~24:00","1?????","063-228-0020","콩나물국밥",""],
+["2778475","현대옥 본점","완산구 화산천변2길 7-4 (중화산동2가)",35.8197,127.1171,"0101","",1,"00:00~24:00","1???????????","063-228-0020","콩나물국밥",""],
 ["2930201","화산물갈비 전주본점","완산구 신촌4길 19",35.8176,127.1161,"0101","",1],
 ["2823128","효자동 마카롱","완산구 마전들로 17",35.8212,127.0975,"0501","",0],
 ["1598226","효자문식당","완산구 전주객사4길 43-24(고사동 378-5 효자문)",35.8196,127.1429,"0101","",1],
 ["404116","가운데집","덕진구 추천로 171",35.8514,127.1109,"0101","",0],
 ["2891323","갑기회관 본점","덕진구 상리로 50",35.8526,127.1043,"0101","Gapgi Hoegwan Main Branch",0],
 ["4175493","개성삼계탕닭한마리","덕진구 동부대로 820 (호성동1가)",35.8608,127.1535,"0101","",1],
-["1014394","고궁 전주본점","덕진구 송천중앙로 33",35.85,127.1194,"0101","Gogung Jeonju Main Branch",1,"11:00~21:00","1?????","063-251-3211","비빔밥","마지막 주문 20:30. 명절 전날도 휴무"],
+["1014394","고궁 전주본점","덕진구 송천중앙로 33",35.85,127.1194,"0101","Gogung Jeonju Main Branch",1,"11:00~21:00","1???????????","063-251-3211","비빔밥","마지막 주문 20:30. 명절 전날도 휴무"],
 ["1595610","고귀","덕진구 송천로 1",35.8543,127.1186,"0101","",1],
 ["2929928","그 날의 온도","덕진구 원동로 45",35.8544,127.0341,"0501","",0],
 ["2932644","그림그림케이크","덕진구 용소로 72",35.8634,127.1161,"0301","",0],
@@ -3140,7 +3211,7 @@ const FD=[
 ["1861084","기찻길옆오막살이 전주아중리본점","덕진구 인교9길 71 (우아동1가)",35.8288,127.1754,"0101","The Little Cottage by the Railroad Tracks - Jeonju Ajung-ri Main Branch",0],
 ["2870984","김판쇠전주우족탕 본점","덕진구 태진로 132 (금암동)",35.8328,127.1357,"0101","",0],
 ["134973","다원추어탕","덕진구 솔내8길 10-2",35.8609,127.1221,"0101","",0],
-["3354208","덕진헌","덕진구 창포길 49-10 (덕진동1가)",35.8507,127.1224,"0101","",1,"11:00~14:30 / 16:30~21:00","1??11?","063-253-0333","한우","14:30~16:30 준비시간"],
+["3354208","덕진헌","덕진구 창포길 49-10 (덕진동1가)",35.8507,127.1224,"0101","",1,"11:00~14:30 / 16:30~21:00","1??11???????","063-253-0333","한우","14:30~16:30 준비시간"],
 ["2891331","두거리우신탕 본점","덕진구 동부대로 1106 (송천동2가)",35.8701,127.1262,"0101","",0],
 ["2870938","두루미밥상","덕진구 동부대로 930 (호성동2가)",35.868,127.1455,"0101","",0],
 ["2929994","디오니카페","덕진구 원동로 16",35.8518,127.035,"0501","",1],
@@ -3159,7 +3230,7 @@ const FD=[
 ["2841846","아중리 육전골 본점","덕진구 아중1길 24",35.8289,127.1724,"0101","",0],
 ["4128770","우백갈비 아중리본점","덕진구 아중로 236-1 (우아동1가)",35.8289,127.1749,"0101","Ubaek Galbi - Ajung-ri Main Branch",0],
 ["2870842","원조진안흑돼지","덕진구 정언신로 173-1 (우아동2가)",35.8317,127.1724,"0101","",0],
-["2840571","전라도음식이야기","덕진구 아중6길 14-6",35.8329,127.1729,"0101","",1,"11:00~15:00 / 16:30~21:30","1??01?","063-244-4477","한정식","15:00~16:30 준비시간. 장애인 화장실 없음"],
+["2840571","전라도음식이야기","덕진구 아중6길 14-6",35.8329,127.1729,"0101","",1,"11:00~15:00 / 16:30~21:30","1??01??00???","063-244-4477","한정식","15:00~16:30 준비시간. 장애인 화장실 없음"],
 ["4055325","전북삼락로컬마켓","덕진구 오공로 38 (중동)",35.8356,127.0593,"SHOP","",0],
 ["2930181","전주밥상다잡수소","덕진구 백제대로 528 (금암동)",35.8384,127.1284,"0101","",1],
 ["2870741","정인가든","덕진구 추천로 43",35.8434,127.1013,"0101","",0],
@@ -3175,77 +3246,87 @@ const FD=[
 ["3508899","호남문가든전주비빔밥","덕진구 기린대로 971 (여의동)",35.8654,127.079,"0101","",1],
 ["2870470","호성순대 본점","덕진구 호성2길 7-12 (호성동1가)",35.8592,127.153,"0101","",1]];
 const SP=[
-["JJ-CORE-001","전주한옥마을","Jeonju Hanok Village","전주시",35.8141,127.149,"역사거리",[],90,"???11?",[]],
-["JJ-CORE-002","경기전","Gyeonggijeon Shrine","전주시",35.8155,127.1501,"유적",[["03-01","05-31","1111111","09:00","19:00"],["06-01","08-31","1111111","09:00","20:00"],["09-01","10-31","1111111","09:00","19:00"],["11-01","02-29","1111111","09:00","18:00"]],60,"1??11?",[]],
-["JJ-CORE-003","전동성당","Jeondong Catholic Cathedral","전주시",35.8136,127.1489,"근대건축",[["01-01","12-31","1111111","09:00","17:00"]],30,"1??11?",[]],
-["JJ-CORE-004","풍남문","Pungnammun Gate","전주시",35.8135,127.1476,"유적",[],20,"???11?",[]],
-["JJ-CORE-005","오목대·이목대","Omokdae & Imokdae","전주시",35.8144,127.1546,"전망",[],40,"0??11?",[]],
-["JJ-CORE-006","전주향교","Jeonjuhyanggyo Local Confucian School","전주시",35.8122,127.1572,"유적",[["03-01","10-31","0111111","09:00","18:00"],["11-01","02-29","0111111","10:00","17:00"]],40,"1??11?",[]],
-["JJ-CORE-007","어진박물관","Eojin Museum","전주시",35.8155,127.1501,"박물관",[["03-01","05-31","1111111","09:00","19:00"],["06-01","08-31","1111111","09:00","20:00"],["09-01","10-31","1111111","09:00","19:00"],["11-01","02-29","1111111","09:00","18:00"]],40,"1??1??",["01-01"]],
-["JJ-CORE-008","전주부채문화관","Fan Culture Center","전주시",35.8156,127.1518,"전시",[["01-01","12-31","0111111","10:00","18:00"]],40,"1??1??",["01-01"]],
-["JJ-CORE-009","전주공예품전시관","Jeonju Crafts Exhibition Hall","전주시",35.8144,127.1531,"전시",[["01-01","12-31","0111111","10:00","18:00"]],40,"1??11?",["01-01"]],
-["JJ-CORE-010","전주전통술박물관","Jeonju Traditional Liquor Museum","전주시",35.8169,127.1535,"박물관",[["06-01","10-31","0111111","10:00","20:00"],["11-01","05-31","0111111","10:00","18:00"]],40,"1??1??",["01-01"]],
-["JJ-CORE-011","전주한벽문화관","Jeonju Hanbyeok Culture Center","전주시",35.8122,127.159,"공연·체험",[["01-01","12-31","0111110","09:00","18:00"]],60,"1??11?",[]],
-["JJ-CORE-012","전주한옥마을역사관","Jeonju Hanok Village History Museum","전주시",35.8159,127.153,"전시",[["01-01","12-31","0111111","10:00","18:00"]],30,"??????",[]],
-["JJ-CORE-013","하얀양옥집","White Western-style House","전주시",35.8164,127.1508,"전시",[["01-01","12-31","0111111","10:00","18:00"]],30,"??????",[]],
-["JJ-CORE-014","완판본문화관","Wanpanbon Culture Center","전주시",35.812,127.158,"전시",[["01-01","02-29","0111111","10:00","17:00"],["03-01","05-31","0111111","10:00","18:00"],["06-01","10-31","0111111","10:00","20:00"],["11-01","11-30","0111111","10:00","18:00"],["12-01","12-31","0111111","10:00","17:00"]],40,"??????",[]],
-["JJ-CORE-015","청연루·남천교","Cheongyeonnu & Namcheongyo","전주시",35.8094,127.1531,"산책",[],20,"??????",[]],
-["JJ-NEW-001","완산벙커 더 스페이스","Wansan Bunker The Space","전주시",35.8065,127.142,"미디어아트",[["01-01","12-31","0111111","10:00","19:00"]],60,"??????",["01-01"]],
-["JJ-NEW-005","전라감영","Jeolla Gamyeong","전주시",35.8166,127.1459,"유적",[["03-01","10-31","1111111","09:00","21:00"],["11-01","02-29","1111111","09:00","18:00"]],40,"??????",[]],
-["JJ-NEW-006","풍패지관(전주객사)","Pungpaejigwan (Jeonju Gaeksa)","전주시",35.8182,127.1451,"유적",[["01-01","12-31","1111111","09:00","18:00"]],20,"??????",[]],
-["JJ-NEW-007","한국전통문화전당","Korea Traditional Culture Center","전주시",35.8206,127.1482,"전시·체험",[["01-01","12-31","1111111","09:00","18:00"]],60,"1??11?",[]],
-["JJ-NEW-008","전주영화제작소","Jeonju Cinema Studio & Jeonju Digital Independent Cinema","전주시",35.8184,127.1427,"영화",[["01-01","12-31","0111111","10:00","19:00"]],60,"??????",[]],
-["JJ-NEW-009","동문헌책도서관","Dongmun Secondhand Book Library","전주시",35.8187,127.1512,"도서관",[["01-01","12-31","0111111","09:00","18:00"]],40,"??????",[]],
-["JJ-NEW-010","다가여행자도서관","Daga Traveler's Library","전주시",35.8158,127.1418,"도서관",[["01-01","12-31","0111111","09:00","18:00"]],40,"??????",[]],
-["JJ-NEW-011","서학동 예술마을","Seohak-dong Art Village","전주시",35.8095,127.1522,"예술마을",[],60,"??????",[]],
-["JJ-NEW-012","국립무형유산원","National Intangible Heritage Center","전주시",35.8099,127.1596,"박물관",[["01-01","12-31","0111111","09:30","17:30"]],60,"1??1??",["01-01"]],
-["JJ-NEW-013","팔복예술공장","Palbok Art Factory","전주시",35.8613,127.1009,"복합문화",[["01-01","12-31","0111111","10:00","18:00"]],60,"1??11?",[]],
-["JJ-EXP-001","덕진공원","Deokjin Park","전주시",35.8475,127.121,"공원",[],60,"1??11?",[]],
-["JJ-EXP-002","연화정도서관","Yeonhwajeong Library","전주시",35.8491,127.1235,"도서관",[["01-01","12-31","0111111","10:00","19:00"]],40,"0??01?",[]],
-["JJ-EXP-003","전주동물원","Jeonju Zoo","전주시",35.8573,127.1441,"동물원",[["03-01","10-31","1111111","09:00","19:00"],["11-01","02-29","1111111","09:00","18:00"]],120,"1??11?",[]],
-["JJ-EXP-004","한국도로공사 전주수목원","Jeonju Arboretum","전주시",35.8711,127.0538,"수목원",[["03-15","09-15","0111111","09:00","19:00"],["09-16","03-14","0111111","09:00","18:00"]],90,"1??11?",[]],
-["JJ-EXP-006","오송제","Osongje Eco Park","전주시",35.862,127.1338,"생태호수",[],50,"??????",[]],
-["JJ-EXP-007","건지산숲속작은도서관","Geonjisan Forest Tiny Library","전주시",35.8498,127.1447,"도서관",[["01-01","12-31","0111111","09:00","18:00"]],40,"??????",[]],
-["JJ-EXP-008","세병공원","Sebyeong Park","전주시",35.8768,127.1308,"공원",[],50,"??????",[]],
-["JJ-EXP-009","기지제 순환산책로","Gijije Circular Trail","전주시",35.8413,127.0645,"호수산책",[],50,"1?????",[]],
-["JJ-EXP-010","아중호수","Ajung Lake","전주시",35.8225,127.177,"호수산책",[],50,"??????",[]],
-["JJ-EXP-011","아중호수도서관","Ajung Lake Library","전주시",35.8231,127.1745,"도서관",[["03-01","10-31","0111100","09:00","21:00"],["11-01","02-29","0111100","09:00","19:00"],["01-01","12-31","0000011","09:00","18:00"]],50,"??????",[]],
-["JJ-EXP-012","첫마중길여행자도서관","Cheonmajung-gil Tourist Library","전주시",35.848,127.1565,"도서관",[["01-01","12-31","0111111","09:00","18:00"]],30,"1?????",[]],
-["JJ-EXP-013","전북대학교 박물관","Jeonbuk National University Museum","전주시",35.8462,127.132,"박물관",[["01-01","12-31","1111110","09:30","17:30"]],50,"1??11?",["10-15"]],
-["JJ-EXP-014","어린이창의체험관","Children's Creativity Experience Center","전주시",35.8555,127.1282,"가족체험",[["01-01","12-31","0111111","09:00","18:00"]],90,"??????",["01-01"]],
-["JJ-EXP-015","야호맘껏숲놀이터","Yaho Mamkkeot Forest Playground","전주시",35.8496,127.1253,"가족놀이",[["01-01","12-31","0111110","09:00","18:00"]],60,"??????",[]],
-["JJ-NEAR-001","삼례문화예술촌","Samnye Culture and Arts Village","완주군",35.9062,127.0662,"복합문화",[["01-01","12-31","0111111","10:00","18:00"]],90,"1??11?",[]],
-["JJ-NEAR-003","임실치즈테마파크","Imsil Cheese Theme Park","임실군",35.6331,127.3012,"테마파크",[["01-01","12-31","0111111","09:00","18:00"]],150,"1???1?",[]],
-["JJ-NEAR-004","군산근대역사박물관","Gunsan Modern History Museum","군산시",35.9908,126.7121,"박물관",[["03-01","10-31","0111111","09:00","18:00"],["11-01","02-29","0111111","09:00","17:00"]],90,"1??11?",["01-01"]],
-["JJ-NEAR-005","전북도립미술관","Jeonbuk Museum of Art","완주군",35.7277,127.1069,"미술관",[["01-01","12-31","0111111","10:00","18:00"]],60,"1??11?",["01-01"]]];
+["JJ-CORE-001","전주한옥마을","Jeonju Hanok Village","전주시",35.8141,127.149,"역사거리",[],90,"???11??11???",[]],
+["JJ-CORE-002","경기전","Gyeonggijeon Shrine","전주시",35.8155,127.1501,"유적",[["03-01","05-31","1111111","09:00","19:00"],["06-01","08-31","1111111","09:00","20:00"],["09-01","10-31","1111111","09:00","19:00"],["11-01","02-29","1111111","09:00","18:00"]],60,"1??11??11???",[]],
+["JJ-CORE-003","전동성당","Jeondong Catholic Cathedral","전주시",35.8136,127.1489,"근대건축",[["01-01","12-31","1111111","09:00","17:00"]],30,"1??11???????",[]],
+["JJ-CORE-004","풍남문","Pungnammun Gate","전주시",35.8135,127.1476,"유적",[],20,"???11???????",[]],
+["JJ-CORE-005","오목대·이목대","Omokdae & Imokdae","전주시",35.8144,127.1546,"전망",[],40,"0??11??11???",[]],
+["JJ-CORE-006","전주향교","Jeonjuhyanggyo Local Confucian School","전주시",35.8122,127.1572,"유적",[["03-01","10-31","0111111","09:00","18:00"],["11-01","02-29","0111111","10:00","17:00"]],40,"1??11??00???",[]],
+["JJ-CORE-007","어진박물관","Eojin Museum","전주시",35.8155,127.1501,"박물관",[["03-01","05-31","1111111","09:00","19:00"],["06-01","08-31","1111111","09:00","20:00"],["09-01","10-31","1111111","09:00","19:00"],["11-01","02-29","1111111","09:00","18:00"]],40,"1??1???1????",["01-01"]],
+["JJ-CORE-008","전주부채문화관","Fan Culture Center","전주시",35.8156,127.1518,"전시",[["01-01","12-31","0111111","10:00","18:00"]],40,"1??1????????",["01-01"]],
+["JJ-CORE-009","전주공예품전시관","Jeonju Crafts Exhibition Hall","전주시",35.8144,127.1531,"전시",[["01-01","12-31","0111111","10:00","18:00"]],40,"1??11??10???",["01-01"]],
+["JJ-CORE-010","전주전통술박물관","Jeonju Traditional Liquor Museum","전주시",35.8169,127.1535,"박물관",[["06-01","10-31","0111111","10:00","20:00"],["11-01","05-31","0111111","10:00","18:00"]],40,"1??1????????",["01-01"]],
+["JJ-CORE-011","전주한벽문화관","Jeonju Hanbyeok Culture Center","전주시",35.8122,127.159,"공연·체험",[["01-01","12-31","0111110","09:00","18:00"]],60,"1??11??11???",[]],
+["JJ-CORE-012","전주한옥마을역사관","Jeonju Hanok Village History Museum","전주시",35.8159,127.153,"전시",[["01-01","12-31","0111111","10:00","18:00"]],30,"????????????",[]],
+["JJ-CORE-013","하얀양옥집","White Western-style House","전주시",35.8164,127.1508,"전시",[["01-01","12-31","0111111","10:00","18:00"]],30,"????????????",[]],
+["JJ-CORE-014","완판본문화관","Wanpanbon Culture Center","전주시",35.812,127.158,"전시",[["01-01","02-29","0111111","10:00","17:00"],["03-01","05-31","0111111","10:00","18:00"],["06-01","10-31","0111111","10:00","20:00"],["11-01","11-30","0111111","10:00","18:00"],["12-01","12-31","0111111","10:00","17:00"]],40,"????????????",[]],
+["JJ-CORE-015","청연루·남천교","Cheongyeonnu & Namcheongyo","전주시",35.8094,127.1531,"산책",[],20,"????????????",[]],
+["JJ-NEW-001","완산벙커 더 스페이스","Wansan Bunker The Space","전주시",35.8065,127.142,"미디어아트",[["01-01","12-31","0111111","10:00","19:00"]],60,"????????????",["01-01"]],
+["JJ-NEW-005","전라감영","Jeolla Gamyeong","전주시",35.8166,127.1459,"유적",[["03-01","10-31","1111111","09:00","21:00"],["11-01","02-29","1111111","09:00","18:00"]],40,"????????????",[]],
+["JJ-NEW-006","풍패지관(전주객사)","Pungpaejigwan (Jeonju Gaeksa)","전주시",35.8182,127.1451,"유적",[["01-01","12-31","1111111","09:00","18:00"]],20,"????????????",[]],
+["JJ-NEW-007","한국전통문화전당","Korea Traditional Culture Center","전주시",35.8206,127.1482,"전시·체험",[["01-01","12-31","1111111","09:00","18:00"]],60,"1??11??1????",[]],
+["JJ-NEW-008","전주영화제작소","Jeonju Cinema Studio & Jeonju Digital Independent Cinema","전주시",35.8184,127.1427,"영화",[["01-01","12-31","0111111","10:00","19:00"]],60,"????????????",[]],
+["JJ-NEW-009","동문헌책도서관","Dongmun Secondhand Book Library","전주시",35.8187,127.1512,"도서관",[["01-01","12-31","0111111","09:00","18:00"]],40,"????????????",[]],
+["JJ-NEW-010","다가여행자도서관","Daga Traveler's Library","전주시",35.8158,127.1418,"도서관",[["01-01","12-31","0111111","09:00","18:00"]],40,"????????????",[]],
+["JJ-NEW-011","서학동 예술마을","Seohak-dong Art Village","전주시",35.8095,127.1522,"예술마을",[],60,"????????????",[]],
+["JJ-NEW-012","국립무형유산원","National Intangible Heritage Center","전주시",35.8099,127.1596,"박물관",[["01-01","12-31","0111111","09:30","17:30"]],60,"1??1???11???",["01-01"]],
+["JJ-NEW-013","팔복예술공장","Palbok Art Factory","전주시",35.8613,127.1009,"복합문화",[["01-01","12-31","0111111","10:00","18:00"]],60,"1??11???????",[]],
+["JJ-EXP-001","덕진공원","Deokjin Park","전주시",35.8475,127.121,"공원",[],60,"1??11???1???",[]],
+["JJ-EXP-002","연화정도서관","Yeonhwajeong Library","전주시",35.8491,127.1235,"도서관",[["01-01","12-31","0111111","10:00","19:00"]],40,"0??01??00???",[]],
+["JJ-EXP-003","전주동물원","Jeonju Zoo","전주시",35.8573,127.1441,"동물원",[["03-01","10-31","1111111","09:00","19:00"],["11-01","02-29","1111111","09:00","18:00"]],120,"1??11???1???",[]],
+["JJ-EXP-004","한국도로공사 전주수목원","Jeonju Arboretum","전주시",35.8711,127.0538,"수목원",[["03-15","09-15","0111111","09:00","19:00"],["09-16","03-14","0111111","09:00","18:00"]],90,"1??11??1????",[]],
+["JJ-EXP-006","오송제","Osongje Eco Park","전주시",35.862,127.1338,"생태호수",[],50,"????????????",[]],
+["JJ-EXP-007","건지산숲속작은도서관","Geonjisan Forest Tiny Library","전주시",35.8498,127.1447,"도서관",[["01-01","12-31","0111111","09:00","18:00"]],40,"????????????",[]],
+["JJ-EXP-008","세병공원","Sebyeong Park","전주시",35.8768,127.1308,"공원",[],50,"????????????",[]],
+["JJ-EXP-009","기지제 순환산책로","Gijije Circular Trail","전주시",35.8413,127.0645,"호수산책",[],50,"1???????????",[]],
+["JJ-EXP-010","아중호수","Ajung Lake","전주시",35.8225,127.177,"호수산책",[],50,"????????????",[]],
+["JJ-EXP-011","아중호수도서관","Ajung Lake Library","전주시",35.8231,127.1745,"도서관",[["03-01","10-31","0111100","09:00","21:00"],["11-01","02-29","0111100","09:00","19:00"],["01-01","12-31","0000011","09:00","18:00"]],50,"????????????",[]],
+["JJ-EXP-012","첫마중길여행자도서관","Cheonmajung-gil Tourist Library","전주시",35.848,127.1565,"도서관",[["01-01","12-31","0111111","09:00","18:00"]],30,"1???????????",[]],
+["JJ-EXP-013","전북대학교 박물관","Jeonbuk National University Museum","전주시",35.8462,127.132,"박물관",[["01-01","12-31","1111110","09:30","17:30"]],50,"1??11??01???",["10-15"]],
+["JJ-EXP-014","어린이창의체험관","Children's Creativity Experience Center","전주시",35.8555,127.1282,"가족체험",[["01-01","12-31","0111111","09:00","18:00"]],90,"????????????",["01-01"]],
+["JJ-EXP-015","야호맘껏숲놀이터","Yaho Mamkkeot Forest Playground","전주시",35.8496,127.1253,"가족놀이",[["01-01","12-31","0111110","09:00","18:00"]],60,"????????????",[]],
+["JJ-NEAR-001","삼례문화예술촌","Samnye Culture and Arts Village","완주군",35.9062,127.0662,"복합문화",[["01-01","12-31","0111111","10:00","18:00"]],90,"1??11???1???",[]],
+["JJ-NEAR-003","임실치즈테마파크","Imsil Cheese Theme Park","임실군",35.6331,127.3012,"테마파크",[["01-01","12-31","0111111","09:00","18:00"]],150,"1???1??11???",[]],
+["JJ-NEAR-004","군산근대역사박물관","Gunsan Modern History Museum","군산시",35.9908,126.7121,"박물관",[["03-01","10-31","0111111","09:00","18:00"],["11-01","02-29","0111111","09:00","17:00"]],90,"1??11??11???",["01-01"]],
+["JJ-NEAR-005","전북도립미술관","Jeonbuk Museum of Art","완주군",35.7277,127.1069,"미술관",[["01-01","12-31","0111111","10:00","18:00"]],60,"1??11??11???",["01-01"]]];
 const NOW=new Date(),dayOf=d=>d.getDate()%10,isDay=(days,d)=>days==='상설'||(d.getDate()<31&&days.split(',').some(x=>+x%10===dayOf(d)));
 const near1=(c,la,lo)=>{let b='',m=1e9;for(const z in ZONES){const q=ZONES[z];if(q[0]!==c)continue;const d=Math.hypot((q[1]-la)*111,(q[2]-lo)*90);if(d<m){m=d;b=z}}return b};
-const REAL=[...MK.map((m,i)=>({id:'k'+i,real:true,name:m[1],zone:near1(m[0],m[6],m[7]),ll:[m[6],m[7]],cat:'시장',menu:'',addr:m[0]+' '+m[2],stores:m[3],days:m[4],tel:m[5],price:null,pay:null,en:null,open:null,close:null,acc:'??????',bf:/b/.test(m[8]),low:/l/.test(m[8]),tags:['market',...(m[4]!=='상설'?['five',...(isDay(m[4],NOW)?['today']:[])]:[]),...(/c/.test(m[8])?['c100']:[])],src:'전북경제포털'})),
-...FD.map(f=>{const k=f[5],shop=k==='SHOP',cafe=/^(05|0301)/.test(k),g=shop?['craft']:cafe?['sweet']:/^02/.test(k)?['world']:kinds(f[1]+' '+(f[11]||'')),h=f[8]?f[8].match(/\d\d(?=:)/g).map(Number):null;return{id:'r'+f[0],real:true,name:f[1],nameEn:f[6],zone:near1('전주시',f[3],f[4]),ll:[f[3],f[4]],cat:shop?'공방':cafe?'카페':'식당',menu:f[11]||'',addr:'전주시 '+f[2],tel:f[10]||'',hrs:f[8]||'',note:f[12]||'',price:null,pay:null,en:null,open:h?h[0]:null,close:h?h[h.length-1]:null,acc:f[9]||'??????',bf:!!f[7],tags:g,src:'한국관광공사'}})];
+const REAL=[...MK.map((m,i)=>({id:'k'+i,real:true,name:m[1],zone:near1(m[0],m[6],m[7]),ll:[m[6],m[7]],cat:'시장',menu:'',addr:m[0]+' '+m[2],stores:m[3],days:m[4],tel:m[5],price:null,pay:null,en:null,open:null,close:null,acc:pad(''),bf:/b/.test(m[8]),low:/l/.test(m[8]),tags:['market',...(m[4]!=='상설'?['five',...(isDay(m[4],NOW)?['today']:[])]:[]),...(/c/.test(m[8])?['c100']:[])],src:'전북경제포털'})),
+...FD.map(f=>{const k=f[5],shop=k==='SHOP',cafe=/^(05|0301)/.test(k),g=shop?['craft']:cafe?['sweet']:/^02/.test(k)?['world']:kinds(f[1]+' '+(f[11]||'')),h=f[8]?f[8].match(/\d\d(?=:)/g).map(Number):null;return{id:'r'+f[0],real:true,name:f[1],nameEn:f[6],zone:near1('전주시',f[3],f[4]),ll:[f[3],f[4]],cat:shop?'공방':cafe?'카페':'식당',menu:f[11]||'',addr:'전주시 '+f[2],tel:f[10]||'',hrs:f[8]||'',note:f[12]||'',price:null,pay:null,en:null,open:h?h[0]:null,close:h?h[h.length-1]:null,acc:pad(f[9]||''),bf:!!f[7],tags:g,src:'한국관광공사'}})];
 const SPOT=SP.map(p=>({id:p[0],spot:true,real:true,name:p[1],nameEn:p[2],zone:near1(p[3],p[4],p[5]),ll:[p[4],p[5]],cat:'명소',menu:p[6],hours:p[7],min:p[8],acc:p[9],off:p[10],tags:[],price:null,src:'비짓전주'}));
 const FAKE=RAW.map(mkShop);let DEMO=store.get('demo',false)===true;const BASE=()=>DEMO?[...REAL,...FAKE]:REAL;
-let mine=store.get('mine',[]).filter(s=>s&&ZONES[s.zone]&&CATS.includes(s.cat)&&/^[01?]{6}$/.test(s.acc));
+let mine=store.get('mine',[]).filter(s=>s&&ZONES[s.zone]&&CATS.includes(s.cat)&&okAcc(s.acc)).map(s=>({...s,acc:pad(s.acc)}));
 let PV={};const fix=store.get('fix',{}),votes=s=>VOTE.filter(k=>PV[s.id]?.includes(k)||V.some(v=>v.shop===s.id&&v.st==='done'&&v.tv.includes(k)));
-const all=()=>[...mine,...BASE().filter(b=>!mine.some(m=>m.ref===b.id))].map(s=>{const w=votes(s),o={...s,ok:w,tags:[...new Set([...(s.tags||[]),...w])]};if(/^[01?]{6}$/.test(fix[s.id]))o.acc=fix[s.id];return o}),accOf=(s,k)=>s.acc[ACC.findIndex(a=>a[0]===k)];
-const WHO=[['trip','나들리','국내 여행자','캐리어, 주문 도움',['entry','order']],['intl','헬로리','외국인 관광객','외국어 메뉴, 주문 도움',['order']],['neig','이웃리','동네 주민','지역화폐',[]],['kid','새싹리','어린아이','유아차, 넓은 문',['entry','door']],['eld','포근리','어르신','턱 없는 입구, 의자',['entry','seat']],['whl','누비리','휠체어 이용자','입구, 문, 자리, 화장실',['entry','door','seat','toilet']]];
-const EMPTY={who:[],need:[],taste:[],city:'',dist:0,zone:'',cat:'',price:0,pay:false,night:false,en:false};
-const clean=o=>({taste:[...new Set((Array.isArray(o?.taste)?o.taste:[]).filter(k=>TASTE.some(t=>t[0]===k)))],dist:[1.5,5,15,40].includes(+o?.dist)?+o.dist:0,who:(Array.isArray(o?.who)?o.who:[]).filter(k=>WHO.some(w=>w[0]===k)),need:[...new Set((Array.isArray(o?.need)?o.need:[]).filter(k=>ACC.some(a=>a[0]===k)))],zone:ZONES[o?.zone]?o.zone:'',city:ZONES[o?.zone]?ZONES[o.zone][0]:CITY[o?.city]?o.city:'',cat:CATS.includes(o?.cat)?o.cat:'',price:Number(o?.price)>0?Number(o.price):0,pay:o?.pay===true,night:o?.night===true,en:o?.en===true});
+const all=()=>[...mine,...BASE().filter(b=>!mine.some(m=>m.ref===b.id))].map(s=>{const w=votes(s),o={...s,ok:w,tags:[...new Set([...(s.tags||[]),...w])]};if(okAcc(fix[s.id]))o.acc=pad(fix[s.id]);return o}),accOf=(s,k)=>s.acc[ACC.findIndex(a=>a[0]===k)];
+const WHO=[['trip','나들리','국내 여행자','취향과 거리에 맞게',[]],['intl','헬로리','외국인 관광객','내 언어로 보기',[]],['neig','이웃리','동네 주민','지역화폐',[]],['kid','새싹리','어린아이','아기 의자, 맵지 않은 메뉴',['hchair','mild']],['eld','포근리','어르신','턱 없는 입구, 쉴 곳',['entry','rest']],['whl','누비리','휠체어 이용자','입구, 문, 자리, 화장실',['entry','door','seat','toilet']],
+ ['strl','','유아차를 미는 분','',['entry','stroll']],['preg','','임산부','',['entry','rest']],['low','','눈이 어두운 분','',['bigm','order']],['hear','','잘 안 들리는 분','',['bigm']],['spicy','','매운 음식이 힘든 분','',['mild']]],wn=k=>{const w=WHO.find(x=>x[0]===k);return w[1]||w[2]},fig=v=>v.find(k=>WHO.some(w=>w[0]===k&&w[1]))||'trip';
+const EMPTY={who:[],need:[],taste:[],city:'',dist:0,zone:'',cat:'',price:0,pay:false,night:false,en:false,av:[]};
+const clean=o=>({taste:[...new Set((Array.isArray(o?.taste)?o.taste:[]).filter(k=>TASTE.some(t=>t[0]===k)))],dist:[1.5,5,15,40].includes(+o?.dist)?+o.dist:0,who:(Array.isArray(o?.who)?o.who:[]).filter(k=>WHO.some(w=>w[0]===k)),need:[...new Set((Array.isArray(o?.need)?o.need:[]).filter(k=>ACC.some(a=>a[0]===k)))],zone:ZONES[o?.zone]?o.zone:'',city:ZONES[o?.zone]?ZONES[o.zone][0]:CITY[o?.city]?o.city:'',cat:CATS.includes(o?.cat)?o.cat:'',price:Number(o?.price)>0?Number(o.price):0,pay:o?.pay===true,night:o?.night===true,en:o?.en===true,av:[...new Set((Array.isArray(o?.av)?o.av:[]).filter(a=>typeof a==='string'&&(a[0]==='z'?ZONES[a.slice(2)]:a[0]==='y'?CITY[a.slice(2)]:a[0]==='t'?TASTE.some(t=>t[0]===a.slice(2)):a[0]==='c'&&[...CATS,'명소'].includes(a.slice(2)))))]});
 let CMP=[];let S=clean(store.get('S4',{})),seen=store.get('seen',{}),flags=store.get('flags',{}),order=[],sel='',how='조건을 눌러 바꾸거나 위에 말하듯 적어 보세요.';
 
 /* 말 → 조건. 규칙 기반이라 인터넷이나 AI 없이도 동작 */
 /* 다른 언어로 적은 지명과 기본 낱말을 규칙이 아는 한국어로 */
-const ALIAS=[...Object.keys(ZONES),...Object.keys(CITY)].flatMap(k=>(TR[k]||[]).flatMap(v=>[v,v.replace(/[市郡]$/,''),v.replace(/^Jeonju (Hanok)/,'$1')]).filter(v=>v.length>1).map(v=>[v.toLowerCase(),k.replace(/[시군]$/,'')])).sort((a,b)=>b[0].length-a[0].length),WORD=[[/hanok village/g,'한옥마을'],[/market days?|markets? open today|市の日|赶集|chợ phiên/g,'장날'],[/five-day market|五日市|五日集/g,'오일장'],[/seafood|魚介|海鮮|海鲜|海产|hải sản/g,'해산물'],[/bibimbap|ビビンバ|拌饭|cơm trộn/g,'비빔밥'],[/noodles?|麺|面条|\bmì\b/g,'국수'],[/markets?|市場|市场|chợ/g,'시장'],[/caf[eé]s?|coffee|カフェ|コーヒー|咖啡|cà phê/g,'카페'],[/wheelchairs?|車いす|车椅|轮椅|xe lăn/g,'휠체어'],[/strollers?|ベビーカー|婴儿车|xe đẩy/g,'유아차'],[/toilets?|restrooms?|トイレ|洗手间|厕所|nhà vệ sinh/g,'화장실'],[/parents|両親|父母|bố mẹ/g,'부모님'],[/hands-on|体験|体验|trải nghiệm/g,'체험'],[/souvenirs?|お土産|纪念品|quà lưu niệm/g,'기념품'],[/quiet|静か|安静|yên tĩnh/g,'조용'],[/walking|on foot|歩いて|徒歩|步行|đi bộ/g,'걸어']];
-function parse(t){if(!/[가-힣]/.test(t)){t=t.toLowerCase();for(const [v,k] of ALIAS)if(t.includes(v)){t=t.replace(v,' '+k+' ');break}for(const [re,w] of WORD)t=t.replace(re,' '+w+' ')}
- const o={...EMPTY,need:[],who:[],taste:[]},add=(...k)=>o.need.push(...k);let r=t;
- if(/전주/.test(r))o.city='전주시';for(const [z,re] of [['소양 한옥마을',/소양|오성\s*한옥/],['근대문화거리',/근대\s*(문화|역사)/],['군산공설시장',/군산\s*(공설)?\s*시장/],['익산 중앙시장',/익산\s*중앙\s*시장/],['미륵사지',/미륵사/],['샘고을시장',/샘고을|정읍\s*시장/],['내장산',/내장산/],['광한루원',/광한루/],['남원공설시장',/남원\s*(공설)?\s*시장/],['김제전통시장',/김제\s*(전통)?\s*시장/],['벽골제',/벽골제/],['삼례문화예술촌',/삼례/],['진안고원시장',/진안\s*(고원)?\s*시장/],['마이산',/마이산/],['반딧불시장',/반딧불/],['무주구천동',/구천동|덕유산/],['장계시장',/장계/],['장수시장',/장수\s*시장/],['임실치즈마을',/치즈\s*마을/],['임실시장',/임실\s*시장/],['고추장민속마을',/고추장\s*(민속)?\s*마을/],['순창시장',/순창\s*시장/],['고창읍성',/고창읍성|모양성/],['고창전통시장',/고창\s*(전통)?\s*시장/],['부안상설시장',/부안\s*(상설)?\s*시장/],['곰소항',/곰소/],['한옥마을',/한옥\s*마을/],['남부시장',/남부\s*시장/],['신중앙시장',/신?중앙\s*시장/],['덕진공원·전북대',/덕진(\s*공원)?|전북대/],['팔복동',/팔복(동)?/],['서부신시가지',/서부\s*신시가지|신시가지/]])if(!o.zone&&re.test(r)){o.zone=z;r=r.replace(re,' ')}
+const ALIAS=[...Object.keys(ZONES),...Object.keys(CITY)].flatMap(k=>(TR[k]||[]).flatMap(v=>[v,v.replace(/[市郡]$/,''),v.replace(/^Jeonju (Hanok)/,'$1')]).filter(v=>v.length>1).map(v=>[v.toLowerCase(),k.replace(/[시군]$/,'')])).sort((a,b)=>b[0].length-a[0].length),WORD=[[/hanok village/g,'한옥마을'],[/market days?|markets? open today|市の日|赶集|chợ phiên/g,'장날'],[/five-day market|五日市|五日集/g,'오일장'],[/seafood|魚介|海鮮|海鲜|海产|hải sản/g,'해산물'],[/bibimbap|ビビンバ|拌饭|cơm trộn/g,'비빔밥'],[/noodles?|麺|面条|\bmì\b/g,'국수'],[/markets?|市場|市场|chợ/g,'시장'],[/caf[eé]s?|coffee|カフェ|コーヒー|咖啡|cà phê/g,'카페'],[/wheelchairs?|車いす|车椅|轮椅|xe lăn/g,'휠체어'],[/strollers?|ベビーカー|婴儿车|xe đẩy/g,'유아차'],[/toilets?|restrooms?|トイレ|洗手间|厕所|nhà vệ sinh/g,'화장실'],[/parents|両親|父母|bố mẹ/g,'부모님'],[/hands-on|体験|体验|trải nghiệm/g,'체험'],[/souvenirs?|お土産|纪念品|quà lưu niệm/g,'기념품'],[/quiet|静か|安静|yên tĩnh/g,'조용'],[/child(ren)?|kids?|baby|子ども|子供|赤ちゃん|孩子|宝宝|trẻ nhỏ|em bé/g,'아이'],[/pregnant|妊娠|孕妇|mang thai/g,'임산부'],[/not spicy|non-spicy|辛くない|不辣|không cay/g,'맵지'],[/elderly|grand(ma|pa|mother|father|parents)|祖父母|老人|ông bà/g,'어르신'],[/walking|on foot|歩いて|徒歩|步行|đi bộ/g,'걸어']];
+const ZRE=[['소양 한옥마을',/소양|오성\s*한옥/],['근대문화거리',/근대\s*(문화|역사)/],['군산공설시장',/군산\s*(공설)?\s*시장/],['익산 중앙시장',/익산\s*중앙\s*시장/],['미륵사지',/미륵사/],['샘고을시장',/샘고을|정읍\s*시장/],['내장산',/내장산/],['광한루원',/광한루/],['남원공설시장',/남원\s*(공설)?\s*시장/],['김제전통시장',/김제\s*(전통)?\s*시장/],['벽골제',/벽골제/],['삼례문화예술촌',/삼례/],['진안고원시장',/진안\s*(고원)?\s*시장/],['마이산',/마이산/],['반딧불시장',/반딧불/],['무주구천동',/구천동|덕유산/],['장계시장',/장계/],['장수시장',/장수\s*시장/],['임실치즈마을',/치즈\s*마을/],['임실시장',/임실\s*시장/],['고추장민속마을',/고추장\s*(민속)?\s*마을/],['순창시장',/순창\s*시장/],['고창읍성',/고창읍성|모양성/],['고창전통시장',/고창\s*(전통)?\s*시장/],['부안상설시장',/부안\s*(상설)?\s*시장/],['곰소항',/곰소/],['한옥마을',/한옥\s*마을/],['남부시장',/남부\s*시장/],['신중앙시장',/신?중앙\s*시장/],['덕진공원·전북대',/덕진(\s*공원)?|전북대/],['팔복동',/팔복(동)?/],['서부신시가지',/서부\s*신시가지|신시가지/]],T1=[['old',/오래된|노포|손맛|원조/],['new',/새로|신상|최근/],['quiet',/조용|한적/],['trad',/전통(?!\s*시장)|한지|옛날/],['sweet',/달콤|달달|디저트|카페|커피|빵|찻집|단\s*것/],['make',/체험|만들/],['solo',/혼자|혼밥/],['gift',/선물|기념품/]],T2=[['bibim',/비빔밥/],['soup',/국밥|순대|설렁탕|해장국|탕/],['noodle',/국수|냉면|메밀|면\s/],['meat',/고기|갈비|한우|불고기/],['fish',/해물|해산물|생선|장어|회\s|게장/],['set',/한정식|백반/],['world',/중식|중국집|짜장|짬뽕|일식|초밥|양식|파스타|세계/],['market',/시장|상점가/],['today',/오늘\s*장|장날/],['five',/오일장|5일장/],['c100',/100년|백년/],['craft',/공예|기념품/]];
+/* “한옥마을 말고”처럼 빼 달라는 말. 뺄 것을 따로 적어 두고 문장에서는 지운다 */
+const NEG=/(말고|말구|빼고|빼\s*줘|빼\s*주|제외|아닌|외에|외의|외\s|싫|안\s*가|안\s*갈|피해서|피하고|가봤|가\s*봤)/,CN=[['식당',/식당|밥집|맛집|음식점/],['카페',/카페|커피|찻집/],['명소',/관광지|명소|유적|박물관/],['공방',/공방|체험/]];
+function negate(r){const av=[];for(let n=0;n<5;n++){const m=NEG.exec(r);if(!m)break;const head=r.slice(0,m.index),tail=r.slice(m.index+m[0].length),w=head.trim().split(/[\s,]+/),last=w.slice(-3).join(' ');let cutRe=null;
+  const z=ZRE.find(([,re])=>re.test(last));if(z){av.push('z:'+z[0]);cutRe=z[1]}
+  else for(const x of [w.at(-1),w.at(-2)].filter(Boolean)){const c=CN.find(([,re])=>re.test(x)),t=[...T1,...T2].filter(([k,re])=>re.test(x+' ')&&k!=='old'&&k!=='new'),y=Object.keys(CITY).find(k=>x.includes(k.slice(0,2)));if(c)av.push('c:'+c[0]);t.forEach(([k])=>av.push('t:'+k));if(y&&!c&&!t.length)av.push('y:'+y);if(c||t.length||y){cutRe=new RegExp(x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));break}}
+  if(cutRe){const all=[...head.matchAll(new RegExp(cutRe.source,'g'))],l=all.at(-1);r=(l?head.slice(0,l.index)+' '+head.slice(l.index+l[0].length).replace(/^\S*/,''):head)+' '+tail}else r=head+' '+tail}
+ return[r,av]}
+const avoid=(s,a)=>a.some(x=>{const v=x.slice(2);return x[0]==='z'?far(s,v)<=(v==='한옥마을'?1:.4):x[0]==='y'?cityOf(s)===v:x[0]==='c'?s.cat===v:(s.tags||[]).includes(v)}),avT=a=>a.filter(x=>!(x==='t:sweet'&&a.includes('c:카페')||x==='t:make'&&a.includes('c:공방'))),avN=x=>x[0]==='t'?TASTE.find(t=>t[0]===x.slice(2))[1]:x.slice(2);
+function parse(t){if(!/[가-힣]/.test(t)){t=t.toLowerCase();for(const [v,k] of ALIAS)if(t.includes(v))t=t.replaceAll(v,' '+k+' ');for(const [re,w] of WORD)t=t.replace(re,' '+w+' ');t=t.replace(/(?:not|except(?: for)?|excluding|avoid|without|other than|instead of|skip|anything but|don.?t want|không(?: phải| muốn| đi)?|trừ|tránh|除了|不要|不想去|不去|避开)\s*(?:(?:in|the|to|go|at|near|around|any|visit|inside|đến|làng)\s+)*([가-힣·]+)/g,' $1 말고 ').replace(/([가-힣·]+)\s*(?:じゃな|ではな|以外|を除|を避|はなし)/g,' $1 말고 ')}
+ const o={...EMPTY,need:[],who:[],taste:[]},add=(...k)=>o.need.push(...k);let r=t;[r,o.av]=negate(t);
+ if(/전주/.test(r))o.city='전주시';for(const [z,re] of ZRE)if(!o.zone&&re.test(r)){o.zone=z;r=r.replace(re,' ')}
  if(!o.zone)for(const c in CITY)if(r.includes(c.slice(0,2))){o.city=c;r=r.replace(c.slice(0,2),' ');break}
- for(const [k,re] of [['old',/오래된|노포|손맛|원조/],['new',/새로|신상|최근/],['quiet',/조용|한적/],['trad',/전통(?!\s*시장)|한지|옛날/],['sweet',/달콤|달달|디저트|카페|커피|빵|찻집|단\s*것/],['make',/체험|만들/],['solo',/혼자|혼밥/],['gift',/선물|기념품/]])if(re.test(r))o.taste.push(k);
- for(const [k,re] of [['bibim',/비빔밥/],['soup',/국밥|순대|설렁탕|해장국|탕/],['noodle',/국수|냉면|메밀|면\s/],['meat',/고기|갈비|한우|불고기/],['fish',/해물|해산물|생선|장어|회\s|게장/],['set',/한정식|백반/],['world',/중식|중국집|짜장|짬뽕|일식|초밥|양식|파스타|세계/],['market',/시장|상점가/],['today',/오늘\s*장|장날/],['five',/오일장|5일장/],['c100',/100년|백년/],['craft',/공예|기념품/]])if(re.test(r+' '))o.taste.push(k);
+ for(const [k,re] of T1)if(re.test(r))o.taste.push(k);
+ for(const [k,re] of T2)if(re.test(r+' '))o.taste.push(k);
  if(o.taste.some(k=>['today','five','c100'].includes(k)))o.taste=o.taste.filter(k=>k!=='market');if(o.zone&&/걸어|도보|근처|가까운|주변/.test(r))o.dist=1.5;
  if(/휠체어/.test(r))add('entry','seat');
- if(/유모차|유아차|경사로|계단|단차|보행기|캐리어|(^|\s)턱/.test(r))add('entry');
+ if(/유모차|유아차/.test(r))add('entry','stroll');if(/경사로|계단|단차|보행기|캐리어|(^|\s)턱/.test(r))add('entry');if(/아기|아이|유아|어린이/.test(r))add('hchair','mild');if(/수유|기저귀/.test(r))add('nurse');if(/임산부|임신/.test(r))add('entry','rest');if(/맵지|안\s*매운|순한|매운\s*(거|것|음식)?.{0,4}못/.test(r))add('mild');if(/큰\s*글씨/.test(r))add('bigm');
  if(/넓은\s*(출입)?문/.test(r))add('door');
- if(/어르신|부모님|할머니|할아버지|무릎|입식|의자/.test(r))add('entry','seat');
+ if(/어르신|부모님|할머니|할아버지|무릎|노약자/.test(r))add('entry','rest');if(/입식|(^|[^기]\s*)의자/.test(r))add('seat');
  if(/화장실/.test(r))add('toilet');if(/주차/.test(r))add('park');
  if(/키오스크|호출벨|직원|저시력|시각장애/.test(r))add('order');
  if(/공방|체험|만들기/.test(r))o.cat='공방';else if(/카페|커피|디저트|빵|찻집|차\s*한/.test(r))o.cat='카페';else if(/반찬|장보기|떡|채소/.test(r))o.cat='장보기';else if(/미용|수선|문구|세탁/.test(r))o.cat='생활';else if(/밥|식당|혼밥|점심|저녁\s*먹|식사|맛집/.test(r)&&!o.taste.some(k=>TASTE.findIndex(x=>x[0]===k)<FOOD))o.cat='식당';
@@ -3257,7 +3338,7 @@ function parse(t){if(!/[가-힣]/.test(t)){t=t.toLowerCase();for(const [v,k] of 
 /* 거리: 동네 중심점 사이 직선거리 + 가상 가게 위치 */
 const km=(a,b)=>{const A=ZONES[a],B=ZONES[b],y=(A[1]-B[1])*111,x=(A[2]-B[2])*90;return Math.hypot(x,y)};
 const far=(s,z)=>s.ll?Math.hypot((ZONES[z][1]-s.ll[0])*111,(ZONES[z][2]-s.ll[1])*90):km(z,s.zone)+.1+(hash(s.id)%25)/100,apart=(a,b)=>{const p=s=>s.ll||[ZONES[s.zone][1],ZONES[s.zone][2]],A=p(a),B=p(b);return Math.hypot((A[0]-B[0])*111,(A[1]-B[1])*90)},hit=(s,c)=>c.taste.filter(t=>(s.tags||[]).includes(t));
-const basic=(s,c)=>(c.zone||!c.city||cityOf(s)===c.city)&&(!c.zone||(c.dist?far(s,c.zone)<=c.dist:far(s,c.zone)<=.8))&&(!c.taste.length||hit(s,c).length>0)&&(!c.cat||s.cat===c.cat)&&(!c.price||s.price==null||s.price<=c.price)&&(!c.pay||s.pay==null||s.pay)&&(!c.night||s.close==null||s.close>19)&&(!c.en||s.en==null||s.en);
+const basic=(s,c)=>!(c.av?.length&&avoid(s,c.av))&&(c.zone||!c.city||cityOf(s)===c.city)&&(!c.zone||(c.dist?far(s,c.zone)<=c.dist:far(s,c.zone)<=.8))&&(!c.taste.length||hit(s,c).length>0)&&(!c.cat||s.cat===c.cat)&&(!c.price||s.price==null||s.price<=c.price)&&(!c.pay||s.pay==null||s.pay)&&(!c.night||s.close==null||s.close>19)&&(!c.en||s.en==null||s.en);
 const dunno=(s,c)=>(c.price&&s.price==null)||(c.pay&&s.pay==null)||(c.night&&s.close==null)||(c.en&&s.en==null);
 function match(c){const ok=[],unk=[];for(const s of all()){if(!basic(s,c))continue;const v=c.need.map(k=>accOf(s,k));if(v.includes('0'))continue;(v.includes('?')||dunno(s,c)||(flags[s.id]&&c.need.length)?unk:ok).push(s)}return{ok,unk}}
 /* 고른 노출: 덜 보인 가게부터, 같으면 회차마다 바뀌는 순서 */
@@ -3271,28 +3352,28 @@ const nameH=s=>`<span translate="no">${esc(s.name)}</span>${LANG!=='ko'?`<span c
 const hoursP=s=>s.days?(s.days==='상설'?'매일 여는 상설시장':`장날 ${s.days}일`):s.hrs?`<span translate="no">${esc(s.hrs)}</span>`:s.open==null?'영업시간 미확인':`${s.open}시~${s.close}시`;
 const kindP=s=>{const k=(s.tags||[]).find(t=>TASTE.findIndex(x=>x[0]===t)<FOOD);return s.stores?`점포 ${s.stores}곳`:k?TASTE.find(t=>t[0]===k)[1]:s.real&&s.cat==='식당'?'한식':s.cat};
 const priceP=p=>p==null?'<span class="note">가격 미확인</span>':`<b>${Number(p).toLocaleString()}원</b>`;
-function card(s,btn=true){const known=ACC.map((a,i)=>[a[1],s.acc[i],i]).filter(a=>!s.real||a[1]!=='?');
+function card(s,btn=true){const known=ACC.map((a,i)=>[a[2],s.acc[i],i,S.need.includes(a[0])]).filter(a=>a[1]!=='?'||a[3]).sort((a,b)=>b[3]-a[3]),nd=S.need.length,yes=S.need.filter(k=>accOf(s,k)==='1').length;
  return `<article class="shop ${sel===s.id?'on':''}" id="c-${esc(s.id)}" style="--c:${COL[s.cat]}"><div class="aw"></div><div class="in"><div><h3>${nameH(s)}</h3><span class="note">${cityOf(s)} · ${esc(s.cat)}${btn&&S.zone?` · 약 ${far(s,S.zone).toFixed(1)}km`:''}</span></div>${(s.tags||[]).length?`<p class="tags">${s.tags.map(k=>`<span${btn&&S.taste.includes(k)?' class="y"':''}>${TASTE.find(t=>t[0]===k)?.[1]||''}${(s.ok||[]).includes(k)?' (손님 확인)':''}</span>`).join('')}</p>`:''}
-<p>${s.real?`${kindP(s)}`:menuP(s)}</p>${s.addr?`<p class="note" translate="no">${esc(s.addr)}${s.tel?`<br>${esc(s.tel)}`:''}</p>`:''}<p class="note">${hoursP(s)}${s.pay?' · 지역화폐':''}${s.en?' · 외국어 메뉴':''}</p>
-<ul class="acc">${known.map(([l,v,i])=>`<li class="s${v==='?'?2:v}"><b aria-hidden="true">${v==='1'?'✓':v==='0'?'✕':'?'}</b><span>${(i===0?(v==='0'?'입구에 턱 있음':v==='1'?'입구 턱 없음':'입구 턱'):['','넓은 문','휠체어 자리','장애인 화장실','장애인 주차','직원 주문'][i])+(v==='?'?' 미확인':v==='0'&&i?' 없음':'')}</span></li>`).join('')}</ul>${s.real&&known.length<6?`<p class="note">${s.bf?'관광공사 무장애 목록에 있는 곳':'편의정보 미확인'}</p>`:''}
+${s.real&&!s.stores&&(s.tags||[]).length?'':`<p>${s.real?kindP(s):menuP(s)}</p>`}${s.addr?`<p class="note" translate="no">${esc(s.addr)}${s.tel?`<br>${esc(s.tel)}`:''}</p>`:''}<p class="note">${hoursP(s)}${s.pay?' · 지역화폐':''}${s.en?' · 외국어 메뉴':''}</p>
+${btn&&nd?`<p class="fit">필요한 편의 ${nd}개 중 ${yes}개 확인</p>`:''}<ul class="acc">${known.map(([l,v,i])=>`<li class="s${v==='?'?2:v}"><b aria-hidden="true">${v==='1'?'✓':v==='0'?'✕':'?'}</b><span>${i===0?(v==='0'?'입구에 턱 있음':v==='1'?'입구 턱 없음':'입구 턱 미확인'):l+(v==='?'?' 미확인':v==='0'?' 없음':'')}</span></li>`).join('')}</ul>${s.real&&!known.some(a=>a[1]!=='?')?`<p class="note">${s.bf?'관광공사 무장애 목록에 있는 곳':'편의정보 미확인'}</p>`:''}
 <p class="note">${flags[s.id]?'제보 접수, 다시 확인 중':s.real?'공공자료 · '+s.src:s.ref!=null?(s.vf?'사장님 등록, 확인됨':'사장님 등록, 확인 전'):'시연용 가상 가게'}</p>${btn?`<div class="row" style="margin-top:auto">${s.real?`<a class="btn go" href="${mapUrl(s)}" target="_blank" rel="noopener">지도에서 보기</a>`:`<button class="go" data-go="${esc(s.id)}">${s.acc.includes('?')&&S.need.some(k=>accOf(s,k)==='?')?'물어보고 갈게요':'갈게요'}</button>`}<button data-c="${esc(s.id)}" aria-pressed="${CMP.includes(s.id)}">비교</button>${s.real?(s.cat==='시장'?'':`<button data-own="${esc(s.id)}">우리 가게예요</button>`):`<button data-flag="${esc(s.id)}">${flags[s.id]?'제보 취소':'정보가 달라요'}</button>`}</div>`:''}</div></article>`}
 const menuP=s=>[{m:s.menu,p:s.price},...(s.more||[])].map(x=>`${x.m?`<span translate="no">${esc(x.m)}</span>${LANG!=='ko'?` <span class="mt" data-m="${esc(x.m)}" translate="no">${esc(MT[LANG+x.m]||'')}</span>`:''}`:'메뉴 미등록'} ${priceP(x.p)}`).join('<br>')
 
-function toggles(el){el.innerHTML=ACC.map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${S.need.includes(k)}">${l}</button>`).join('')}
+function toggles(el){el.innerHTML=AG.map((g,i)=>`<div class="g"><span class="lab">${g}</span><div>${AO.map(k=>ACC.find(a=>a[0]===k)).filter(a=>a[3]===i).map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${S.need.includes(k)}">${l}</button>`).join('')}</div></div>`).join('')}
 let lim=12;function draw(count){if(count)lim=12;
  store.set('S4',S);const {ok,unk}=match(S),so=$('sort').value;
  if(count||!order.length){const r=(store.get('round',0)+1)%1e6;store.set('round',r);order=fair(all(),seen,r).map(s=>s.id)}
  let L=[...ok].sort((a,b)=>order.indexOf(a.id)-order.indexOf(b.id));
  if(so==='fair')L=spread(L,S);if(so==='taste')L.sort((a,b)=>hit(b,S).length-hit(a,S).length);if(so==='near'&&S.zone)L.sort((a,b)=>far(a,S.zone)-far(b,S.zone));if(so==='price')L.sort((a,b)=>(a.price??1e9)-(b.price??1e9));if(so==='acc')L.sort((a,b)=>b.acc.split('1').length-a.acc.split('1').length);
  if(count&&so==='fair'){L.slice(0,SLOTS).forEach(s=>seen[s.id]=(seen[s.id]||0)+1);store.set('seen',seen)}
- toggles($('acc'));toggles($('acc2'));$('city').value=S.city;$('zone').innerHTML='<option value="">'+(S.city?S.city+' 전체':'고르지 않음')+'</option>'+zopt(S.city);$('dist').value=S.dist;$('dist').disabled=!S.zone;{const has=new Set(all().flatMap(s=>s.tags)),b=(a,z)=>TASTE.slice(a,z).filter(t=>has.has(t[0])||S.taste.includes(t[0])).map(t=>`<button type="button" data-t="${t[0]}" aria-pressed="${S.taste.includes(t[0])}">${t[1]}</button>`).join('');$('taste').innerHTML=b(0,FOOD);$('taste2').innerHTML=b(FOOD)}$('demo').setAttribute('aria-pressed',DEMO);$('who').innerHTML=WHO.map(w=>`<button type="button" data-w="${w[0]}" aria-pressed="${S.who.includes(w[0])}"><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#fm-${w[0]}"/></svg><b>${w[1]}</b><span>${w[2]}</span><span>${w[3]}</span></button>`).join('')+'<button type="button" data-w="own"><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#lo-hi"/></svg><b>로컬리</b><span>소상공인</span><span>내 가게 등록하기</span></button>';$('zone').value=S.zone;$('cat').value=S.cat;
+ toggles($('acc'));toggles($('acc2'));$('city').value=S.city;$('zone').innerHTML='<option value="">'+(S.city?S.city+' 전체':'고르지 않음')+'</option>'+zopt(S.city);$('dist').value=S.dist;$('dist').disabled=!S.zone;{const has=new Set(all().flatMap(s=>s.tags)),b=(a,z)=>TASTE.slice(a,z).filter(t=>has.has(t[0])||S.taste.includes(t[0])).map(t=>`<button type="button" data-t="${t[0]}" aria-pressed="${S.taste.includes(t[0])}">${t[1]}</button>`).join('');$('taste').innerHTML=b(0,FOOD);$('taste2').innerHTML=b(FOOD)}$('demo').setAttribute('aria-pressed',DEMO);$('situ').innerHTML=WHO.filter(w=>!w[1]).map(w=>`<button type="button" data-w="${w[0]}" aria-pressed="${S.who.includes(w[0])}">${w[2]}</button>`).join('');$('who').innerHTML=WHO.filter(w=>w[1]).map(w=>`<button type="button" data-w="${w[0]}" aria-pressed="${S.who.includes(w[0])}"><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#fm-${w[0]}"/></svg><b>${w[1]}</b><span>${w[2]}</span><span>${w[3]}</span></button>`).join('')+'<button type="button" data-w="own"><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#lo-hi"/></svg><b>로컬리</b><span>소상공인</span><span>내 가게 등록하기</span></button>';$('zone').value=S.zone;$('cat').value=S.cat;
  if(![...$('price').options].some(o=>+o.value===S.price))$('price').add(new Option(S.price.toLocaleString()+'원 이하',S.price));
  $('price').value=S.price;$('pay').setAttribute('aria-pressed',S.pay);$('night').setAttribute('aria-pressed',S.night);$('en').setAttribute('aria-pressed',S.en);
- $('cnt').textContent=ok.length?`딱 맞는 동네가게 ${ok.length}곳`:'조건에 모두 맞는 가게가 없어요';$('how').textContent=how;$('lof').setAttribute('href',ok.length?'#lo-memo':'#lo-hmm');
- const ch=[...S.need.map(k=>['need:'+k,ACC.find(a=>a[0]===k)[1]]),...(S.zone?[['zone',S.zone+(S.dist?`에서 ${S.dist}km 안`:' 주변')]]:S.city?[['city',S.city]]:[]),...S.taste.map(k=>['taste:'+k,TASTE.find(t=>t[0]===k)[1]]),...(S.cat?[['cat',S.cat]]:[]),...(S.price?[['price',S.price.toLocaleString()+'원 이하']]:[]),...(S.pay?[['pay','지역화폐']]:[]),...(S.night?[['night','저녁 7시 이후']]:[]),...(S.en?[['en','외국어 메뉴']]:[])];
+ $('cnt').textContent=ok.length?`추천 가게 ${ok.length}곳`:unk.length?`조건에 가까운 가게 ${unk.length}곳`:'조건에 맞는 가게가 없어요';$('jump').textContent=ok.length+unk.length?`추천 가게 ${ok.length+unk.length}곳 보기`:'조건에 맞는 가게가 없어요';$('how').textContent=how;$('lof').setAttribute('href',ok.length?'#lo-memo':'#lo-hmm');
+ const ch=[...S.need.map(k=>['need:'+k,ACC.find(a=>a[0]===k)[1]]),...(S.zone?[['zone',S.zone+(S.dist?`에서 ${S.dist}km 안`:' 주변')]]:S.city?[['city',S.city]]:[]),...S.taste.map(k=>['taste:'+k,TASTE.find(t=>t[0]===k)[1]]),...(S.cat?[['cat',S.cat]]:[]),...(S.price?[['price',S.price.toLocaleString()+'원 이하']]:[]),...(S.pay?[['pay','지역화폐']]:[]),...(S.night?[['night','저녁 7시 이후']]:[]),...(S.en?[['en','외국어 메뉴']]:[]),...avT(S.av).map(a=>['av:'+a,avN(a)+' 제외'])];
  $('chips').innerHTML=ch.map(([k,l])=>`<button data-x="${k}" aria-label="${esc(l)} 조건 빼기">${esc(l)} ✕</button>`).join('')+(ch.length?'<button data-x="all">모두 지우기</button>':'');
  $('list').innerHTML=L.slice(0,lim).map(s=>card(s)).join('')+(L.length>lim?`<button data-more style="grid-column:1/-1">나머지 ${L.length-lim}곳 더 보기</button>`:'')||'<p>조건을 하나 빼거나 다른 동네를 골라 보세요.</p>';
- $('unkw').hidden=!unk.length;$('unkh').textContent=`확인이 필요한 가게 ${unk.length}곳`;$('unk').innerHTML=unk.sort((a,b)=>order.indexOf(a.id)-order.indexOf(b.id)).slice(0,ok.length?6:lim).map(s=>card(s)).join('')+(unk.length>(ok.length?6:lim)?`<p style="grid-column:1/-1" class="note">나머지는 조건을 더 고르면 나옵니다.</p>`:'');
+ $('list').hidden=!ok.length&&!!unk.length;$('unkh').hidden=!ok.length;const sure=s=>S.need.filter(k=>accOf(s,k)==='1').length;$('unkw').hidden=!unk.length;$('unkh').textContent=`확인이 필요한 가게 ${unk.length}곳`;$('unk').innerHTML=unk.sort((a,b)=>sure(b)-sure(a)||order.indexOf(a.id)-order.indexOf(b.id)).slice(0,ok.length?6:lim).map(s=>card(s)).join('')+(unk.length>(ok.length?6:lim)?`<p style="grid-column:1/-1" class="note">나머지는 조건을 더 고르면 나옵니다.</p>`:'');
  // 약도
  const on=new Set(ok.map(s=>s.id)),q=new Set(unk.map(s=>s.id));
  const base={...S,city:'',zone:'',dist:0},NM=match(base),near=[...NM.ok,...NM.unk],cnt=c=>near.filter(s=>cityOf(s)===c).length,went=new Set(V.filter(v=>v.st==='done'&&ids.includes(v.id)).map(v=>shopOf(v.shop)).filter(Boolean).map(cityOf));
@@ -3300,11 +3381,7 @@ let lim=12;function draw(count){if(count)lim=12;
  $('map').innerHTML=Object.keys(CITY).map(c=>{const [x,y]=PX(c),n=cnt(c),R=15+Math.min(n,8)*1.2,on=S.city===c,p=CITY[c][2],a=p==='l'?[x-R-5,y+5,'end']:p==='r'?[x+R+5,y+5,'start']:p==='b'?[x,y+R+16,'middle']:[x,y-R-6,'middle'];return `<g class="c" data-city="${c}" role="button" tabindex="0" aria-label="${c} ${n}곳" aria-pressed="${on}"><circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${R}" fill="${on?'#0b4fc4':n?'#ffc91f':'var(--bg)'}" stroke="${went.has(c)?'#1f9d55':'var(--ink)'}" stroke-width="${went.has(c)?5:1.5}"/><text x="${x.toFixed(0)}" y="${(y+5).toFixed(0)}" text-anchor="middle" style="font-weight:700;fill:${on?'#fff':n?'#15171c':'var(--sub)'}">${n}</text><text x="${a[0].toFixed(0)}" y="${a[1].toFixed(0)}" text-anchor="${a[2]}">${c}</text></g>`}).join('');
  $('sprout').innerHTML=`<p><b>${went.size}</b> / 14 시·군</p><p>${went.size===14?'14개 시·군을 모두 만나 한 송이가 완성됐습니다.':'가게를 다녀올 때마다 시·군이 초록 송이가 됩니다. 열네 송이를 모으면 전북이라는 한 송이가 됩니다.'}</p>`;
  {const from=S.city||'전주시',d=c=>Math.hypot((CITY[c][0]-CITY[from][0])*111,(CITY[c][1]-CITY[from][1])*90),a=Object.keys(CITY).filter(c=>c!==from&&cnt(c)).sort((x,y)=>d(x)-d(y)).slice(0,4);$('nearh').textContent=a.length?`${from} 옆 시·군에도 있어요`:'';$('near').innerHTML=a.map(c=>`<button type="button" data-city="${c}">${c} ${cnt(c)}곳</button>`).join('')}
- // 노출 비교
- const c1={},c2={},pop=[...ok].sort((a,b)=>a.name<b.name?-1:1);for(let i=0;i<100;i++){pop.slice(0,SLOTS).forEach(s=>c1[s.id]=(c1[s.id]||0)+1);spread(fair(ok,c2,i),S).slice(0,SLOTS).forEach(s=>c2[s.id]=(c2[s.id]||0)+1)}
- const bars=(c,col)=>pop.slice(0,10).map(s=>`<div class="bar" style="--c:${col}"><span translate="no">${esc(s.name)}</span><div><i style="width:${c[s.id]||0}%"></i></div><span>${c[s.id]||0}회</span></div>`).join('');
- $('b1').innerHTML=bars(c1,'var(--sub)');$('b2').innerHTML=bars(c2,'var(--b)');
- $('exs').textContent=ok.length>SLOTS?`순서가 고정되면 ${ok.length-SLOTS}곳은 첫 화면에 한 번도 나오지 않습니다. 고르게 보기는 ${ok.filter(s=>c2[s.id]).length}곳이 자리를 나눠 갖습니다.${ok.length>10?' 그래프에는 가나다순 앞 10곳만 나옵니다.':''}`:'맞는 가게가 3곳 이하라 순서와 관계없이 모두 보입니다. 조건을 줄이면 차이가 드러납니다.';
+ 
 }
 const go=()=>draw(true);
 $('ex').innerHTML=['오늘 장날인 시장','한옥마을에서 걸어갈 비빔밥집','군산 전통시장','한옥마을 근처 카페'].map(t=>`<button type="button" data-q0="${t}">${t}</button>`).join('');
@@ -3318,7 +3395,7 @@ async function ask(){
  const t=$('q').value.trim();if(!t)return;const id=++busy;S=parse(t);how=`“${t}”에서 찾은 조건입니다.`;{const has=new Set(all().flatMap(s=>s.tags)),no=S.taste.filter(k=>!has.has(k));if(no.length){S.taste=S.taste.filter(k=>has.has(k));how+=` ‘${no.map(k=>TASTE.find(x=>x[0]===k)[1]).join(', ')}’은 아직 확인된 가게가 없어 뺐습니다.`}}if(!Object.values(S).some(v=>Array.isArray(v)?v.length:v))how='알아들은 조건이 없어 전체를 보여 드립니다. 아래 단추로 골라 주세요.';go();
  if(!sample)return;$('how').textContent=how+' AI가 한 번 더 읽는 중…';
  try{const o=await ai('parse',{t});
-  if(id!==busy)return;S=clean({...o,who:[]});how=`“${t}”를 AI가 읽은 조건입니다.`;draw(false)}
+  if(id!==busy)return;{const L0=S.av;S=clean({...o,who:[],av:L0});if(S.zone&&L0.includes('z:'+S.zone)){S.zone='';S.dist=0}S.taste=S.taste.filter(k=>!L0.includes('t:'+k));if(L0.includes('c:'+S.cat))S.cat=''}how=`“${t}”를 AI가 읽은 조건입니다.`;draw(false)}
  catch(e){if(e?.code==='no_ai')sample=null;if(id===busy)$('how').textContent=how}
 }
 $('qf').onsubmit=e=>{e.preventDefault();ask()};
@@ -3326,18 +3403,18 @@ const touch=()=>{busy++;how='고른 조건으로 찾았습니다.';go()};
 const flip=e=>{const k=e.target.closest('[data-k]')?.dataset.k;if(!k)return false;const root=e.currentTarget;S.need=S.need.includes(k)?S.need.filter(x=>x!==k):[...S.need,k];touch();root.querySelector(`[data-k=${k}]`).focus();return true};
 $('who').onclick=e=>{const k=e.target.closest('[data-w]')?.dataset.w;if(!k)return;if(k==='own'){location.hash='owner';return}
  const needs=a=>a.flatMap(x=>WHO.find(w=>w[0]===x)[4]),on=!S.who.includes(k),before=S.who;S.who=on?[...before,k]:before.filter(x=>x!==k);
- const keep=needs(S.who);S.need=on?[...new Set([...S.need,...keep])]:S.need.filter(n=>keep.includes(n)||!needs([k]).includes(n));if(k==='neig')S.pay=on;if(k==='intl')S.en=on;
- touch();how=S.who.length?S.who.map(x=>WHO.find(w=>w[0]===x)[1]).join(', ')+'와 함께 갈 가게입니다.':'고른 조건으로 찾았습니다.';$('how').textContent=how;$('who').querySelector(`[data-w=${k}]`).focus()};
+ const keep=needs(S.who);S.need=on?[...new Set([...S.need,...keep])]:S.need.filter(n=>keep.includes(n)||!needs([k]).includes(n));if(k==='neig')S.pay=on;
+ touch();how=S.who.length?'함께 가는 사람: '+S.who.map(wn).join(', '):'고른 조건으로 찾았습니다.';$('how').textContent=how;document.querySelector(`#steps [data-w=${k}]`).focus()};$('situ').onclick=$('who').onclick;
 $('acc').onclick=flip;$('acc2').onclick=e=>{if(flip(e))course()};
-$('zone').onchange=e=>{S.zone=e.target.value;S.dist=S.zone?S.dist||5:0;if(S.zone)S.city=ZONES[S.zone][0];touch()};$('dist').onchange=e=>{S.dist=+e.target.value;touch()};$('taste').onclick=$('taste2').onclick=e=>{const k=e.target.closest('[data-t]')?.dataset.t;if(!k)return;S.taste=S.taste.includes(k)?S.taste.filter(x=>x!==k):[...S.taste,k];touch();document.querySelector(`.fam [data-t=${k}]`)?.focus()};$('cat').onchange=e=>{S.cat=e.target.value;touch()};$('price').onchange=e=>{S.price=+e.target.value;touch()};
+$('zone').onchange=e=>{S.zone=e.target.value;S.dist=S.zone?S.dist||5:0;if(S.zone)S.city=ZONES[S.zone][0];touch()};$('dist').onchange=e=>{S.dist=+e.target.value;touch()};$('taste').onclick=$('taste2').onclick=e=>{const k=e.target.closest('[data-t]')?.dataset.t;if(!k)return;S.taste=S.taste.includes(k)?S.taste.filter(x=>x!==k):[...S.taste,k];touch();document.querySelector(`#steps [data-t=${k}]`)?.focus()};$('cat').onchange=e=>{S.cat=e.target.value;touch()};$('price').onchange=e=>{S.price=+e.target.value;touch()};
 $('pay').onclick=()=>{S.pay=!S.pay;touch()};$('night').onclick=()=>{S.night=!S.night;touch()};$('en').onclick=()=>{S.en=!S.en;touch()};$('sort').onchange=()=>draw(false);$('demo').onclick=()=>{DEMO=!DEMO;store.set('demo',DEMO);order=[];msel();touch()};$('mix').onclick=()=>{$('sort').value='fair';go()};
-$('chips').onclick=e=>{const x=e.target.closest('[data-x]')?.dataset.x;if(!x)return;if(x==='all')S=clean({});else if(x.startsWith('taste:'))S.taste=S.taste.filter(k=>k!==x.slice(6));else if(x.startsWith('need:'))S.need=S.need.filter(k=>k!==x.slice(5));else{S[x]=EMPTY[x];if(x==='zone')S.city=''}touch()};
+$('chips').onclick=e=>{const x=e.target.closest('[data-x]')?.dataset.x;if(!x)return;if(x==='all')S=clean({});else if(x.startsWith('taste:'))S.taste=S.taste.filter(k=>k!==x.slice(6));else if(x.startsWith('av:'))S.av=S.av.filter(k=>k!==x.slice(3)&&!(x==='av:c:카페'&&k==='t:sweet')&&!(x==='av:c:공방'&&k==='t:make'));else if(x.startsWith('need:'))S.need=S.need.filter(k=>k!==x.slice(5));else{S[x]=EMPTY[x];if(x==='zone')S.city=''}touch()};
 const pickCity=(c,tog)=>{S.city=tog&&S.city===c?'':c;S.zone='';S.dist=0;touch()};
 $('map').onclick=e=>{const c=e.target.closest('[data-city]')?.dataset.city;if(c){pickCity(c,true);$('map').querySelector(`[data-city=${c}]`).focus()}};
 $('map').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){const c=e.target.closest('[data-city]')?.dataset.city;if(c){e.preventDefault();pickCity(c,true);$('map').querySelector(`[data-city=${c}]`).focus()}}};
 $('near').onclick=e=>{const c=e.target.closest('[data-city]')?.dataset.city;if(c)pickCity(c)};$('city').onchange=e=>pickCity(e.target.value);
-$('list').addEventListener('click',e=>{if(e.target.closest('[data-more]')){lim=999;draw(false)}});
-$('p-find').addEventListener('click',e=>{const i=e.target.closest('[data-own]')?.dataset.own,s=i&&shopOf(i);if(!s)return;REF=s.id;$('on').value=s.name;$('oz').value=s.zone;$('oc').value=s.cat;if(s.menu)$('om').value=s.menu;if(s.open!=null&&s.open>=5&&s.open<=18)$('oo').value=s.open;if(s.close>=12)$('ox').value=s.close;T=/^[01?]{6}$/.test(s.acc)?s.acc:T;own();location.hash='owner'});let REF='';
+$('jump').onclick=e=>{e.preventDefault();$('res').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};$('list').addEventListener('click',e=>{if(e.target.closest('[data-more]')){lim=999;draw(false)}});
+$('p-find').addEventListener('click',e=>{const i=e.target.closest('[data-own]')?.dataset.own,s=i&&shopOf(i);if(!s)return;REF=s.id;$('on').value=s.name;$('oz').value=s.zone;$('oc').value=s.cat;if(s.menu)$('om').value=s.menu;if(s.open!=null&&s.open>=5&&s.open<=18)$('oo').value=s.open;if(s.close>=12)$('ox').value=s.close;T=okAcc(s.acc)?pad(s.acc):T;own();location.hash='owner'});let REF='';
 $('p-find').addEventListener('click',e=>{const i=e.target.closest('[data-flag]')?.dataset.flag;if(!i)return;flags[i]?delete flags[i]:flags[i]=1;store.set('flags',flags);draw(false)});
 
 /* 코스: 저장된 가게·시장·명소에서만 고른다 */
@@ -3351,7 +3428,7 @@ function openOn(s,d){if(s.days)return isDay(s.days,d)?[540,1080]:null;
 const segs=s=>[...s.hrs.matchAll(/(\d\d):(\d\d)~(\d\d):(\d\d)/g)].map(m=>[+m[1]*60+ +m[2],+m[3]*60+ +m[4]]);
 const fits=(s,t,m,d)=>{const h=openOn(s,d);return h&&(!h.length||(s.hrs?segs(s).some(q=>t>=q[0]&&t+m<=q[1]):t>=h[0]&&t+m<=h[1]))};
 const hm=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
-const every=()=>[...all(),...SPOT],accOk=s=>S.need.every(k=>accOf(s,k)!=='0'),unsure=s=>S.need.filter(k=>accOf(s,k)!=='1'),risk=s=>unsure(s).length*2;
+let AV=[],LAST=null;const every=()=>[...all(),...SPOT],accOk=s=>S.need.every(k=>accOf(s,k)!=='0')&&!(AV.length&&avoid(s,AV))&&!/^s\d+$/.test(s.id),unsure=s=>S.need.filter(k=>accOf(s,k)!=='1'),risk=s=>unsure(s).length*2;
 function course(o={},R=25){turn++;const z=$('cz').value,d=cdate(),stay=$('stay').getAttribute('aria-pressed')==='true',from=o.from||{ll:[ZONES[z][1],ZONES[z][2]]};let cur=from;C=[];ctitle='';ctip='상권 방문객은 오후 2시부터 밤 10시 사이에 몰립니다. 그래서 시장을 오전에 넣었습니다.';
  for(const [t,m,cats] of [[630,60,['시장']],[720,60,['식당','시장']],[810,60,['명소','공방']],[900,60,['카페','시장','공방']],...(stay?[[1080,70,['식당','시장']]]:[])]){
   let best=null;for(const cat of cats){for(const s of every()){if(s.cat!==cat||flags[s.id]||C.some(c=>c.s.id===s.id)||!accOk(s)||apart(from,s)>R||!fits(s,t,m,d))continue;const v=apart(cur,s)+risk(s)+(s.low?-1:0)-(o.five&&s.days&&s.days!=='상설'?40:0)+hash(s.id+turn)%100/40;if(!best||v<best.v)best={v,s}}if(best)break}
@@ -3360,39 +3437,45 @@ function course(o={},R=25){turn++;const z=$('cz').value,d=cdate(),stay=$('stay')
 function drawC(){const r=C.map(c=>c.s);$('ctitle').innerHTML=ctitle?`<span translate="no">${esc(ctitle)}</span>`:'추천 코스';$('ctip').innerHTML=ctip?(ctitle?`<span translate="no">${esc(ctip)}</span>`:ctip):'';$('cp').hidden=!C.length;
  $('csum').textContent=C.length?`${C.length}곳 · 시·군 ${new Set(r.map(cityOf)).size}곳`:'이 조건에 맞는 곳이 아직 없습니다. 조건을 줄여 보세요.';
  $('stops').innerHTML=C.map((c,i)=>{const s=c.s,p=i?apart(C[i-1].s,s):0,h=openOn(s,cdate());return `<li><span class="tm">${hm(c.t)}<small>${c.m}분</small></span><div><h3>${nameH(s)}</h3><p class="note">${cityOf(s)} · ${s.cat}${s.spot?(LANG==='ko'?` · ${esc(s.menu)}`:''):kindP(s)===s.cat?'':' · '+kindP(s)}${i?` · 앞에서 약 ${p.toFixed(1)}km`:''}</p><p>${s.days&&s.days!=='상설'?`이날은 장날입니다 (${s.days}일)`:h&&h.length&&!s.days?(h[1]-h[0]>=1440?'언제나 열려 있습니다':`여는 시간 ${hm(h[0])}~${hm(h[1])}`):s.days?'매일 여는 상설시장':'영업시간 미확인'}</p>${S.need.length>unsure(s).length?`<p>${S.need.filter(k=>accOf(s,k)==='1').map(k=>'✓ '+nm(k)).join('<br>')}</p>`:''}${unsure(s).length?`<p>방문 전 확인: ${unsure(s).map(nm).join(', ')}</p>`:''}${c.why?`<p class="why" translate="no">${esc(c.why)}</p>`:''}<p style="margin-top:8px"><a href="${mapUrl(s)}" target="_blank" rel="noopener">지도에서 보기</a></p></div><button data-sw="${i}">다른 곳</button></li>`}).join('')}
-$('mk').onclick=()=>course();$('cz').onchange=()=>course();$('stay').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');course()};
+$('mk').onclick=()=>{AV=[];LAST=null;$('ar').textContent='';course()};$('cz').onchange=()=>$('mk').onclick();$('stay').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');course()};
 $('stops').onclick=e=>{const b=e.target.closest('[data-sw]');if(!b)return;const i=+b.dataset.sw,c=C[i],d=cdate(),a=every().filter(s=>s.cat===c.s.cat&&(s.id===c.s.id||!C.some(x=>x.s.id===s.id))&&accOk(s)&&apart(C[i?i-1:C.length>1?1:0].s,s)<=20&&fits(s,c.t,c.m,d)).sort((x,y)=>x.id<y.id?-1:1),at=a.findIndex(s=>s.id===c.s.id);
  if(a.length<2){b.textContent='바꿀 곳 없음';return}C[i]={...c,s:a[(at+1)%a.length],why:''};drawC();$('stops').querySelector(`[data-sw="${i}"]`).focus()};
 $('cp').onclick=async()=>{const t=C.map(c=>`${hm(c.t)} ${c.s.name}${LANG!=='ko'?` (${c.s.nameEn||roman(c.s.name)})`:''} - ${c.s.addr||cityOf(c.s)}`).join('\n');try{await navigator.clipboard.writeText('브로컬리 Brocally\n'+t);$('cp').textContent='복사했어요'}catch{$('cp').textContent='복사가 막혀 있어요'}setTimeout(()=>$('cp').textContent='코스 복사',1800)};
 $('ax').innerHTML=['부모님과 전주 하루, 많이 걷지 않게','오늘 장날인 시장을 도는 여행','아이와 전주 체험 여행','군산 시장에서 해산물 구경'].map(t=>`<button type="button" data-q0="${t}">${t}</button>`).join('');
-$('ax').onclick=e=>{const b=e.target.closest('button');if(b){$('aq').value=b.textContent;aiGo(b.dataset.q0)}};
+$('ax').onclick=e=>{const b=e.target.closest('button');if(b){$('aq').value=b.textContent;(LAST=null,aiGo(b.dataset.q0))}};
 $('af').onsubmit=e=>{e.preventDefault();aiGo()};
 let aiBusy=0;
-async function aiGo(q0){const q=$('aq').value.trim();if(!q)return $('aq').focus();const id=++aiBusy,d=cdate(),p=parse(q0||q);S.need=p.need;draw(false);const zs=Object.keys(ZONES),z0=p.zone||(p.city?zs.find(z=>ZONES[z][0]===p.city):''),five=p.taste.includes('today')||p.taste.includes('five');
+async function aiGo(q0){const q=$('aq').value.trim();if(!q)return $('aq').focus();const id=++aiBusy,d=cdate(),p=parse(q0||q),zs=Object.keys(ZONES);
+ /* 고쳐 달라는 말이면 앞서 말한 지역과 뺄 곳을 이어받는다 */
+ const prev=LAST&&LAST.q!==q?LAST:null;if(prev&&!p.zone&&!p.city){p.av=[...new Set([...prev.av,...p.av])];p.need=[...new Set([...prev.need,...p.need])];if(prev.zone&&!p.av.includes('z:'+prev.zone))p.zone=prev.zone;p.city=prev.city}
+ AV=p.av;const off=AV.filter(a=>a[0]==='z').map(a=>a.slice(2));if(off.includes(p.zone))p.zone='';if(!p.zone&&!p.city&&off.length)p.city=ZONES[off[0]][0];if(AV.includes('y:'+p.city)){p.city='';p.zone=''}
+ LAST={q,zone:p.zone,city:p.city,av:AV,need:p.need};S.need=p.need;draw(false);
+ {const a=[p.zone?p.zone+' 주변':p.city,...p.taste.map(k=>TASTE.find(t=>t[0]===k)[1]),...p.need.map(nm),...avT(AV).map(a=>avN(a)+' 제외')].filter(Boolean);$('ar').textContent=a.length?'알아들은 조건: '+a.join(', '):''}
+ const zc=p.city?zs.filter(z=>ZONES[z][0]===p.city&&off.every(o=>km(z,o)>1.3)):[],z0=p.zone||(zc.length?zc[hash(q+aiBusy)%zc.length]:p.city?zs.find(z=>ZONES[z][0]===p.city):''),five=p.taste.includes('today')||p.taste.includes('five');
  let from=z0?{ll:[ZONES[z0][1],ZONES[z0][2]]}:null;if(!from&&five){const m=all().filter(s=>s.days&&s.days!=='상설'&&isDay(s.days,d));if(m.length)from=m[hash(q+aiBusy)%m.length]}
- const known=!!from;if(!from)from={ll:[ZONES['한옥마을'][1],ZONES['한옥마을'][2]]};
+ const known=!!from;if(!from){const a=zs.filter(z=>!off.includes(z)&&!AV.includes('y:'+ZONES[z][0])),z=a[hash(q+aiBusy)%a.length];from={ll:[ZONES[z][1],ZONES[z][2]],zone:z}}
  const rank=s=>risk(s)+hit(s,p).length*-6+apart(from,s)*.5+(s.low?-1:0)+(s.days&&s.days!=='상설'?-2:0)+hash(s.id+aiBusy)%100/50;
  const ok=every().filter(s=>!flags[s.id]&&openOn(s,d)&&accOk(s)),byCat=(c,n)=>ok.filter(s=>s.cat===c).sort((a,b)=>rank(a)-rank(b)).slice(0,n);
- const L0=[...new Set([...byCat('시장',14),...byCat('식당',14),...byCat('카페',7),...byCat('공방',5),...byCat('명소',12),...byCat('장보기',4)])].filter(s=>!known||apart(from,s)<=35),N0=L0.filter(s=>apart(from,s)<=12),L=known&&N0.length>=5?N0:L0;
+ const L0=[...new Set([...byCat('시장',14),...byCat('식당',14),...byCat('카페',7),...byCat('공방',5),...byCat('명소',12),...byCat('장보기',4)])].filter(s=>apart(from,s)<=(known?35:45)),N0=L0.filter(s=>apart(from,s)<=12),L=known&&N0.length>=5?N0:L0;
  $('as').textContent='AI가 실제 자료에서 코스를 고르는 중입니다…';$('ag').disabled=true;
  try{if(!sample)throw{code:'none'};if(L.length<3)throw{code:'few'};
-  const o=await ai('course',{q,lang:LANG,date:mmdd(d)+' '+['일','월','화','수','목','금','토'][d.getDay()]+'요일',cur:ctitle?C.map(c=>[c.s.id,hm(c.t)]):[],L:L.map(s=>({id:s.id,name:s.name,type:s.cat,kind:s.spot?s.menu:s.tags.map(k=>TASTE.find(t=>t[0]===k)?.[1]).join(','),city:cityOf(s),ll:s.ll||[ZONES[s.zone][1],ZONES[s.zone][2]],open:(h=>h.length?hm(h[0])+'-'+hm(h[1]):'미확인')(openOn(s,d)),market:s.days||undefined,needCheck:unsure(s).map(nm)}))});
+  let o;for(let k=0;k<2;k++)try{o=await ai('course',{q,lang:LANG,date:mmdd(d)+' '+['일','월','화','수','목','금','토'][d.getDay()]+'요일',cur:ctitle?C.map(c=>[c.s.id,hm(c.t)]):[],prev:prev?.q||'',avoid:avT(AV).map(avN),L:L.map(s=>({id:s.id,name:s.name,type:s.cat,kind:s.spot?s.menu:s.tags.map(k=>TASTE.find(t=>t[0]===k)?.[1]).join(','),city:cityOf(s),ll:s.ll||[ZONES[s.zone][1],ZONES[s.zone][2]],open:(h=>h.length?hm(h[0])+'-'+hm(h[1]):'미확인')(openOn(s,d)),market:s.days||undefined,needCheck:unsure(s).map(nm)}))});break}catch(x){if(k||x?.code!=='ai_failed'&&x?.code!=='server')throw x}
   if(id!==aiBusy)return;const used=new Set(),N=[];
   for(const x of Array.isArray(o?.stops)?o.stops:[]){const s=L.find(k=>k.id===x?.id),m=/^(\d{1,2}):(\d\d)$/.exec(x?.time||'');if(!s||!m||used.has(s.id))continue;const t=+m[1]*60+ +m[2],mi=Math.min(180,Math.max(20,Math.round(Number(x.min)||60)));if(t>1380||!fits(s,t,Math.min(mi,30),d))continue;used.add(s.id);N.push({t,m:mi,s,why:String(x.why||'').slice(0,200)})}
   if(N.length<2)throw{code:'bad'};C=N.sort((a,b)=>a.t-b.t).slice(0,7);ctitle=String(o.title||'').slice(0,60)||q;ctip=String(o.tip||'').slice(0,200);drawC();$('as').textContent='코스를 만들었습니다. 바꾸고 싶은 점을 적고 다시 누르면 고쳐 드립니다.'}
- catch(e){if(id!==aiBusy)return;if(e?.code==='no_ai')sample=null;if(z0)$('cz').value=z0;else if(five&&from.zone)$('cz').value=from.zone;course({from,five});$('as').textContent=e?.code==='rate_limited'?'AI 사용이 많아 기본 규칙으로 짰습니다. 잠시 뒤 다시 해 보세요.':'지금은 AI를 쓸 수 없어 기본 규칙으로 짰습니다.'}
+ catch(e){if(id!==aiBusy)return;if(e?.code==='no_ai')sample=null;if(z0)$('cz').value=z0;else if(from.zone)$('cz').value=from.zone;course({from,five});$('as').textContent=e?.code==='rate_limited'?'AI 사용이 많아 기본 규칙으로 짰습니다. 잠시 뒤 다시 해 보세요.':e?.code==='no_ai'||e?.code==='none'?'지금은 AI를 쓸 수 없어 기본 규칙으로 짰습니다.':'AI가 코스를 완성하지 못해 기본 규칙으로 짰습니다. 다시 누르면 한 번 더 해 봅니다.'}
  finally{if(id===aiBusy)$('ag').disabled=false}}
 $('dt0').value=(d=>d.getFullYear()+'-'+mmdd(d))(new Date());$('dt0').onchange=()=>{if(!ctitle)course()};
 
 /* 갈게요: 손님의 필요가 한국어로 사장님께 가고, 사장님 답이 손님 말로 돌아온다 */
-const ASK=[['door','입구에서 도와주세요','Please help me at the entrance'],['chair','의자 하나를 빼 주세요','Please remove one chair'],['stroller','유아차를 둘 자리가 필요해요','I need space for a stroller'],['slow','천천히, 크게 말해 주세요','Please speak slowly and clearly'],['menu','외국어 메뉴를 보여 주세요','Please show me a foreign-language menu'],['quiet','조용한 자리가 좋아요','A quiet seat, please']];
-const DEF={whl:['door','chair'],kid:['stroller'],eld:['slow'],intl:['menu'],trip:[],neig:[]};
+const ASK=[['door','입구에서 도와주세요','Please help me at the entrance'],['chair','의자 하나를 빼 주세요','Please remove one chair'],['stroller','유아차를 둘 자리가 필요해요','I need space for a stroller'],['slow','천천히, 크게 말해 주세요','Please speak slowly and clearly'],['menu','외국어 메뉴를 보여 주세요','Please show me a foreign-language menu'],['quiet','조용한 자리가 좋아요','A quiet seat, please'],['baby','아기 의자를 준비해 주세요','Please prepare a high chair'],['nospice','맵지 않게 해 주세요','Not spicy, please'],['read','메뉴를 읽어 주세요','Please read the menu to me'],['write','글로 적어 안내해 주세요','Please write things down for me']];
+const DEF={strl:['stroller'],low:['read'],hear:['write'],spicy:['nospice'],preg:[],whl:['door','chair'],kid:['baby','nospice'],eld:['slow'],intl:['menu'],trip:[],neig:[]};
 const ST={wait:['답을 기다리는 중','Waiting for a reply'],ok:['준비할게요. 조심히 오세요!','We’ll be ready. See you soon!'],move:['한 시간 뒤는 어떠세요?','Could you come one hour later?'],no:['오늘은 어려워요. 죄송합니다.','Sorry, we can’t today.'],done:['다녀왔어요','Visited']};
 const str=(x,n)=>typeof x==='string'?x.slice(0,n):'',num=(x,a,b,d)=>Number.isInteger(x)&&x>=a&&x<=b?x:d;
 const okId=x=>typeof x==='string'&&/^[\w-]{1,40}$/.test(x);
 /* 다른 기기에서 온 값은 정해진 모양만 받는다 */
 const cleanV=v=>v&&okId(v.id)&&okId(v.shop)&&ST[v.st]?{id:v.id,shop:v.shop,name:str(v.name,30),day:v.day==='내일'?'내일':'오늘',hour:num(v.hour,0,24,12),n:num(v.n,1,50,1),who:(Array.isArray(v.who)?v.who:[]).filter(k=>WHO.some(w=>w[0]===k)),asks:(Array.isArray(v.asks)?v.asks:[]).filter(k=>ASK.some(a=>a[0]===k)),qs:(Array.isArray(v.qs)?v.qs:[]).filter(q=>Array.isArray(q)&&ACC.some(a=>a[0]===q[0])).map(q=>[q[0],q[1]==='1'||q[1]==='0'?q[1]:'']),memo:str(v.memo,80),memoKo:str(v.memoKo,200),en:v.en===true,lang:LG[v.lang]?v.lang:'ko',tv:(Array.isArray(v.tv)?v.tv:[]).filter(k=>VOTE.includes(k)),st:v.st,at:Number(v.at)||0}:null;
-const cleanS=s=>s&&okId(s.id)&&ZONES[s.zone]&&CATS.includes(s.cat)&&/^[01?]{6}$/.test(s.acc)?{id:s.id,name:str(s.name,30)||'이름 없는 가게',menu:AD.test(str(s.menu,50))?'':str(s.menu,50),zone:s.zone,cat:s.cat,price:num(s.price,0,1e7,0),pay:s.pay?1:0,en:s.en===true,open:num(s.open,0,24,10),close:num(s.close,1,24,20),acc:s.acc,...facts(s),pop:99,vf:s.ok===true,src:'사장님 등록'}:null;
+const cleanS=s=>s&&okId(s.id)&&ZONES[s.zone]&&CATS.includes(s.cat)&&okAcc(s.acc)?{id:s.id,name:str(s.name,30)||'이름 없는 가게',menu:AD.test(str(s.menu,50))?'':str(s.menu,50),zone:s.zone,cat:s.cat,price:num(s.price,0,1e7,0),pay:s.pay?1:0,en:s.en===true,open:num(s.open,0,24,10),close:num(s.close,1,24,20),acc:pad(s.acc),...facts(s),pop:99,vf:s.ok===true,src:'사장님 등록'}:null;
 function facts(s){const o={name:str(s.name,30),menu:str(s.menu,50),cat:s.cat,ref:okId(s.ref)?s.ref:'',year:num(s.year,1900,2100,0),facts:(Array.isArray(s.facts)?s.facts:[]).filter(k=>FACT.some(f=>f[0]===k)),more:(Array.isArray(s.more)?s.more:[]).slice(0,2).map(m=>({m:str(m?.m,20),p:num(m?.p,0,1e7,0)})).filter(m=>m.m&&!AD.test(m.m))};o.tags=[...new Set(tagsBy(o))];delete o.name;delete o.menu;delete o.cat;return o}
 let DB=true,solo=false,V=store.get('visits',[]).map(cleanV).filter(Boolean),D=null,ids=store.get('ids',[]),heard=new Set(V.map(v=>v.id)),snd=null;
 let KEYS=(k=>k&&typeof k==='object'&&!Array.isArray(k)?k:{})(store.get('keys',{})),GK=(k=>k&&typeof k==='object'&&!Array.isArray(k)?k:{})(store.get('gk',{})),online=null,ep=0,lastHot=Date.now(),lastFull=0,timer=0;
@@ -3403,7 +3486,7 @@ const fail=()=>{let p=$('gerr');if(!p){p=document.createElement('p');p.id='gerr'
 async function sync(full){const t=ep,onShop=!$('p-shop').hidden,L=ids.filter(i=>GK[i]).slice(0,40).map(id=>({id,...GK[id]}));full=full||Date.now()-lastFull>55000;
  try{const o=await api('sync',{visits:L,owner:Object.entries(KEYS).slice(0,10).map(([shop,k])=>({shop,k})),demo:onShop,full});online=true;light();if(t!==ep)return;
   const n=o.visits.map(cleanV).filter(Boolean),j=JSON.stringify(n);if(j!==JSON.stringify(V)){V=n;store.set('visits',V);lastHot=Date.now();show();draw(false)}
-  if(full){lastFull=Date.now();const m=o.shops.map(cleanS).filter(Boolean),q=JSON.stringify([m,o.fix,o.votes]);if(q!==sync.q){sync.q=q;mine=m;store.set('mine',mine);for(const k in fix)delete fix[k];for(const k in o.fix)if(okId(k)&&/^[01?]{6}$/.test(o.fix[k]))fix[k]=o.fix[k];store.set('fix',fix);PV=o.votes||{};draw(false);prev();msel()}}
+  if(full){lastFull=Date.now();const m=o.shops.map(cleanS).filter(Boolean),q=JSON.stringify([m,o.fix,o.votes]);if(q!==sync.q){sync.q=q;mine=m;store.set('mine',mine);for(const k in fix)delete fix[k];for(const k in o.fix)if(okId(k)&&okAcc(o.fix[k]))fix[k]=o.fix[k];store.set('fix',fix);PV=o.votes||{};draw(false);prev();msel()}}
  }catch(e){online=false;light(e.code==='offline'?'인터넷 연결을 기다리는 중':'서버에 다시 연결하는 중')}}
 /* 기다리는 약속이 있을 때만 자주 묻고, 화면을 덮으면 쉰다 */
 function soon(ms,full){clearTimeout(timer);if(document.hidden)return;const hot=V.some(v=>ids.includes(v.id)&&(v.st==='wait'||v.st==='move')),shop=!$('p-shop').hidden,idle=Date.now()-lastHot>3e5;timer=setTimeout(async()=>{await sync(full);soon()},ms??(shop||hot?(idle?15000:3000):60000))}
@@ -3423,7 +3506,7 @@ const koMsg=v=>`<b>${when(v)}</b>${v.lang!=='ko'?`<span>손님 언어: ${LG[v.la
 const ownerBtns=v=>v.qs.map(([k,a],i)=>`<div><b>${nm(k)}</b>, 있나요?<div class="row" style="margin-top:4px"><button data-q="${esc(v.id)}|${i}|1" aria-pressed="${a==='1'}">있어요</button><button data-q="${esc(v.id)}|${i}|0" aria-pressed="${a==='0'}">없어요</button></div></div>`).join('')+(v.st==='wait'?`<div class="row"><button class="go" data-r="${esc(v.id)}|ok">준비할게요</button>${v.hour+1<(shopOf(v.shop)?.close||24)?`<button data-r="${esc(v.id)}|move">한 시간 뒤 어때요?</button>`:''}<button data-r="${esc(v.id)}|no">어려워요</button></div>`:'');
 function dlg(){const v=D,s=shopOf(v.shop),e=false,t=k=>k;$('dt').textContent=s?s.name:v.name;
  const hrs=s?Array.from({length:s.close-s.open},(_,i)=>s.open+i):[v.hour];
- $('dl').innerHTML=`<div class="side2"><svg width="52" height="65" aria-hidden="true"><use href="#fm-${v.who[0]||'trip'}"/></svg>${t('손님 화면','Visitor')}</div>`+(v.st==='draft'?`<div class="two"><label><span class="lab">${t('언제','When')}</span><select id="gd"><option value="오늘">${t('오늘','Today')}</option><option value="내일">${t('내일','Tomorrow')}</option></select></label><label><span class="lab">${t('시각','Time')}</span><select id="gh">${hrs.map(h=>`<option value="${h}">${e?h+':00':h+'시'}</option>`).join('')}</select></label></div><label><span class="lab">${t('몇 명','People')}</span><select id="gn">${[1,2,3,4,5,6,8,10,15].map(n=>`<option>${n}</option>`).join('')}</select></label><div><span class="lab">${t('미리 부탁할 일','Ask in advance')}</span><div class="asks">${ASK.map(a=>`<button type="button" data-a="${a[0]}" aria-pressed="${v.asks.includes(a[0])}">${e?a[2]:a[1]}</button>`).join('')}</div></div>${v.qs.length?`<p>${t('아직 확인되지 않은 정보도 함께 물어봅니다','We will also ask about')}: <b>${v.qs.map(q=>e?nmE(q[0]):nm(q[0])).join(', ')}</b></p>`:''}<label><span class="lab">${t('한마디(선택)','Message (optional)')}</span><input id="gm" maxlength="80" value="${esc(v.memo)}"></label><p class="note">${isFake(v.shop)?'시연용 가상 가게입니다. 실제로 찾아가지 마세요. 다른 시연자도 이 약속을 볼 수 있습니다.':'이름과 연락처는 적지 마세요. 약속은 7일 뒤 지워집니다.'}</p><button class="go" id="gs">${t('갈게요','I’m coming')}</button>`
+ $('dl').innerHTML=`<div class="side2"><svg width="52" height="65" aria-hidden="true"><use href="#fm-${fig(v.who)}"/></svg>${t('손님 화면','Visitor')}</div>`+(v.st==='draft'?`<div class="two"><label><span class="lab">${t('언제','When')}</span><select id="gd"><option value="오늘">${t('오늘','Today')}</option><option value="내일">${t('내일','Tomorrow')}</option></select></label><label><span class="lab">${t('시각','Time')}</span><select id="gh">${hrs.map(h=>`<option value="${h}">${e?h+':00':h+'시'}</option>`).join('')}</select></label></div><label><span class="lab">${t('몇 명','People')}</span><select id="gn">${[1,2,3,4,5,6,8,10,15].map(n=>`<option>${n}</option>`).join('')}</select></label><div><span class="lab">${t('미리 부탁할 일','Ask in advance')}</span><div class="asks">${ASK.map(a=>`<button type="button" data-a="${a[0]}" aria-pressed="${v.asks.includes(a[0])}">${e?a[2]:a[1]}</button>`).join('')}</div></div>${v.qs.length?`<p>${t('아직 확인되지 않은 정보도 함께 물어봅니다','We will also ask about')}: <b>${v.qs.map(q=>e?nmE(q[0]):nm(q[0])).join(', ')}</b></p>`:''}<label><span class="lab">${t('한마디(선택)','Message (optional)')}</span><input id="gm" maxlength="80" value="${esc(v.memo)}"></label><p class="note">${isFake(v.shop)?'시연용 가상 가게입니다. 실제로 찾아가지 마세요. 다른 시연자도 이 약속을 볼 수 있습니다.':'이름과 연락처는 적지 마세요. 약속은 7일 뒤 지워집니다.'}</p><button class="go" id="gs">${t('갈게요','I’m coming')}</button>`
  :`<div class="msg me"><b>${when(v,e)}</b><span>${v.asks.map(a=>{const x=ASK.find(y=>y[0]===a);return e?x[2]:x[1]}).join('<br>')||t('곧 갈게요','See you soon')}</span></div>${v.qs.filter(q=>q[1]).map(q=>`<div class="msg"><span>${e?nmE(q[0])+(q[1]==='1'?': yes':': no'):nm(q[0])+(q[1]==='1'?', 있어요':', 없어요')}</span></div>`).join('')}<div class="msg"><b>${reply(v,e)}</b>${e&&v.st!=='wait'?`<span class="note">${reply(v)}</span>`:''}</div>${v.st==='move'?`<button class="go" data-r="${esc(v.id)}|yes">${t('좋아요, 그때 갈게요','OK, see you then')}</button>`:''}${v.st==='ok'?`<button data-r="${esc(v.id)}|done">${t('다녀왔어요','I visited')}</button>`:''}${v.st==='done'?`<div><b>${t('어떤 가게였나요?','How was it?')}</b><p class="note">${t('다녀온 손님의 확인만 취향 정보가 됩니다.','Only visitors can confirm this.')}</p><div class="asks" style="margin-top:6px">${VOTE.map(k=>{const x=TASTE.find(y=>y[0]===k);return `<button data-tv="${k}" aria-pressed="${v.tv.includes(k)}">${e?x[2]:x[1]}</button>`}).join('')}</div></div>`:''}<a href="https://map.naver.com/p/search/${encodeURIComponent(s?cityOf(s)+' '+s.zone.replace('·전북대',''):'전북')}" target="_blank" rel="noopener">${t('동네 길찾기','Directions to the area')}</a>`);
  if(v.st==='draft'){$('gd').value=v.day;$('gh').value=v.hour;$('gn').value=v.n}
  right()}
@@ -3464,17 +3547,17 @@ $('cdx').onclick=()=>$('cd').close();$('ct').addEventListener('click',e=>{if(e.t
 my();inbox();
 
 /* 사장님 */
-let T=store.get('T','1?????');if(!/^[01?]{6}$/.test(T))T='1?????';const F=['on','om','oz','oc','op','oy','oo','ox','oe','yr','m2','p2','m3','p3'];
-const TIP={entry:'입구 높이를 재어 두세요. 이동식 경사로를 놓을 수 있는지, 지원이 있는지 시·구청 장애인복지 부서에 물어보세요.',door:'문을 활짝 열었을 때 지나갈 수 있는 폭을 재고, 문 앞 진열대를 치워 보세요.',seat:'식탁 한 곳의 고정 의자를 빼면 휠체어 자리가 생깁니다.',toilet:'가까운 공공·개방 화장실의 위치를 안내해 주세요.',park:'가까운 공영주차장의 장애인 주차면을 확인해 안내해 주세요.',order:'키오스크가 있다면 호출벨, 직원 도움, 보조 소프트웨어 중 하나를 갖추세요. 매장 조건별 기준은 다르니 확인이 필요합니다. <a href="https://www.imaeil.com/page/view/2026101310051138714">기준과 지원금 기사</a>'};
+let T=store.get('T','1?????');T=okAcc(T)?pad(T):pad('1?????');const F=['on','om','oz','oc','op','oy','oo','ox','oe','yr','m2','p2','m3','p3'];
+const TIP={hchair:'접이식 아기 의자 하나만 있어도 아이와 온 가족이 편하게 앉습니다.',nurse:'가까운 수유실 위치를 안내해 주세요.',stroll:'유아차를 접지 않고 둘 자리를 문 가까이에 정해 두세요.',rest:'기다리는 손님이 앉을 의자를 입구 옆에 놓아 보세요.',bigm:'글자를 크게 키운 메뉴판 한 장을 따로 뽑아 두세요.',mild:'맵지 않게 조리할 수 있는 메뉴를 정해 메뉴판에 표시하세요.',entry:'입구 높이를 재어 두세요. 이동식 경사로를 놓을 수 있는지, 지원이 있는지 시·구청 장애인복지 부서에 물어보세요.',door:'문을 활짝 열었을 때 지나갈 수 있는 폭을 재고, 문 앞 진열대를 치워 보세요.',seat:'식탁 한 곳의 고정 의자를 빼면 휠체어 자리가 생깁니다.',toilet:'가까운 공공·개방 화장실의 위치를 안내해 주세요.',park:'가까운 공영주차장의 장애인 주차면을 확인해 안내해 주세요.',order:'키오스크가 있다면 호출벨, 직원 도움, 보조 소프트웨어 중 하나를 갖추세요. 매장 조건별 기준은 다르니 확인이 필요합니다. <a href="https://www.imaeil.com/page/view/2026101310051138714">기준과 지원금 기사</a>'};
 let TT=(a=>Array.isArray(a)?a.filter(k=>FACT.some(f=>f[0]===k)):[])(store.get('FF',[]));const drawT=()=>{$('ot').innerHTML=FACT.map(f=>`<button type="button" data-w="${f[0]}" aria-pressed="${TT.includes(f[0])}">${f[1]}</button>`).join('')};
 $('ot').onclick=e=>{const k=e.target.closest('[data-w]')?.dataset.w;if(!k)return;TT=TT.includes(k)?TT.filter(x=>x!==k):[...TT,k];store.set('FF',TT);drawT();prev();$('ot').querySelector(`[data-w=${k}]`).focus()};drawT();
 const adIn=()=>['om','m2','m3'].map(i=>$(i).value.match(AD)?.[0]).find(Boolean);
 const cur=()=>({...facts({name:$('on').value,menu:$('om').value,cat:$('oc').value,ref:REF,year:+$('yr').value,facts:TT,more:[2,3].map(n=>({m:$('m'+n).value.trim(),p:Math.round(+$('p'+n).value||0)}))}),id:'pv',name:$('on').value.trim()||'우리 가게',menu:$('om').value.trim(),zone:$('oz').value,cat:$('oc').value,price:Math.max(0,+$('op').value||0),pay:+$('oy').value,en:$('oe').value==='1',open:+$('oo').value,close:+$('ox').value,acc:T,pop:99,src:'사장님 등록'});
-function own(){$('tri').innerHTML=ACC.map(([k,l],i)=>`<div class="tri"><span>${l}</span><div class="row" role="group" aria-label="${l}">${[['1','있음'],['0','없음'],['?','모름']].map(([v,t])=>`<button type="button" data-t="${i}${v}" aria-pressed="${T[i]===v}">${t}</button>`).join('')}</div></div>`).join('');prev()}
+function own(){$('tri').innerHTML='<p style="margin-top:8px"><b>손님을 위한 편의</b><br>어린이, 어르신, 임산부, 장애인 손님이 가장 먼저 묻는 것입니다. 모르면 ‘모름’으로 두세요.</p>'+ACC.map(([k,l],i)=>`<div class="tri"><span>${l}</span><div class="row" role="group" aria-label="${l}">${[['1','있음'],['0','없음'],['?','모름']].map(([v,t])=>`<button type="button" data-t="${i}${v}" aria-pressed="${T[i]===v}">${t}</button>`).join('')}</div></div>`).join('');prev()}
 function prev(){const g=cur().tags,nm=k=>TASTE.find(t=>t[0]===k)[1];$('why').innerHTML=`<p>${g.length?`적어 주신 사실로 <b>${g.map(nm).join(', ')}</b>에 자동으로 나옵니다.`:'문 연 해와 해당하는 사실을 고르면 자동으로 정해집니다.'}</p><p class="note">문 연 지 2년 안이면 ‘새로 연 가게’, 20년이 넘으면 ‘오래된 가게’입니다. ‘조용한 곳’과 ‘전통 느낌’은 다녀간 손님만 붙일 수 있습니다.</p>`;const ad=adIn();if(ad)$('omsg').textContent=`메뉴 이름에서 ‘${ad}’을(를) 빼 주세요. 사실만 올릴 수 있습니다.`;else if($('omsg').textContent.startsWith('메뉴 이름에서'))$('omsg').textContent='';$('pv').innerHTML=card(cur(),false);const d=ACC.filter((a,i)=>T[i]!=='1');$('todo').innerHTML=(d.map(([k,l])=>`<li><b>${l}:</b> ${TIP[k]}</li>`).join('')+($('oe').value==='1'?'':'<li><b>외국어 메뉴:</b> 대표 메뉴 몇 가지만이라도 사진과 영어 이름을 함께 적어 두세요.</li>'))||'<li>모두 갖추셨습니다. 바뀐 점이 생기면 바로 고쳐 주세요.</li>';
  $('mine').innerHTML=mine.some(s=>KEYS[s.id])?'<h3>내가 등록한 가게</h3>'+mine.filter(s=>KEYS[s.id]).map(s=>`<div class="row" style="justify-content:space-between;border-top:1px solid var(--line);padding:8px 0"><span>${esc(s.name)}</span><button data-del="${esc(s.id)}">삭제</button></div>`).join(''):'';
  store.set('T',T);store.set('form',Object.fromEntries(F.map(i=>[i,$(i).value])))}
-$('tri').onclick=e=>{const t=e.target.closest('[data-t]')?.dataset.t;if(!t)return;const i=+t[0];T=T.slice(0,i)+t[1]+T.slice(i+1);own();$('tri').querySelector(`[data-t="${t}"]`).focus()};
+$('tri').onclick=e=>{const t=e.target.closest('[data-t]')?.dataset.t;if(!t)return;const i=+t.slice(0,-1);T=T.slice(0,i)+t.slice(-1)+T.slice(i+1);own();$('tri').querySelector(`[data-t="${t}"]`).focus()};
 $('of').oninput=prev;
 $('of').onsubmit=async e=>{e.preventDefault();const s=cur();if(!$('on').value.trim()){$('omsg').textContent='가게 이름을 적어 주세요.';return}if(!$('om').value.trim()){$('omsg').textContent='메뉴 이름을 하나 이상 적어 주세요.';return}if(adIn()){prev();$('om').focus();return}if(s.close<=s.open){$('omsg').textContent='닫는 시각을 여는 시각보다 늦게 골라 주세요.';return}
  s.id='m'+newKey().slice(0,20);s.price=Math.round(s.price);const k=newKey(),b=$('of').querySelector('.go');b.disabled=true;$('omsg').textContent='등록하는 중입니다…';try{await api('shop',{s,k})}catch(x){$('omsg').textContent={ad_words:'메뉴 이름에는 사실만 적을 수 있습니다. 홍보 표현을 빼 주세요.',rate_limited:'잠시 뒤 다시 등록해 주세요.',full:'지금은 더 등록할 수 없습니다. 운영자에게 알려 주세요.',bad_shop:'빠진 항목이 없는지 확인해 주세요.'}[x.code]||'등록하지 못했습니다. 인터넷을 확인하고 다시 눌러 주세요.';return}finally{b.disabled=false}ep++;KEYS[s.id]=k;store.set('keys',KEYS);const claim=REF;REF='';s.ref='';s.vf=false;mine.unshift(s);store.set('mine',mine);soon(300,true);store.set('ms',s.id);$('ms').value='';msel();order=[];S=clean({zone:s.zone,cat:s.cat,need:ACC.filter((a,i)=>T[i]==='1').map(a=>a[0])});how=`방금 등록한 ‘${s.name}’와 같은 조건으로 찾았습니다.`;sel=s.id;go();['on','om','m2','p2','m3','p3','yr'].forEach(i=>$(i).value='');TT=[];store.set('FF',TT);drawT();prev();$('omsg').innerHTML='등록했습니다. '+(claim?'운영자가 가게 주인인지 확인하면 기존 가게 정보와 합쳐집니다. ':'')+'<a href="#find">검색 결과에서 보기</a> · <a href="#shop">알림 화면 열기</a>'};

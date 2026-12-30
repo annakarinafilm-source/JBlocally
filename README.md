@@ -8,7 +8,9 @@
 2. [app.netlify.com](https://app.netlify.com)에서 가입하고 **로그인합니다.** 로그인하지 않고 올리면 서버가 설치되지 않습니다.
 3. [app.netlify.com/drop](https://app.netlify.com/drop)에 `brocally` 폴더를 통째로 끌어다 놓습니다.
 4. 1~3분 뒤 `https://이름.netlify.app` 주소가 나옵니다. Project configuration에서 이름을 바꿀 수 있습니다.
-5. 주소 뒤에 `/api/config`를 붙여 열어 봅니다. `{"ai":false,"push":"..."}`처럼 나오면 서버까지 켜진 것입니다. ‘찾을 수 없음’이 나오면 아래 ‘서버가 안 켜질 때’를 보세요.
+5. 주소 뒤에 `/api/config`를 붙여 열어 봅니다. `{"ai":true,"push":"..."}`처럼 나오면 서버까지 켜진 것입니다. ‘찾을 수 없음’이 나오면 아래 ‘서버가 안 켜질 때’를 보세요.
+
+올린 앱은 처음에 비공개입니다. Netlify에서 Make public을 눌러야 다른 사람이 열 수 있습니다.
 
 약속과 가게를 담는 저장소는 저절로 생깁니다.
 
@@ -16,9 +18,9 @@
 
 | 이름 | 하는 일 |
 | --- | --- |
-| `ANTHROPIC_API_KEY` | AI 코스, 검색, 번역을 켭니다. 없으면 기본 규칙으로 작동합니다. [Claude Console](https://platform.claude.com)에서 만들며 쓴 만큼 요금이 나옵니다. 사용 한도도 함께 정해 두세요. |
+| `ANTHROPIC_API_KEY` | 넣지 않아도 됩니다. Netlify가 자동으로 AI를 연결하고 Netlify 크레딧에서 차감합니다. 직접 만든 인증키를 쓰고 싶을 때만 넣습니다. |
 | `ADMIN_KEY` | 12자 이상. `/admin.html`에서 등록 가게를 확인하거나 숨길 때 씁니다. |
-| `AI_DAILY_LIMIT` | 하루 AI 호출 수. 기본 500 |
+| `AI_DAILY_LIMIT` | 하루 AI 호출 수. 기본 300. 크레딧이 빨리 줄면 낮춥니다. |
 | `ANTHROPIC_MODEL` | 기본 `claude-haiku-5-5` |
 
 값을 넣은 뒤에는 Deploys에서 다시 배포해야 적용됩니다. 열쇠는 이 폴더의 파일에 적지 마세요.
