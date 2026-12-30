@@ -1,0 +1,18 @@
+{
+  "name": "brocally",
+  "version": "1.0.0",
+  "description": "브로컬리: 문턱너머 동네가게",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --test"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15",
+    "web-push": "^4.0.0"
+  }
+}
